@@ -29,4 +29,4 @@ TAlight is a minimal but powerful and flexible open system for the design, the s
 
 ## Tutorial
 
-Have a look at our `tutorial collection`  to get a feeling about the kind of didactic problems you can cook up yourself with TALight, or what are the features and advantages of the didactic paths and problems you might (in the future) find in TALight collections hosted in the cloud to be publicly available as services.
+Have a look at our [tutorial collection](/romeorizzi/TAlight/wiki/Tutorial)  to get a feeling about the kind of didactic problems you can cook up yourself with TALight, or what are the features and advantages of the didactic paths and problems you might (in the future) find in TALight collections hosted in the cloud to be publicly available as services.
