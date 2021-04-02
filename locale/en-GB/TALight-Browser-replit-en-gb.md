@@ -2,8 +2,8 @@
 
 TALight is available both using a simple browser and installing some tools that it allow you to use it on your pc. Make one or other choice doesn't imply escluding the opposite one: if you choice using TALight through browser, but after you note that you like it you want install on your pc there are no problem. You can switch your mode of using like you prefer.
 
-All this only if you choose to be a **[Problem Solver](/romeorizzi/TAlight/wiki/Problem-Solver)**, in opposite if you want be a **[Problem Maker](/romeorizzi/TAlight/wiki/Problem-Maker)** or you don't want use the TALight's services through a browser you should/can download and install the programs on your PC.
-To know how to do it check [this guide](/romeorizzi/TAlight/wiki/TALight-Installation).
+All this only if you choose to be a **[Problem Solver](https://github.com/romeorizzi/TALight/wiki/Problem-Solver-en-GB)**, in opposite if you want be a **[Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB)** or you don't want use the TALight's services through a browser you should/can download and install the programs on your PC.
+To know how to do it check [this guide](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB).
 
 ## USING TALIGHT ON BROWSER: replit
 
@@ -48,5 +48,5 @@ In particular, open the shell and from command line request TALight's services t
 
 ### Continue your reading:
 
-* If you want continue your using TALight through browser, then go to [how to use TALight](/romeorizzi/TAlight/wiki/How-to-use-TALight)
-* If you want try to install TALight because you like it or because you want to be a Problem Maker, then go to [TALight on your PC: Installation](/romeorizzi/TAlight/wiki/TALight-Installation)
+* If you want continue your using TALight through browser, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB)
+* If you want try to install TALight because you like it or because you want to be a Problem Maker, then go to [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB)

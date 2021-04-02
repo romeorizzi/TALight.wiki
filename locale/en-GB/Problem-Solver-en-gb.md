@@ -32,7 +32,7 @@ To operate with problems you have on your local machine, you first activate the 
 
 #### How to correctly set the environment variable `RUST_LOG=info`
 We first show you a way to do it that works on the standard shells of Linux or Mac (`bash`, `sh` or `zsh`). It therefore works also on Windows since we assume you operate from the terminal you have installed together with `git`. It can also work on every terminal that allows you to switch to a bash shell by means of a `bash` command invocation.\
-If you have read the [installation guide](/romeorizzi/TAlight/wiki/TALight-Installation) then you know what we are saying.
+If you have read the [installation guide](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB) then you know what we are saying.
 
 Insert the following command in the terminal from where you intend to launch the daemon `rtald` and monitor its interactions and working: 
 ```bash
@@ -79,15 +79,15 @@ Since the previous terminal is now the downstream channel of the daemon you have
 On Linux, the easiest way to do this is to use `Terminator` as your terminal. It also manages with high simplicity the possibility to multicast your typings on preselected subsets of the variuous panels you have open (though not needed here, this is a feature missing in all other tools here mentioned). In the web it is easy to find good tutorials and videos presenting the functionalities of Terminator and how to access them.
 
 To [install Terminator on Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h):
-```bash
+<code>
 sudo add-apt-repository ppa:gnome-terminator
 sudo apt-get update
 sudo apt-get install terminator
-```
+</code>
 </details>
 
 <details><summary>On Mac OS</summary>
-On Mac, **the best solution is [iTerm2](https://iterm2.com/)**.
+On Mac, <b>the best solution is [iTerm2](https://iterm2.com/)</b>.
 
 After clicking the "download" button on the [iTerm2 official page](https://iterm2.com/), unzipping your file with compression utility available on right click (or writing `unzip filename.zip` on terminal).
 
@@ -95,19 +95,19 @@ Click on iTerm to open and install, and "Move to Applications Folder". Now, we s
 </details>
 
 <details><summary>On Windows</summary>
-On Windows, **the best solution is [ConEmu](https://conemu.github.io/)**.
+On Windows, <b>the best solution is [ConEmu](https://conemu.github.io/)</b>.
 
 After clicking the "download" button on the [ConEmu official page](https://conemu.github.io/), select "ConEmu Preview+Alpha, Installer (32-bit, 64-bit)" as follows:\
-![image](../../figs/ConEmu_download.png)\
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/ConEmu_download.png)\
 and proceed with the installation.
 
 At the time of using ConEmu (and in particular from the beginning of this chapter) you make sure to open GitBash (not cmd, it has its limits) in this mode:
 
 * Type on the keyboard "Win+Shift+W", or select the "New console dialog.." option:\
-![image](../../figs/new_console1.png)
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console1.png)
 
 * You make sure have, in the selection to new console, the GitBash and check to split the screen option:\
-![image](../../figs/new_console2.png)\
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console2.png)\
 In this way you will have a window split in two terminals.\
 The GitBash + ConEmu combo gets better the terminal use experience for Windows users.
 </details>
@@ -127,16 +127,16 @@ If you want to know more about the `list` subcommand of `rtal` you can, as for a
 rtal list --help
 ```
 
-<details><summary>**How to customize your prompt**</summary>
+<details><summary><b>How to customize your prompt</b></summary>
 The point is and should remain: we want to customize the prompt with the aim to make it more useful, not to make it fancier (and impress our girlfriends, right boys?).   
 
 Currently, the best way to get a great prompt is to install the [starship prompt util](https://starship.rs/). It is highly robust and lightspeed (written in Rust) which is surprising considered the high amount of information it manages to convey to you.  
 
 The starship prompt is [highly costumizable](https://starship.rs/config/#prompt). When you do this, it is convenient to also install some Nerd fonts like the Fira Code Nerd Fonts. On Ubuntu this can be done with:
 
-```bash
+<code>
 sudo apt-get install -y fonts-firacode
-```
+</code>
 
 The configuration of `starship` is writtn in a `.toml` file usually named `starship.toml`) and placed in the ~/.config folder. 
 In the `starship` folder of this repo we offer two possible versions for this file that could be convenient to assume when collaborating on TALight problems (uniform environments facilitate cross assistance).
@@ -146,16 +146,16 @@ The old way to customize the prompt appearence was to work on the `PROMPT` envir
 
 A minimal useful prompt should show the path and time (and do not forget the environment you are operating into when you activate environments). We suggest you to perform this customization now. Follow [these instructions](https://starship.rs/config/#prompt) on how to do it via starship.
 
-<details><summary>**The old way (before starship):**</summary>
+<details><summary><b>The old way (before starship):</b></summary>
 
  We need to open and modify the file `./bashrc` hence we use the command:   
- ```
+ <code>
  vi ./baschrc
- ```  
+ </code>
  
  Will appear a file like this:  
  
-![image](../../figs/bashrc.png)  
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/bashrc.png)  
  
  so we press i and add the line:   
  ```export PS1=" your_customization $"``` 
@@ -179,10 +179,10 @@ after your choice and the addition of the line press and digit:
  
  Some examples:
  
- * ```export PS1="\d \h \u@\W $"```the prompt dispalys date, host ,username and the current directory in this way:   
-![image](../../figs/example1.png)
- *   ```export PS1="\t\u@\w $" ``` the prompt dispalys time, username and complete path in this way:  
-   ![image](../../figs/example2.png)
+ * <code>export PS1="\d \h \u@\W $"</code>the prompt dispalys date, host ,username and the current directory in this way:   
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example1.png)
+ *   <code>export PS1="\t\u@\w $"</code> the prompt dispalys time, username and complete path in this way:  
+   ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example2.png)
 
 </details>
 </details>
@@ -291,10 +291,10 @@ rtal connect -e sum free_sum -- free_sum_mysimplebot
 Where the excutable binary `free_sum_mysimplebot` could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
 
 ## Other commands to prove the available functionalities
-If you would like discover other commands go to [How to use TALight](/romeorizzi/TAlight/wiki/How-to-use-TALight).
+If you would like discover other commands go to [How to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB).
 
 ***
 
 ### Continue your reading:
 
-* If you want discover what Problem Maker can do then you continue your reading with the [Problem Maker](/romeorizzi/TAlight/wiki/Problem-Maker) tutorial.
+* If you want discover what Problem Maker can do then you continue your reading with the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB) tutorial.

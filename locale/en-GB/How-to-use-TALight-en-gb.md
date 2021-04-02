@@ -1,15 +1,15 @@
 ## HOW TO USE TALIGHT
 
 In all the examples we offer in this tutorial we assume the use of a POSIX-like shell.\
-Even if you aim at the [Problem Maker](/romeorizzi/TAlight/wiki/Problem-Maker) role we suggest you to first exploit the [Problem Solver](/romeorizzi/TAlight/wiki/Problem-Solver) to better understand his principal role and the interaction that you should have with he.
+Even if you aim at the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB) role we suggest you to first exploit the [Problem Solver](https://github.com/romeorizzi/TALight/wiki/Problem-Solver-en-GB) to better understand his principal role and the interaction that you should have with he.
 
 ## Introduction
 
 Once the two executable `rtal` and `rtald` are built and conveniently available then you can already use `TALight` both in local and in connection to an external server exposing TALight problems and other material for a course, a didactic path or project, a competition, a scouting selection, a challenge, or a game.
 
-Whether you are a **Problem Solver (usually a student)** or a **Problem Maker (usually a teacher, or a senior student)**, a general truth and assumption in `TALight` is that [working first in local](/romeorizzi/TAlight/wiki/TALight-Installation), whenever possible, is the best way to experiment, learn and develop. You go out in the wide when ready. Active learning is better organized as a multistage process.
+Whether you are a **Problem Solver (usually a student)** or a **Problem Maker (usually a teacher, or a senior student)**, a general truth and assumption in `TALight` is that [working first in local](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB), whenever possible, is the best way to experiment, learn and develop. You go out in the wide when ready. Active learning is better organized as a multistage process.
 
-After [downloading this repo](/romeorizzi/TAlight/wiki/TALight-Installation) you already have on your machine a set of working test problems to experiment with, and this section offers you a tutorial on them.
+After [downloading this repo](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB) you already have on your machine a set of working test problems to experiment with, and this section offers you a tutorial on them.
 
 The first thing to understand is the way the server and the client interact. This can be confusing at first but every mistery will soon be dispelled. Though the `rtald` command might not be necessary (at least in principle) to the student in certain settings, for experimenting with the problems in our tutorial you need to launch both the server and the client and let them interact. The server `rtald` is the daemon and you need to activate it first, then you can issue many requests to it through the client `rtal`. The server offers two main modalities of activation:
 
@@ -21,9 +21,9 @@ In this tutorial we start with examples concerning modality 1 since all main fea
 In particular, this is certainly true with the problems of this tutorial that are entirely public and already downloaded with this repo.
 Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`.
 
-* **As a [Problem Solver](/romeorizzi/TAlight/wiki/Problem-Solver)**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
+* **As a [Problem Solver](https://github.com/romeorizzi/TALight/wiki/Problem-Solver-en-GB)**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
 
-* **As a [Problem Maker](/romeorizzi/TAlight/wiki/Problem-Maker)**, you should consider offering the services for a problem from an internet server when your aim is to manage a competition, scouting selection, exam, or you want to offer a challenge through the internet with some control on the flow of information (for example when with your problems you want to instruct a client to the use of a product). Or possibly when you want to offer a very user friendly and attractive service.
+* **As a [Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB)**, you should consider offering the services for a problem from an internet server when your aim is to manage a competition, scouting selection, exam, or you want to offer a challenge through the internet with some control on the flow of information (for example when with your problems you want to instruct a client to the use of a product). Or possibly when you want to offer a very user friendly and attractive service.
 
 When creating a problem and designing, implementing and experimenting its services within `TALight` you do not need to offer these services online through an internet server. You can experiment them in local and share them by other means with other problem solvers or makers and collaborators to that project. Each of these recipients will have the possibility to make them alive in local with the open source `TALight` platform.
 In good conclusion, you need modality 2 almost only to offer a service on the web for problems where some services to the problem solver require pieces that for some reason you do not want to make public. Though the example problems are fully public (you download them as a whole with this repo), still their directory structure is organized as they were not. In the public directory of a problem it is customary to place links to all the materials of the problem that can be made public without spoilering in any way the problem (as for its intended use). 
@@ -33,7 +33,7 @@ Nonetheless, one of the first uses of the `rtal` client you will see in this tut
 
 
 ## Some commands to prove the available functionalities
-**We assume that, in one way or the other ([TALight on browser](/romeorizzi/TAlight/wiki/TALight-Browser-replit) or [TALight Installation](/romeorizzi/TAlight/wiki/TALight-Installation)), you now have the terminal and an `rtal` executable properly placed and working as explained above.**
+**We assume that, in one way or the other ([TALight on browser](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB) or [TALight Installation](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB)), you now have the terminal and an `rtal` executable properly placed and working as explained above.**
 From here, try out the following actions.
 
 To see the list of problems currently available on our tutorial collection server:
@@ -94,10 +94,10 @@ To connect a bot of yours to play on your behalf:
 ```bash 
 rtal -s wss://talight.tk/tutorial connect -e -aobj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
 ```
-<details><summary>**If you are on Windows than you should write...**</summary>
-```bash 
+<details><summary><b>If you are on Windows than you should write...</b></summary>
+<code>
 rtal -s wss://talight.tk/tutorial connect -e -aobj=max_product sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
-```
+</code>
 This is because only `.exe` files can be executed on Windows, scripts can not (even if their first line is the correct she-bang).
 
 Of course, you can also use this second and longer form of the command also on Linux and Mac, but then it must be the case that the version of python set as default in your current environment is the correct one to run the bot. 
@@ -130,20 +130,20 @@ rtal -s wss://talight.tk/tutorial get sum
 
 you invoke the `get` subcommand of the command `rtal` to download the `.tar` file `sum.tar`. This file is the archive of the public folder of problem `sum` on the `wss://talight.tk` server. Once you untar this folder, you find into it the statement of the problem `sum` and all other material relating to the problem (explanations, videos, links, ...) that the problem maker has collected and decided to make public (i.e., accessible to you through this simple mechanism). The folder `public` may be a rich tree of directories, and the whole tree, together with any material that is symlinked from within the tree (even if the material il placed outside) will then end up in the transmitted archive.
 
-<details><summary>**How to untar an archive into the original folder**</summary>  
+<details><summary><b>How to untar an archive into the original folder</b></summary>  
 
 Untar with:
 
-```bash 
+<code>
 tar -xvf sum.tar
-```
+</code>
 
 If the archive is zipped (you can understand this since the extension will be either `.tgz` or `.tar.zip` insetad than `.tar`):
 
 
-```bash 
+<code> 
 tar -xvzf sum.tgz
-```
+</code>
 
 On Windows you can also use any utility like 7-Zip or WinZip.
 
@@ -154,4 +154,4 @@ On Windows you can also use any utility like 7-Zip or WinZip.
 
 ### Continue your reading:
 
-* Even if you aim at the [Problem Maker](/romeorizzi/TAlight/wiki/Problem-Maker) role we suggest you to first exploit the [Problem Solver](/romeorizzi/TAlight/wiki/Problem-Solver) to better understand his principal role and the interaction that you should have with he.
+* Even if you aim at the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB) role we suggest you to first exploit the [Problem Solver](https://github.com/romeorizzi/TALight/wiki/Problem-Solver-en-GB) to better understand his principal role and the interaction that you should have with he.

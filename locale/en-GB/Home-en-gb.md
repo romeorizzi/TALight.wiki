@@ -10,11 +10,11 @@ Are you a teacher/student/researcher/executive passionate about transmitting som
 It allowing to organize and offer smooth interactive didactic paths around it and automatic feedback services to promote autonomous exploration and learning. Also the social and collaborative dimension is empowered in our approach and vision that has motivated the development of TALight, an ongoing process that we hope will surprise you (also in the future 😜) and to which everyone is invited to participate.
 
 * **Do you want to acquire new competences?**\
-  **Then we refer to you as a _[Problem Solver](/romeorizzi/TAlight/wiki/Problem-Solver)_ 👨🏼‍🎓**\
+  **Then we refer to you as a _[Problem Solver](https://github.com/romeorizzi/TALight/wiki/Problem-Solver-en-GB)_ 👨🏼‍🎓**\
   If you can find out the content for you under TALight, then both an active in-depth learning experience and pure fun are assured. If no such content is already available, then think about making it while you progress in the subject. In this way you will be given a fun opportunity to learn by doing.
 
 * **Do you want to transmit competences or assess them? Do you want to share or spread active knowledge on a subject or a complex tool or product?**\
-  **Then you should consider becoming a _[Problem Maker](/romeorizzi/TAlight/wiki/Problem-Maker)_ 👨🏼‍🏫**\
+  **Then you should consider becoming a _[Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB)_ 👨🏼‍🏫**\
   You can forge your content in the form of compelling problems and services. The teachings you will put in there will be sought for and deeply absorbed, and the materials you prepare will be highly reusable.
 
 * **Do you want to become a problem maker but know only one programming language? 👨🏼‍💻**\
@@ -34,16 +34,16 @@ Among its commitments, in our vision come:
 5. possible for teachers to **share and collaborate** on these didactic projects.
 6. **no installation strictly required** for the **problem solvers**.
 
-![image](../../figs/maria-montessory-sociality.jpeg)
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/maria-montessory-sociality.jpeg)
 
 ***
 
 ### Continue your reading:
 
-* [TALight on Browser: replit](/romeorizzi/TAlight/wiki/TALight-Browser-replit)
-* [TALight on your PC: Installation](/romeorizzi/TAlight/wiki/TALight-Installation)
-  * [Installation on Unix Based (Linux, Mac OS, ..)](/romeorizzi/TAlight/wiki/Installation-on-Unix-Based)
-  * [Installation on Windows](/romeorizzi/TAlight/wiki/Installation-on-Windows)
-* [How to use TALight](/romeorizzi/TAlight/wiki/How-to-use-TALight)
-  * [Problem Solver](/romeorizzi/TAlight/wiki/Problem-Solver)
-  * [Problem Maker](/romeorizzi/TAlight/wiki/Problem-Maker)
+* [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
+* [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB)
+  * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/Installation-on-Unix-Based-en-GB)
+  * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/Installation-on-Windows-en-GB)
+* [How to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB)
+  * [Problem Solver](https://github.com/romeorizzi/TALight/wiki/Problem-Solver-en-GB)
+  * [Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB)

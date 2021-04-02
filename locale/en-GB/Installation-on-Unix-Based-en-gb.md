@@ -1,4 +1,4 @@
-If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](/romeorizzi/TAlight/wiki/TALight-Browser-replit)
+If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
 
 ## INSTALLATION ON UNIX BASED (LINUX, MAC OS, ..)
 
@@ -100,9 +100,9 @@ In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and
 
 To change the permissions of a file use the `chmod` bash command. Enter the following command to give execution permission (x) to all users (a).
 
-```bash
+<code>
 chmod a+x rtal
-```
+</code>
 Use `man chmod` to get the help page for the command, where to find out about other options and possibilitis).
 
 </details>
@@ -191,6 +191,6 @@ Either way, when defining the `TAL_HOME` environment variable we assumed that th
 
 ### Continue your reading:
 
-* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](/romeorizzi/TAlight/wiki/TALight-Browser-replit)
-* If you have a Windows as Operating System, then go to [installation on Windows](/romeorizzi/TAlight/wiki/Installation-on-Windows)
-* If you have already installed TALight on your PC, then go to [how to use TALight](/romeorizzi/TAlight/wiki/How-to-use-TALight)
+* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
+* If you have a Windows as Operating System, then go to [installation on Windows](https://github.com/romeorizzi/TALight/wiki/Installation-on-Windows-en-GB)
+* If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB)

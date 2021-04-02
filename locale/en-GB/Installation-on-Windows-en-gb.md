@@ -1,4 +1,4 @@
-If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](/romeorizzi/TAlight/wiki/TALight-Browser-replit)
+If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
 
 ## INSTALLATION ON WINDOWS
 
@@ -28,7 +28,7 @@ For you, Windows user, here are two important pieces of advice to follow in the 
 
 **Where to activate the symlinks for Git Bash:** here is a screenshot of the installation dialogue window where to activate the symlinks for Git Bash.
 
-![image](../../figs/Git_Bash_install_enable_symbolic_links_601x500.png)
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/Git_Bash_install_enable_symbolic_links_601x500.png)
 
 Even if you do not make any other more advanced use of git, having it installed will simplify other steps in the installation process to follow and, more importantly, will allow you to better connect to this repo or other reports (possibly of TALight problems). Even if you do not intend to contribute to their ongoing development, this means that it will be easy for you to maintain updated your local version of their contents and get the new exercises and/or features currently under development. To get the updates just launch the command
 ```
@@ -230,6 +230,6 @@ Either way, when defining the `TAL_HOME` environment variable we assumed that th
 
 ### Continue your reading:
 
-* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](/romeorizzi/TAlight/wiki/TALight-Browser-replit)
-* If you have a Unix Based as Operating System (e.g. Linux, Mac OS, ..), then go to [installation on Unix Based](/romeorizzi/TAlight/wiki/Installation-on-Unix-Based)
-* If you have already installed TALight on your PC, then go to [how to use TALight](/romeorizzi/TAlight/wiki/How-to-use-TALight)
+* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
+* If you have a Unix Based as Operating System (e.g. Linux, Mac OS, ..), then go to [installation on Unix Based](https://github.com/romeorizzi/TALight/wiki/Installation-on-Unix-Based-en-GB)
+* If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB)
