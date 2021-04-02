@@ -87,6 +87,7 @@ sudo apt-get install terminator
 </details>
 
 <details><summary>On Mac OS</summary>
+
 On Mac, <b>the best solution is [iTerm2](https://iterm2.com/)</b>.
 
 After clicking the "download" button on the [iTerm2 official page](https://iterm2.com/), unzipping your file with compression utility available on right click (or writing `unzip filename.zip` on terminal).
@@ -95,6 +96,7 @@ Click on iTerm to open and install, and "Move to Applications Folder". Now, we s
 </details>
 
 <details><summary>On Windows</summary>
+
 On Windows, <b>the best solution is [ConEmu](https://conemu.github.io/)</b>.
 
 After clicking the "download" button on the [ConEmu official page](https://conemu.github.io/), select "ConEmu Preview+Alpha, Installer (32-bit, 64-bit)" as follows:\
@@ -146,7 +148,7 @@ The old way to customize the prompt appearence was to work on the `PROMPT` envir
 
 A minimal useful prompt should show the path and time (and do not forget the environment you are operating into when you activate environments). We suggest you to perform this customization now. Follow [these instructions](https://starship.rs/config/#prompt) on how to do it via starship.
 
-<details><summary><b>The old way (before starship):</b></summary>
+<details><summary><b>The old way (before starship)</b></summary>
 
  We need to open and modify the file `./bashrc` hence we use the command:   
  <code>
