@@ -1,1 +1,0 @@
-# Installare TALight sulla propria macchina
