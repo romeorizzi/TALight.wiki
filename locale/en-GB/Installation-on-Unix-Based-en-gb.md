@@ -1,0 +1,196 @@
+If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
+
+## INSTALLATION ON UNIX BASED (LINUX, MAC OS, ..)
+
+In order to ask for the services of a TALight server you need the four phases listed here below.
+
+## Phase 1: verify to have or install the useful resources (terminal and git)
+
+#### Terminal with a shell like bash or zsh
+You need to have a terminal, but you are on Linux or Mac OS and these are Unix Based Operating Systems. So you are very lucky: **you already have a terminal with a shell like bash or zsh**.
+
+* If you are on **Linux or similar distributions** then you have the program called *Terminal* with the **shell bash**.
+* If you are on **Mac OS** then you have the program called *Terminal* with the possibility to use **shell bash or zsh**. Both shells are compatible with this installation, but if you would like change from bash to zsh or vice versa then the commands that you should use are the following:
+  * ```chsh -s /bin/bash``` change the default shell to original bash
+  * ```chsh -s /bin/zsh``` change the default shell back to zsh
+
+#### Git
+To follow us here in this more advanced section, you first need to set up `git` on your machine. If you did not already have `git`, then we consider this as a first clear example on how TALight prompts towards self-empowerment since `git` is the portal towards open source projects and communities.      
+
+In short, at this stage of this multistage tutorial and at this level of use of TALight you **are required to install `git` on your machine**.
+
+`git` is good to have and, actually, it is quite likely you will need it anyhow, very soon.\
+The [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) of the [Git Community](https://git-scm.com/community) will give you the best updated instructions on how to install this game changer on your machine.
+
+Even if you do not make any other more advanced use of git, having it installed will simplify other steps in the installation process to follow and, more importantly, will allow you to better connect to this repo or other reports (possibly of TALight problems). Even if you do not intend to contribute to their ongoing development, this means that it will be easy for you to maintain updated your local version of their contents and get the new exercises and/or features currently under development. To get the updates just launch the command
+```
+git pull
+```
+from any directory of the repo. (In case you have overwritten some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.) 
+
+However, we also advise you to get at least a rough idea of what git has to offer you. Again, the [Documentation page of the Git community](https://git-scm.com/doc) is an ideal place where to get directions.
+
+
+## Phase 2: clone TALight repository (assuming you have git)
+
+Assuming you have `git` installed on your machine:
+1. open a shell (that is a terminal)
+2. go to your home directory, and enter:
+```bash
+git clone https://github.com/romeorizzi/TALight.git
+```
+to clone the content of this repo.
+Of course, you can achieve the same result by any other means if you prefer.
+
+You can also clone and/or place the TALight folder in any other directory of your preference as long as you interpret the following instructions accordingly.\
+**Note:** cloning is better than downloading since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this is handy since, in order to update to the current version, you can simply go (from a terminal) to any folder of the repo and enter:
+```bash
+git pull
+```
+
+In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
+Of course, you are free to rename it at your will or place it elsewhere as long as you interpret all our instructions (also the following ones) accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git clone` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
+
+
+## Phase 3: obtain the rtal binaries
+
+TALight consists of two programs, the `rtal` client, and the `rtald` server. Both are needed both by the problem solver and by the problem maker. The problem maker will also use the `rtalc` checker.
+After downloading this TALight project public repo, you can either choose to use the binaries made available for your platform (not yet made available at present) or compile them from the source code.\
+How to make these two binaries and the basic on how to use them is explained in the following.
+
+***
+
+#### Rust Turing Arena Light
+This is a Rust implementation of the Turing Arena Light specification. It offers two main programs plus other utilities mainly meant for the problem maker:
+1. `rtal` (the rust implementation of the TA-light client)
+2. `rtald` (the rust implementation of the TA-light daemon)
+3. `rtalc` (the rust implementation of a checker of the consistency of the `meta.yaml` file listing the services of a problem)
+
+Now we explain how to build up all these TALight commands for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
+
+**Building the needed binaries**
+* **You will first need a working installation of the Rust compiler and Cargo.**\
+If you don't already have these, the official service [rustup.rs](https://rustup.rs) from the rust community will guide you with updated instructions through the few simple steps needed to set these up. The service assumes you have a terminal at your disposal.
+* **Once Rust is set up, you have two options for the kinds of builds you intend to obtain.**
+  * The **Relase build** is by far more efficient in term of performances.
+  * The **Debug build** provides you with more detailed information when you use it.
+
+  For what it costs, we actually suggest you to make them both. However, using the debug version (binaries placed in the `~/TALight/rtal/target/debug` folder) rather than the release version (binaries placed in the `~/TALight/rtal/relase/debug` folder) is the best choice and practice, you can switch to the other in those few situations when in need for more performances.
+
+**Debug build**\
+To build this project in debug mode, first move to the directory `rtal` of this repo as downloaded on your local machine, and then issue the command:
+```bash
+cargo build
+```
+You'll then find the built binaries in `target/debug/`.
+
+**Release build**\
+To build this project in release mode, first move to the directory `rtal` of this repo as downloaded on your local machine, and then issue the command:
+```bash
+cargo build --release
+```
+You'll then find the built binaries in `target/release/`.
+
+***
+
+#### Verify rtal works
+In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
+
+<details><summary>How do I give executable permissions?</summary>
+
+To change the permissions of a file use the `chmod` bash command. Enter the following command to give execution permission (x) to all users (a).
+
+<code>
+chmod a+x rtal
+</code>
+Use `man chmod` to get the help page for the command, where to find out about other options and possibilitis).
+
+</details>
+
+You can check this by asking them to display out their main help page.
+
+```bash
+~/TALight/rtal/target/debug/rtal --help
+~/TALight/rtal/target/debug/rtald --help
+~/TALight/rtal/target/debug/rtalc --help
+```
+
+These pages will list out the parameters and subcommands of these three `TALight` commands.
+
+
+## Phase 4: setup of the path environment variable
+
+Having to remember and digit the whole path `~/TALight/rtal/target/debug/` in order to use the `TALight` commands will soon appear too lengthy.
+
+There are many ways to solve this nuisance, we list them out from the fastest fixes to the best ones.
+
+* **Add the path `$HOME/TALight/rtal/target/debug/` to your `PATH` environment variable and define the `TAL_HOME` environment variable**\
+  To do this, enter the following two command lines in the terminal.
+
+  ```bash
+  PATH=$PATH:$HOME/TALight/rtal/target/debug/
+  export TAL_HOME="$HOME/TALight"
+  ```
+  You will have to do this on every terminal from which you want to issue TALight commands.
+
+  If you want this change to apply to all terminals you will light up in the future, them add the following two lines to your `~/.bashrc` file (and to your `~/.zshrc` file if you are on Mac where by default you will be using the `zsh` shell): 
+
+  ```bash
+  export PATH="$PATH:$HOME/TALight/rtal/target/debug"
+  export TAL_HOME="$HOME/TALight"
+  ```
+
+  Notice that this will not take effect on the terminals already open at the time you added the line and saved the new version of your `~/.bashrc` file.
+For example, it will not take effect on the terminal from which you edited the file or launched the editor. If you want to affect also one of these terminals just do:
+
+  ```bash
+  source ~/.bashrc
+  ```
+
+* **Collect the symlinks to all your useful binaries into a folder made accessible through your `PATH` environment variable**\
+  This is a more convenient solution and once the folder has been created you can use it also in the future and will help you mantaining your binaries organized.\
+  This approach can be applied on any platform that allows for simlinks (or hardlinks), like the Unix Based, and in particular Linux and Mac OS:
+  
+  From the terminal, lounch the following commands
+  ```bash
+  mkdir ~/.bin
+  cd ~/.bin
+  ln -s ~/TALight/rtal/target/debug/rtald ~/.bin/
+  ln -s ~/TALight/rtal/target/debug/rtalc ~/.bin/
+  ln -s ~/TALight/rtal/target/debug/rtal ~/.bin/
+  ln -s ~/TALight/TAL_utils/problem_solver/TA_send_txt_file.py ~/.bin/ 
+  ```
+  
+  Then add the following lines at the end of your `~/.bashrc` file (and of your `~/.zshrc` file if you are on Mac where by default you will be using the `zsh` shell).
+
+  ```bash
+  export PATH="$PATH:$HOME/.bin"
+  export TAL_HOME="$HOME/TALight"
+  ```
+  
+  Again, remember that this update will be effective only for terminals you open after having modifyied the `~/.bashrc` file.
+  If you want older terminals to get the update then you can issue from them the command
+  ```bash
+  source ~/.bashrc
+  ```
+\
+Either way and again, you can check that the `TALight` commands are now directly accessible with
+
+```bash
+rtal --help
+```
+and
+
+```bash
+rtald --help
+```
+
+Either way, when defining the `TAL_HOME` environment variable we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
+
+***
+
+### Continue your reading:
+
+* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
+* If you have a Windows as Operating System, then go to [installation on Windows](https://github.com/romeorizzi/TALight/wiki/Installation-on-Windows-en-GB)
+* If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB)
