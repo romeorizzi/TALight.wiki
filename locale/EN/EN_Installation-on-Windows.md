@@ -1,4 +1,4 @@
-If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
+If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)
 
 ## INSTALLATION ON WINDOWS
 
@@ -230,6 +230,6 @@ Either way, when defining the `TAL_HOME` environment variable we assumed that th
 
 ### Continue your reading:
 
-* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
-* If you have a Unix Based as Operating System (e.g. Linux, Mac OS, ..), then go to [installation on Unix Based](https://github.com/romeorizzi/TALight/wiki/Installation-on-Unix-Based-en-GB)
-* If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB)
+* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)
+* If you have a Unix Based as Operating System (e.g. Linux, Mac OS, ..), then go to [installation on Unix Based](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
+* If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
