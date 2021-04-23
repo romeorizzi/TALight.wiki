@@ -2,7 +2,7 @@
 
 TALight is available both using a simple browser and installing some tools that it allow you to use it on your pc. Make one or other choice doesn't imply escluding the opposite one: if you choice using TALight through browser, but after you note that you like it you want install on your pc there are no problem. You can switch your mode of using like you prefer.
 
-All this only if you choose to be a **Problem Solver**, so if you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser. To know how to do it check [this guide](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB).
+All this only if you choose to be a **Problem Solver**, so if you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser. To know how to do it check [this guide](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit).
 
 In opposite, if you want be a **Problem Maker** or you don't want use the TALight's services through a browser, you should/can download and install the programs on your PC, and the guide in this page is for you.
 
@@ -18,12 +18,12 @@ All this, besides possibly springing you to become a proficient problem solver, 
 The installation guide is unique, but the specific commands dependence from the Operating System that you have on your PC.
 Please, you choose between: 
 
-* [Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/Installation-on-Unix-Based-en-GB)
-* [Windows](https://github.com/romeorizzi/TALight/wiki/Installation-on-Windows-en-GB)
+* [Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
+* [Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
 
 ***
 
 ### Continue your reading:
 
-* If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB)
-* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/TALight-Browser-replit-en-GB)
+* If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
+* If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)
