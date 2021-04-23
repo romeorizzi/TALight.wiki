@@ -17,23 +17,21 @@ From this framework you can organize and offer smooth interactive didactic paths
 * **Do you want to transmit competences or assess them? Do you want to share or spread active knowledge on a subject or a complex tool or product?**\
   **Then you should consider becoming a _Problem Maker_.**\
   You can forge your content in the form of compelling problems and services. The teachings you will put in there will be sought for and deeply absorbed, and the materials you prepare will be highly reusable.
-
-* **Do you want to become a problem maker but know only one programming language?**\
-  Yes, the knowledge or the willingness to learn even just the basics of one single programming language of your choice, combined with the knowledge of your subject and the willingness to communicate and transmit an alive competence are just enough. If you have them you can already set up to make up an effective interactive problem truly hitting on the key issues that you want to dispel and share.
+  Are you afraid this might require a lot of prerequisites? It does not. The knowledge or the willingness to learn even just the basics of one single programming language of your choice, combined with the knowledge of your subject and the willingness to communicate and transmit an alive competence are just enough. If you have them you can already set up to make up an effective interactive problem truly hitting on the key issues that you want to dispel and share. After following the tutorial for the problem solver and browsing some TALight problems, a tutorial for the problem maker will guide you step by step and so, the more prerequisites you might be actually missing the more you will learn in the journey.
 
 #### In good conclusion...
 
 **TALight is a minimal but powerful and flexible open system for the design, the sharing, the experimentation and the use of interactive didactic problems which offer rich ongoing instant feedback services to the problem solver (the student, or trainee, or employee, or fellow research colleague).**\
-Right now, most problems already available in TALight are of an algorithmic nature. This is mainly because of our own background and because algorithms often represent the ultimate form of archetypal knowledge. However, right now we do not set/state limits on what can be done, and welcome any kind of sensibility and new muses. This repository offers the TALight core plus some example problems working under it. These problems prompt and stimulate the problem solver but are mainly meant to illustrate how making new interesting problems under TALight is in your and in their reach. Yes, we insist on this "also in their reach" both on the solving and on the making side of the coin, which is an important extra-point in our vision. TALight is meant to be simple to work with and highly democratic.
+Right now, most problems already available in TALight are of an algorithmic nature. This is mainly because of our own background and because algorithms often represent the ultimate form of archetypal knowledge. However, right now we do not set/state limits on what can be done, and welcome any kind of sensibility and new muses. This repository offers the TALight core plus some example problems working under it. These problems prompt and stimulate the problem solver but are mainly meant to illustrate how making new interesting problems under TALight is in your reach. Actually, we insist: also in the reach of many problem solvers is not only the solving but also the making side of the coin, which is an important extra-point in our vision. TALight is meant to be simple to work with and highly democratic.
 
-Among its commitments, in our vision come:
+A well done problem pays care to a few sensible principles:
 
-1. **no one left behind**: the feedback provided to the students should be rich and stimulating.
-2. **brake on through to the other side**: when solving problems and interacting with the system, problem solvers should grow autonomous and get the desire and competence to become problem makers on their own. In fact, this will be the true mark on how much they have learned and grown.
-3. to be a problem maker the knowledge of **one single programming language of your choice** (and just the basics of it) should be enough. Our ambitions are high, we know that competences, experience, and knowledge can go much beyond the mere tools.
-4. possible to design **didactic projects articulated** on problems meant as Montessori games.
-5. possible for teachers to **share and collaborate** on these didactic projects.
-6. **no installation strictly required** for the **problem solvers**.
+1. **no one left behind**: the feedback provided to the students should be rich and supportive. Yes, always stimulating, but also make sure no dead point or situation of stale might arise for a problem solver. Always explain with clarity what is the problem in a faulty interaction by the problem solver. Let the problem solver ask for the degree of feedback he might be in need of. But also, and of course, trust he will have a preference for non spoilering feedback and do your best to provide such.
+2. **brake on through to the other side**: when solving problems and interacting with the system, problem solvers should grow autonomous and get the desire and competence to become problem makers on their own. In fact, this will be the true mark on how much they have learned and grown. And teaching is so much more rewarding when collaboration arises.
+3. **didactic projects articulated into problems** might be better than single problems. Consider going for them when a problems begins to explode with too many services and variations.
+5. **sharing and collaborating** on these didactic projects might be highly motivating and rewarding for teachers and an occasion to brake isolation.
+6. **your students might actually learn more if you involve them as collaborators** and this might help to solve many problems and deviations of our school systems. 
+7. **no installation should be required from problem solvers in the early grades of school**. Didactic toys running in browsers are more than enough to stimulate various competences and deliver a wide range of teachings. And kids also have a lot to play with their bodies and other dimensions. Outliers can always move to materials designed for older kids.    
 
 ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/maria-montessory-sociality.jpeg)
 
