@@ -2,20 +2,20 @@
 
 ## What is TALight
 
-Teaching, learning and exploring are highly and deeply interconnected activities and part of our every day life and needs. 
+Teaching, learning, exploring and playing are highly and deeply interconnected activities and part of our every day life and needs. It might happen that under the pressure of a competitive world this unity is lost and even entirely missed by several agents. It so happens that even wonderful toys and opportunities like computers might end up having little if not adverse impact on this table. TALight explores an approach for the mining and making of Montessori's games out from the nowadays large and economic availability of electronic devices.
 
 Are you a teacher/student/researcher/parent/employer/employee/executive passionate about acquiring and/or transmitting some problem solving competences, techniques, methods or skills? Do you want to acquire new competences in a lively, concrete and effective way? Do you want to promote them so that they come to new life in your children/students/employees/clients/customers/citizens? Would you like to promote your discoveries or products? Would you like to propose an interesting and instructive challenge, or organize a selection or recruiting campaign reaching to the alive ones?
 
 
-**In all these cases TALight offers you a great tool and option to consider. TALight is an open framework and approach for making up your favorite problem into a fully fledged didactic inclusive Montessori toy 🎲**\
-From this framework you can organize and offer smooth interactive didactic paths and automatic feedback services supporting autonomous exploration and learning. Also the social and collaborative dimensions of the process of learning and making are empowered. The development of problems in git repositories can be shared among problem makers scattered around the world or proposed to your students or pals in the form of collaborative projects. These repositories can be public or private and still be made accessible to the precise degree set by the problem maker, and in various modalities. The TALight platform itself is public as open source.
+**In all these cases TALight offers you a main tool and option to consider. TALight is an open framework and approach for making up your favorite problem into a fully fledged didactic inclusive Montessori toy 🎲.**\
+From this framework you can organize and offer smooth interactive didactic paths and automatic feedback services supporting autonomous exploration and learning. Also the social and collaborative dimensions of the process of learning and making are empowered. The development of problems in git repositories can be shared among problem makers scattered around the world or proposed to your students or pals in the form of collaborative projects. These repositories can be public or private. Even in the second case, their services can be made accessible to the precise degree set by the problem maker, and in various modalities. The TALight platform itself is public and freely available as open source.
 
 * **Do you want to acquire new competences?**\
-  **Then we refer to you as a _[Problem Solver](https://github.com/romeorizzi/TALight/wiki/Problem-Solver-en-GB)_ 👨🏼‍🎓**\
-  If you can find out the content for you under TALight, then both an active in-depth learning experience and pure fun are assured. If no such content is already available, then think about making it while you progress in the subject. In this way you will be given a fun opportunity to learn by doing.
+  **Then we refer to you as a _Problem Solver_.**\
+  If you can find out the content for you in a TALight collection of problems, then both an active in-depth learning experience and pure fun are assured. If no such content is already available, then think about making it yourself while progressing in the subject. In this way you will be given a fun opportunity to actively learn by doing.
 
 * **Do you want to transmit competences or assess them? Do you want to share or spread active knowledge on a subject or a complex tool or product?**\
-  **Then you should consider becoming a _[Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB)_ 👨🏼‍🏫**\
+  **Then you should consider becoming a _Problem Maker_.**\
   You can forge your content in the form of compelling problems and services. The teachings you will put in there will be sought for and deeply absorbed, and the materials you prepare will be highly reusable.
 
 * **Do you want to become a problem maker but know only one programming language?**\
