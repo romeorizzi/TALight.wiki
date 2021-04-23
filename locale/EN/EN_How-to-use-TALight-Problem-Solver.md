@@ -32,7 +32,7 @@ To operate with problems you have on your local machine, you first activate the 
 
 #### How to correctly set the environment variable `RUST_LOG=info`
 We first show you a way to do it that works on the standard shells of Linux or Mac (`bash`, `sh` or `zsh`). It therefore works also on Windows since we assume you operate from the terminal you have installed together with `git`. It can also work on every terminal that allows you to switch to a bash shell by means of a `bash` command invocation.\
-If you have read the [installation guide](https://github.com/romeorizzi/TALight/wiki/TALight-Installation-en-GB) then you know what we are saying.
+If you have read the [installation guide](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) then you know what we are saying.
 
 Insert the following command in the terminal from where you intend to launch the daemon `rtald` and monitor its interactions and working: 
 ```bash
@@ -293,10 +293,10 @@ rtal connect -e sum free_sum -- free_sum_mysimplebot
 Where the excutable binary `free_sum_mysimplebot` could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
 
 ## Other commands to prove the available functionalities
-If you would like discover other commands go to [How to use TALight](https://github.com/romeorizzi/TALight/wiki/How-to-use-TALight-en-GB).
+If you would like discover other commands go to [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight).
 
 ***
 
 ### Continue your reading:
 
-* If you want discover what Problem Maker can do then you continue your reading with the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/Problem-Maker-en-GB) tutorial.
+* If you want discover what Problem Maker can do then you continue your reading with the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Maker) tutorial.
