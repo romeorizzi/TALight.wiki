@@ -25,7 +25,7 @@ From this framework you can organize and offer smooth and inclusive interactive 
 ___
 This repository offers the TALight core plus some example problems working under it. Have a look at our `tutorial collection` to get a feeling about the kind of didactic problems you can cook up yourself with TALight, or what are the features and advantages of the didactic paths and problems you might (in the future of our dreams) find in TALight collections hosted in the cloud to be publicly available as services.
 
-These problems prompt and stimulate the problem solver but are mainly meant to illustrate how making new interesting problems under TALight is in your reach. Actually, we insist: also in the reach of many problem solvers is not only the solving but also the making side of the coin, which is an important extra-point in our vision. TALight is meant to be simple to work with and highly democratic. When discovering and learning are placed in the center it is not only natural but also fully auspicable that these role distinctions dynamically evolve.
+These problems prompt and stimulate the problem solver but are also meant to illustrate how making new interesting problems under TALight is in your reach. And actually, some making might also be in the reach of you problem solvers, which is an important extra-point in our vision. TALight is meant to be simple to work with and highly democratic. When discovering and learning are placed in the center it is only natural and fully auspicable that these role distinctions dynamically evolve, and TALight might reveal a catalyst and a source of opportunities under this respect.
 
 A well done problem pays care to a few sensible principles:
 
