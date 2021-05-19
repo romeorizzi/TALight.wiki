@@ -45,6 +45,7 @@ A well done problem pays care to a few sensible principles:
 
 This repository offers the TALight core plus some example problems working under it. Have a look at our `tutorial collection` to get a feeling about the kind of didactic problems and paths you can either find or cook up yourself with TALight, or what are their main features and advantages. In the future of our dreams we will also link from here the TALight problem collections either publically available in full or hosted in the cloud to be publicly accessible as services.
 
+Right now, most problems already available in TALight are of an algorithmic nature. This is mainly because of our own background and teaching subjects, and because algorithms often represent the ultimate form of archetypal knowledge. However, right now we do not set/state limits on what can be done, and welcome any kind of sensibility and new muses. 
 
 ***
 
