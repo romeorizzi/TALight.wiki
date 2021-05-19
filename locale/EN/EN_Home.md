@@ -2,7 +2,7 @@
 
 ## What is TALight
 
-Teaching, learning, exploring and playing are highly and deeply interconnected activities and part of our every day life and needs. It might happen that under the pressure of a competitive world this unity is lost and even entirely missed by several agents. It so happens that even wonderful toys and opportunities like computers might end up having little if not adverse impact on this table. TALight explores an approach for the mining and making of Montessori's games out from the nowadays large and economic availability of electronic devices.
+Teaching, learning, exploring and playing are highly and deeply interconnected activities and part of our every day life and needs. It might sometimes happen that under the pressure of economic priorities in a competitive and confused world this unity is lost and even entirely missed by several agents and decision makers. It so happens that even wonderful toys and opportunities like computers might not be proposed and used for their best on this table. TALight explores an approach for the making and deployment of Montessori's games out from the nowadays large and economic availability of electronic devices.
 
 Are you a teacher/student/researcher/parent/employer/employee/executive passionate about acquiring and/or transmitting some problem solving competences, techniques, methods or skills? Do you want to acquire new competences in a lively, concrete and effective way? Do you want to promote them so that they come to new life in your children/students/employees/clients/customers/citizens? Would you like to promote your discoveries or products? Would you like to propose an interesting and instructive challenge, or organize a selection or recruiting campaign reaching to the alive ones?
 
