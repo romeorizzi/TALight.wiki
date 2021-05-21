@@ -1,6 +1,6 @@
 ### Welcome to the TALight english wiki!
 
-In the menu on the right, click the flag to switch to the pages in your language. The index allows direct access to a section.
+In the menu on the right, click on a flag to switch to the pages in that language. The index below the flags allows direct access to a section.
 
 ## Which section should I go?
 
