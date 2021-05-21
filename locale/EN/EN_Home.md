@@ -49,7 +49,7 @@ Right now, most problems already available in TALight are of an algorithmic natu
 
 ***
 
-### Continue your reading:
+### Directions:
 
 * [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)
 * [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)

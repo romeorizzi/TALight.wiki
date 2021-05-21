@@ -297,6 +297,6 @@ If you would like discover other commands go to [How to use TALight](https://git
 
 ***
 
-### Continue your reading:
+### Directions:
 
 * If you want discover what Problem Maker can do then you continue your reading with the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Maker) tutorial.

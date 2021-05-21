@@ -23,7 +23,7 @@ Please, you choose between:
 
 ***
 
-### Continue your reading:
+### Directions:
 
 * If you have already installed TALight on your PC, then go to [how to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
 * If you don't want or you can't download and install programs on your PC you can use the TALight's services through a browser, then go to [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)

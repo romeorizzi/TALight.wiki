@@ -152,6 +152,6 @@ On Windows you can also use any utility like 7-Zip or WinZip.
 
 ***
 
-### Continue your reading:
+### Directions:
 
 * Even if you aim at the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Maker) role we suggest you to first exploit the [Problem Solver](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Solver) to better understand his principal role and the interaction that you should have with he.
