@@ -1,13 +1,13 @@
 ### Welcome to the TALight english wiki!
 
-In the menu on the right, click on a flag to switch to the pages in that language. The index below the flags allows direct access to a section.
+In the menu on the right, click on a flag to switch to the pages in that language. The index below the flags allows direct access to a section of this Wiki.
 
-## Which section should I go?
+## Which section should I go first?
 
-If you need to first acquire the what for TALight, where it could differ from other systems for competitive programing like CMS, then we direct you to Section [What is TALight - general introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction). After this read, consider also the possibility to try some of the TALight problems from your browser (see Section [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)). While installing TALight on your local machine offers you the best of it, this might offer you the chance to quickly get a first impression.
+If you need to first acquire what TALight is about, then we direct you to Section [What is TALight - general introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction). After this read, consider also the possibility to try some of the TALight problems from your browser (see Section [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)). While installing TALight on your local machine offers you the best of it, this might offer you the chance to quickly get a first impression, possibly even from a tablet or a smartphone. Be only told that different way of access impact on the experience one can make. Though TALight is different and not meant for competitions, we recommend you to start from this section if you have no experience of systems and platforms for competitive programing, like CMS or HakerRank, which propose problems, test the programs written for their solutions, and provide feedback in the form of scores. Also, try to get at least the main points where TALight differs from these systems.  
+
 
 If you are already seriously motivated about giving TALight a try, and have a machine (Windows, Mac, Unix) on which you have permissions to install things, then start by installing TALight and then try it out on some of the example problems from the tutorial.  
-
 
 ***
 
