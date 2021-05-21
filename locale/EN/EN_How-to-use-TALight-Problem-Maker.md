@@ -1,16 +1,19 @@
 ## HOW TO USE TALIGHT: PROBLEM MAKER
 
-**If you are a Problem Maker, usually is a teacher or a senior student, then you are at right place!**
+**A problem maker is whom aspires to transmit a competence. It might be either an employer, or a trainer, or a teacher, or a senior trainee or student. If you want to try yourself as a problem maker then you are at right place!**
 
-**If you didn't read it yet, we suggest you to first explore the [Problem Solver](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Solver)** to better understand his principal role and the interaction that you should have with he.
+The prerequisites are:
+* you have already made a full installation of TALlight on your local machine;
 
-**To the problem maker**\
+* you have already played with some TALight problems as a problem slver, so that you have a first idea on what these problems might be about.
+
+
+
+We suggest you to consider sharing your repos with collaborators (and consider having your students among them). This might allow for better and new opportunities and energies to come to life. You can collaborate with teachers spread elsewhere in your country but committed to the same topic. This opens the possibility to really join the forces for the design of joint didactic projects and programs and the realization of didactic curricular material.
+
 Publishing a problem collection on a repo might empower the learning experience and enrich the learning opportunity. In particular, your possibility to test everything in local will be enanched. Not only you can now test your bots in local before sending them to the services in the cloud, but now you can also watch them more closely when both ends of this interaction sit on your local machine. Now you can also modify them and add prints to debug the communication protocol that the problem has defined for them to act within.
 All this added possibility to experiment is a precious opportunity to get under the hood by doing and has the further benefit to facilitate the transition from problem solver to problem maker. Making is the best and ultimate way of learning and can also offer opportunities for real projects that turn the evaluation from an artificial and frustrating to a stimulating and really inclusive experience. In the next section we will see how the problems can be fully accessed in the backstage. The problem collection is a public git repo. To follow us there you will need to set up `git` on your machine. If you did not already have `git`, go to [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
 
-Sharing the repo with collaborators (and consider having your students among them) might allow for better and new opportunities and energies to come to life. You can collaborate with teachers spread elsewhere in your country but commitment to the same topic. This opens the possibility to really join the forces for the joint design and realization of didactic curricular material.
-
-## Tutorial for the Problem Maker
 Clearly, problem making is an art. More than we can say is already in your hearth and passion. Our only intention here in this section is to smooth your way to acquire our tools.
 
 Take a problem you have to:
@@ -65,3 +68,16 @@ There is also a service for checking whether a `meta.yaml` file is fit:
 rtalc ~/TALight/example_problems/tutorial/sum
 ```
 it should out no line of error since/when this file is ok. The path it takes as argument is the path of the folder containing the `meta.yaml` file organizing the services of the problem.
+
+### Directions:
+
+* [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
+* [TALight - Wiki Home](https://github.com/romeorizzi/TALight/wiki/EN_Home)
+* [What is TALight - general introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction)
+* [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)
+* [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
+  * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
+  * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
+* [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
+  * [Problem Solver](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Solver)
+  * [Problem Maker](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Maker)
