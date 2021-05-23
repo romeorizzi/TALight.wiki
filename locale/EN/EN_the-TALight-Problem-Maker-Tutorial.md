@@ -13,9 +13,9 @@ The prerequisites are:
 
 This section of the Wiki does not have a structure yet. We will take some time to sort out the few ideas we have begun collecting here. Right now we are conducting our first experimentations with the design and making of TALight problem.  
 
-We recommend you to take close inspiration (and also sheer borrow shared code) from the examples before developing your own solutions that might isolate you. We also recommend you to share what you develope. In this way, you might get extra motivations and even unexpected help. This is a general truth both in the world of open software but also in the education sector.
+We recommend you to take close inspiration (and also sheer borrow shared code) from the examples before developing your own solutions that might isolate you. Similarly, we also recommend you to share what you develope. In this way, you might get extra motivations and even unexpected help. This is a general truth both in the world of open software but also in the education sector.
 
-The problems in  our `tutorial collection` prompt and stimulate the problem solver but are also meant to illustrate how making new interesting problems under TALight is in your reach. And actually, some making might also be in the reach of you problem solvers, which is an important extra-point in our vision. TALight is meant to be simple to work with and highly democratic. When discovering and learning are placed in the center it is only natural and fully auspicable that these role distinctions dynamically evolve, and TALight might reveal a catalyst and a source of opportunities under this respect.
+The problems in our `tutorial collection` prompt and stimulate the problem solver but are also meant to illustrate how making new interesting problems under TALight is in your reach. And actually, some making might also be at reach of your problem solvers, which is an important extra-point in our vision. TALight is meant to be simple to work with and highly democratic. When discovering and learning are placed in the center it is only natural and fully auspicable that these role distinctions dynamically evolve, and TALight might reveal a catalyst and a source of opportunities under this respect.
 
 A well done problem pays care to a few sensible principles:
 
