@@ -1,7 +1,7 @@
 ## HOW TO USE TALIGHT
 
 In all the examples we offer in this tutorial we assume the use of a POSIX-like shell.\
-Even if you aim at the [Problem Maker](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Maker) role we suggest you to first exploit the [Problem Solver](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Solver) to better understand his principal role and the interaction that you should have with he.
+Even if you aim at the [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial) role we suggest you to first exploit the [The Problem Solver Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial) to better understand his principal role and the interaction that you should have with he.
 
 ## Introduction
 
@@ -21,9 +21,9 @@ In this tutorial we start with examples concerning modality 1 since all main fea
 In particular, this is certainly true with the problems of this tutorial that are entirely public and already downloaded with this repo.
 Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`.
 
-* **As a [Problem Solver](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Solver)**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
+* **As a [The Problem Solver Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial)**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
 
-* **As a [Problem Maker](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Maker)**, you should consider offering the services for a problem from an internet server when your aim is to manage a competition, scouting selection, exam, or you want to offer a challenge through the internet with some control on the flow of information (for example when with your problems you want to instruct a client to the use of a product). Or possibly when you want to offer a very user friendly and attractive service.
+* **As a [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)**, you should consider offering the services for a problem from an internet server when your aim is to manage a competition, scouting selection, exam, or you want to offer a challenge through the internet with some control on the flow of information (for example when with your problems you want to instruct a client to the use of a product). Or possibly when you want to offer a very user friendly and attractive service.
 
 When creating a problem and designing, implementing and experimenting its services within `TALight` you do not need to offer these services online through an internet server. You can experiment them in local and share them by other means with other problem solvers or makers and collaborators to that project. Each of these recipients will have the possibility to make them alive in local with the open source `TALight` platform.
 In good conclusion, you need modality 2 almost only to offer a service on the web for problems where some services to the problem solver require pieces that for some reason you do not want to make public. Though the example problems are fully public (you download them as a whole with this repo), still their directory structure is organized as they were not. In the public directory of a problem it is customary to place links to all the materials of the problem that can be made public without spoilering in any way the problem (as for its intended use). 
@@ -158,11 +158,11 @@ On Windows you can also use any utility like 7-Zip or WinZip.
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Home](https://github.com/romeorizzi/TALight/wiki/EN_Home)
-* [What is TALight - general introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction)
-* [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)
-* [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
+* [What is TALight - General Introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction)
+* [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser)
+* [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
   * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
   * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
 * [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
-  * [Problem Solver](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Solver)
-  * [Problem Maker](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight-Problem-Maker)
+  * [The Problem Solver Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial)
+  * [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)
