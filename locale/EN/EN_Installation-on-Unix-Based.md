@@ -4,7 +4,7 @@ If you don't want or can not download and install programs on your PC then you c
 
 In order to ask for the services of a TALight server you need the four phases listed here below.
 
-## Phase 1: verify to have or install the useful resources (terminal and git)
+#### Step 1: install the useful resources (terminal and git)
 
 #### Terminal with a shell like bash or zsh
 You need to have a terminal, but you are on Linux or Mac OS and these are Unix Based Operating Systems. So you are very lucky: **you already have a terminal with a shell like bash or zsh**.
@@ -14,42 +14,39 @@ You need to have a terminal, but you are on Linux or Mac OS and these are Unix B
   * ```chsh -s /bin/bash``` change the default shell to original bash
   * ```chsh -s /bin/zsh``` change the default shell back to zsh
 
-#### Git
-To follow us here in this more advanced section, you first need to set up `git` on your machine. If you did not already have `git`, then we consider this as a first clear example on how TALight prompts towards self-empowerment since `git` is the portal towards open source projects and communities.      
+## Step 2: install `git`
 
-In short, at this stage of this multistage tutorial and at this level of use of TALight you **are required to install `git` on your machine**.
+If you are already using `git` than you can skip this step.
+<details>
+<summary>otherwise ...</summary>
+It is most likely that git is already installed by default on your system. You might find this out by issuing the `git --version` and/or the `git --help` commands from a terminal.
 
-`git` is good to have and, actually, it is quite likely you will need it anyhow, very soon.\
-The [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) of the [Git Community](https://git-scm.com/community) will give you the best updated instructions on how to install this game changer on your machine.
+Even if `git` is present that does not mean it has been setup. You can check this out with the command `git config --list` and, in case it is not, then you can set it up following the instructions at [Getting Started - First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup). 
 
-Even if you do not make any other more advanced use of git, having it installed will simplify other steps in the installation process to follow and, more importantly, will allow you to better connect to this repo or other reports (possibly of TALight problems). Even if you do not intend to contribute to their ongoing development, this means that it will be easy for you to maintain updated your local version of their contents and get the new exercises and/or features currently under development. To get the updates just launch the command
-```
-git pull
-```
-from any directory of the repo. (In case you have overwritten some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.) 
+If `git` is not present, then the [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) of the [Git Community](https://git-scm.com/community) will give you the best updated instructions on how to install this game changer on your machine, whatever is your platform (Linux, Mac, Windows, ...). 
 
-However, we also advise you to get at least a rough idea of what git has to offer you. Again, the [Documentation page of the Git community](https://git-scm.com/doc) is an ideal place where to get directions.
+After `git` is installed and set up we also advise you to get at least a rough idea of what git has to offer you. Again, the [Documentation page of the Git community](https://git-scm.com/doc) is an ideal place where to get directions.
+We can also suggest this [introductory video](https://www.youtube.com/watch?v=uR6G2v_WsRA).
 
+The main reasons for you to get into `git` are: not only `git` offers you important facilities (free and robust) like backups and working directories that you can in simplicity share among your devices, and powerful and robust time machines not to loose your work, but it offers you the means to share and collaborate on your projects and, in fact, it is the portal to the world of open source projects (git was designed by Linus Torvalds in order to scale up its projects concerning the development of the Linux operating system to a wide collaborative dimension).
+Not only TALight is open source software, but we foresee and foster that problem makers from different countries/regions (but maybe of a same discipline) might collaborate on more or less open didactic projects.
+</details>
 
-## Phase 2: clone TALight repository (assuming you have git)
+## Step 3: clone this repo
 
-Assuming you have `git` installed on your machine:
-1. open a shell (that is a terminal)
+1. open a shell (that is, a terminal)
 2. go to your home directory, and enter:
 ```bash
 git clone https://github.com/romeorizzi/TALight.git
 ```
-to clone the content of this repo.
-Of course, you can achieve the same result by any other means if you prefer.
+to clone the content of this repo. Of course, you can achieve the same result by any other means if you prefer.
+
+**Note:** Cloning a repo is much better than just downloading it since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this gets handy to you since, in order to get updates you simply issue the `git pull` command from any folder of the repo. With this you will instantly get the new (versions of the) exercises and/or features currently under development. (In case you have overwritten some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.)
 
 You can also clone and/or place the TALight folder in any other directory of your preference as long as you interpret the following instructions accordingly.\
-**Note:** cloning is better than downloading since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this is handy since, in order to update to the current version, you can simply go (from a terminal) to any folder of the repo and enter:
-```bash
-git pull
-```
 
-In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
-Of course, you are free to rename it at your will or place it elsewhere as long as you interpret all our instructions (also the following ones) accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git clone` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
+In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assume that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
+Even in the future, you are free to rename it or move it elsewhere as long as you adapt all our instructions accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git pull` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
 
 
 ## Phase 3: obtain the rtal binaries

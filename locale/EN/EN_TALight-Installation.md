@@ -7,9 +7,9 @@ TALight has a client/server architecture. There are more options on how you can 
 3. connect to a cloud service to operate a remote TALight client `rtal` which will access the services of TALight problems openly deployed in the cloud as above. In principle, this can be done even from a cell phone, but at that point the user experience will be largely compromised. 
 
 Option&nbsp;3 is explored in Section [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser).
-Option&nbsp;2 does not deserve a separate treatment also because it comes about just as a few possible shortcuts that can be briefely mentioned only where pertinent to recall it the instructions for Option&nbsp;1.
+Option&nbsp;2 does not deserve a separate treatment also because it comes about just as a few possible shortcuts that can be taken in case one has reasons to skip the installation of `rtald` and/or `git`.
 
-## step by step instructions for Option&nbsp;1
+## step by step instructions for installing TALight on your PC (Option&nbsp;1)
 
 Though the general things and tools that are needed are the same for every Operating System, still the specific commands and tools, or the best way to perform a certain action unfortunately vary.
 For the step by step tutorial on the Installation choose between: 
