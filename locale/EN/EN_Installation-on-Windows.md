@@ -4,13 +4,15 @@ If you don't want or can not download and install programs on your PC then you c
 
 Here are the steps to follow for a full installation of TALight on Mac OS or Linux (more in general, for machines running a Unix based operating system).
 
-## Step 1: updated your Windows with the 2017 release **Creators Update**. This is a free of charge and very important update. How to check if you already have upgraded to include the Creators Update and how to do it now in case not is [explained here in clear details](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/):
+## Step 1: updated your Windows with the 2017 release **Creators Update**
+
+This is a free of charge and very important update. How to check if you already have upgraded to include the Creators Update and how to do it now in case not is [explained here in clear details](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/):
 
 [https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/)
 
 If you did not know about this update you can get hints on the general empowerment and the new functionalities it brings about and that should be of interest even just for a consumer user [here](https://www.computerhope.com/jargon/c/creators-update.htm) and [here](https://www.howtogeek.com/278132/whats-new-in-windows-10s-creators-update/). Notice however that we are not pressing you to update your drivers, which might always be a different story (if you are happy with your drivers there might be no reason to update them).
 
-## Step 2: activate the "developer mode" ("modalità sviluppatore"):
+## Step 2: activate the "developer mode" ("modalità sviluppatore")
 
 This is not strictly necessary for problem solvers that have no interest neither in becoming problem makers nor in sharing open source projects, but will make your Windows environment a more adequate operating system. In particular, the feature we are interested into is the management of the true symlinks which avoids troubles when collaborating on repos.
 
@@ -19,9 +21,9 @@ You can find the instructions here:
 
 **Note:** when you install Git Bash you are now given your chance to activate the symlinks. If you missed that chance, or had already installed the Git Bash before installing this upgrade, then you should now unistall and reinstall git with the Git Bash as explained in the next section.
 
-## Step 3: verify to have or install the useful resources (git + GitBash terminal emulator)
+## Step 3: verify to have or install git + GitBash terminal emulator
 
-You need two things:
+You need two useful resources:
 1. For sure you need a terminal emulator offering a shell like bash or zsh. Be warned that neither cmd nor Powershell do for it. Also for the rest of this tutorial, when we say "terminal" we do actually mean **terminal** (or **terminal emulator**) and not just a surrogate of it. It should offer a shell like `bash` or `zsh`.
 2. Also, having git is highly desirable (and essentially required if you want to be a problem maker or collaborate on open source projects).
 
@@ -212,7 +214,7 @@ and
 rtald --help
 ```
 
-## Step 7: install ConEmu and get acquainted with convenient terminal
+## Step 7: install ConEmu and get acquainted with a convenient terminal
 
 Given also the client/server architecture of TALight, it will soon come handy (expecially for problem makers) to have a terminal whose panel can be split in two or more.
 
