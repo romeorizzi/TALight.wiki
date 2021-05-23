@@ -1,15 +1,16 @@
 If you don't want or can not download and install programs on your PC then you can access the TALight's services through a browser (go to [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser) to know more)
 
-## INSTALLATION ON UNIX BASED (LINUX, MAC OS, ..)
+## INSTALLATION ON UNIX BASED OPERATING SYSTEMS (LINUX, MAC OS, ..)
 
-In order to ask for the services of a TALight server you need the four phases listed here below.
+Here are the steps to follow for a full installation of TALight on Mac OS or Linux (more in general, for machines running a Unix based operating system).
 
-## Step 1: a convenient terminal
+## Step 1: get acquainted with convenient terminal
 
 Given also the client/server architecture of TALight, it will soon come handy (expecially for problem makers) to have a terminal whose panel can be split in two or more.
-On Mac, the default terminal currently is [iTerm2](https://iterm2.com/) which already has this feature and represents a very good option, but you can keep reading for more alternatives.
+On Mac, the default terminal currently is [iTerm2](https://iterm2.com/) which already has this feature and represents a very good option (but you can keep reading for more alternatives).
 
-On Linux, the most user friendy terminal that does this is `Terminator`. To [install Terminator on Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h):
+On Linux, the most user friendy terminal that does this is `Terminator`. To [install Terminator on Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h) issue the following commands on the bash shell:
+
 ```bash
 sudo add-apt-repository ppa:gnome-terminator
 sudo apt-get update
@@ -22,13 +23,17 @@ Whatever is your operating system, a more powerful and multi-platform solution i
 Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) like `screen`, that may sit on any other basic terminal of your preference. While `Tmux` does not allow session sharing with other users it is however more user-friendly than `screen` and, for this reason, among the two we recommend `Tmux`. TMux is highly configurable, also allowing for projects whose editing is simplified by a [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
 
 
-## Step 2: access to a shell like bash or zsh
+## Step 2: access to a shell like `bash` or `zsh`
 
-In all our step by step instructions in the following we assume the `bash` shell. If you already have this shell, and conform to our choices, then you can simply cut and paste most of our commands. Otherwise you can either adapt them (all shells are equivalent, and it is easy to translat from one to another for basic operations as ours).   
+In all our step by step instructions in the following we assume the `bash` shell. If you already have this shell, and conform to our choices, then you can simply cut and paste most of our commands. Otherwise you can either adapt them (all shells are equivalent, and it is easy to translate from one to another for basic operations as ours) or, most often, you can simply ask the shell that is given to you to emulate the `bash` shell by simply entering the following command:
+
+```t
+bash
+```
 
 On Linux the default shell is usually `bash`, and so there is nothing to add here if you are on Linux.
 
-On Mac OS the default shell is usually `zsh` but you also have the `bash` shell conveniently available (it used to be the default one until recently). Most `bash` commands are also `zsh` commands and for the ones that are not it is very easy to render them somehow else. If this is troubls you, then be told that the *Terminal* application by default on **Mac OS** can either use `bash` or `zsh` as you require. Both shells are compatible with this installation, but if you prefer to change from `bash` to `zsh` or vice versa then the commands that you should use are the following:
+On Mac OS the default shell is usually `zsh` but you also have the `bash` shell conveniently available and you can launch the emulation of a `bash` shell as explained above (it used to be the default one until recently). Moreover, most `bash` commands are also `zsh` commands and for the few ones that are not it is very easy to render them somehow else. As a third option, you can easily set the `bash` as the default shell for the *Terminal* application on **Mac OS**. This can be done as follows:
   * ```chsh -s /bin/bash``` change the default shell to `bash`
   * ```chsh -s /bin/zsh``` change the default shell back to `zsh`
 
@@ -81,7 +86,7 @@ This is a Rust implementation of the Turing Arena Light specification. It offers
 2. `rtald` (the rust implementation of the TA-light daemon)
 3. `rtalc` (the rust implementation of a checker of the consistency of the `meta.yaml` file listing the services of a problem)
 
-Now we explain how to build up all these TALight commands for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
+Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
 
 **Building the needed binaries**
 * **You will first need a working installation of the Rust compiler and Cargo.**\
@@ -182,7 +187,9 @@ For example, it will not take effect on the terminal from which you edited the f
   export PATH="$PATH:$HOME/.bin"
   export TAL_HOME="$HOME/TALight"
   ```
-  
+
+When defining the `TAL_HOME` environment variable we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and elsewhere.
+
   Again, remember that this update will be effective only for terminals you open after having modifyied the `~/.bashrc` file.
   If you want older terminals to get the update then you can issue from them the command
   ```bash
@@ -199,8 +206,6 @@ and
 ```bash
 rtald --help
 ```
-
-Either way, when defining the `TAL_HOME` environment variable we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
 
 ***
 
