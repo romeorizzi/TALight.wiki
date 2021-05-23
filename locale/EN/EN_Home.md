@@ -10,12 +10,12 @@ Assuming that:
 
 1. you have a machine (Windows, Mac, Unix) on which you have permissions to install things,
 
-2. you already have some idea of what the tools and general approach/vision of TALight are meant to offer,
+2. you already have some idea of what TALight and its general approach and vision are meant to offer and achieve,
 
 3. you already have all your motivation to give it a serious try,
 
-then go to Section [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) and opt for a full installation of TALight and (in case you do not already have them) all the important basic tools that empower you both as a computer user in general and in your apprach and experince with TALight in particular (git, a shell, a convenient terminal).
-After this, try out some of the example problems from the tutorial, till you get in the mood and foresee at least some of the possibilities disclosed and in reach for the TALight approach. Even if you aspire to be a problem maker, pretend to be a problem solver at first.
+then go to Section [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) and opt for a full installation of TALight. If you do not already have them in proper place, we will also guide you in the set up of important basic tools like git, a shell, a convenient terminal. TALight will offer you concrete occasions to make use of these tools and motivate you in acquiring new workflows and transversal competences. These tools empower you both as a digital user/consumer in general and in your apprach and experince with TALight in particular.
+After installing in large, try out some of the example problems from the tutorial, till you get in the mood and foresee at least some of the possibilities disclosed and in reach for the TALight approach. Even if you aspire to be a problem maker, pretend to be a problem solver at first.
 You can leave all other sections and options for later consideration, and maybe even help us writing those pages, taking those choices, and finding out new solutions which might work better in your contexts.
 
 
