@@ -4,24 +4,44 @@ If you don't want or can not download and install programs on your PC then you c
 
 In order to ask for the services of a TALight server you need the four phases listed here below.
 
-#### Step 1: install the useful resources (terminal and git)
+## Step 1: a convenient terminal
 
-#### Terminal with a shell like bash or zsh
-You need to have a terminal, but you are on Linux or Mac OS and these are Unix Based Operating Systems. So you are very lucky: **you already have a terminal with a shell like bash or zsh**.
+Given also the client/server architecture of TALight, it will soon come handy (expecially for problem makers) to have a terminal whose panel can be split in two or more.
+On Mac, the default terminal currently is [iTerm2](https://iterm2.com/) which already has this feature and represents a very good option, but you can keep reading for more alternatives.
 
-* If you are on **Linux or similar distributions** then you have the program called *Terminal* with the **shell bash**.
-* If you are on **Mac OS** then you have the program called *Terminal* with the possibility to use **shell bash or zsh**. Both shells are compatible with this installation, but if you would like change from bash to zsh or vice versa then the commands that you should use are the following:
-  * ```chsh -s /bin/bash``` change the default shell to original bash
-  * ```chsh -s /bin/zsh``` change the default shell back to zsh
+On Linux, the most user friendy terminal that does this is `Terminator`. To [install Terminator on Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h):
+```bash
+sudo add-apt-repository ppa:gnome-terminator
+sudo apt-get update
+sudo apt-get install terminator
+```
 
-## Step 2: install `git`
+It is easy to find good tutorials and videos on the use of Terminator in the web.
+
+Whatever is your operating system, a more powerful and multi-platform solution is [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497). Not only this has the extra benefit to be platform independent (bringing Linux, Mac, and Windows on a common ground) but it also allows you to manage sessions.
+Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) like `screen`, that may sit on any other basic terminal of your preference. While `Tmux` does not allow session sharing with other users it is however more user-friendly than `screen` and, for this reason, among the two we recommend `Tmux`. TMux is highly configurable, also allowing for projects whose editing is simplified by a [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
+
+
+## Step 2: access to a shell like bash or zsh
+
+In all our step by step instructions in the following we assume the `bash` shell. If you already have this shell, and conform to our choices, then you can simply cut and paste most of our commands. Otherwise you can either adapt them (all shells are equivalent, and it is easy to translat from one to another for basic operations as ours).   
+
+On Linux the default shell is usually `bash`, and so there is nothing to add here if you are on Linux.
+
+On Mac OS the default shell is usually `zsh` but you also have the `bash` shell conveniently available (it used to be the default one until recently). Most `bash` commands are also `zsh` commands and for the ones that are not it is very easy to render them somehow else. If this is troubls you, then be told that the *Terminal* application by default on **Mac OS** can either use `bash` or `zsh` as you require. Both shells are compatible with this installation, but if you prefer to change from `bash` to `zsh` or vice versa then the commands that you should use are the following:
+  * ```chsh -s /bin/bash``` change the default shell to `bash`
+  * ```chsh -s /bin/zsh``` change the default shell back to `zsh`
+
+
+## Step 3: install `git`
 
 If you are already using `git` than you can skip this step.
 <details>
 <summary>otherwise ...</summary>
+
 It is most likely that git is already installed by default on your system. You might find this out by issuing the `git --version` and/or the `git --help` commands from a terminal.
 
-Even if `git` is present that does not mean it has been setup. You can check this out with the command `git config --list` and, in case it is not, then you can set it up following the instructions at [Getting Started - First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup). 
+Even if `git` is present that does not mean that it has been setup. You can check this out with the command `git config --list` and, in case it is not, then you can set it up following the instructions at [Getting Started - First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup). 
 
 If `git` is not present, then the [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) of the [Git Community](https://git-scm.com/community) will give you the best updated instructions on how to install this game changer on your machine, whatever is your platform (Linux, Mac, Windows, ...). 
 
@@ -32,28 +52,26 @@ The main reasons for you to get into `git` are: not only `git` offers you import
 Not only TALight is open source software, but we foresee and foster that problem makers from different countries/regions (but maybe of a same discipline) might collaborate on more or less open didactic projects.
 </details>
 
-## Step 3: clone this repo
+## Step 4: clone this repo
 
 1. open a shell (that is, a terminal)
-2. go to your home directory, and enter:
+2. go to your home directory (`cd ~`) and enter:
 ```bash
 git clone https://github.com/romeorizzi/TALight.git
 ```
 to clone the content of this repo. Of course, you can achieve the same result by any other means if you prefer.
 
-**Note:** Cloning a repo is much better than just downloading it since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this gets handy to you since, in order to get updates you simply issue the `git pull` command from any folder of the repo. With this you will instantly get the new (versions of the) exercises and/or features currently under development. (In case you have overwritten some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.)
+**Note:** Cloning a repo is much better than just downloading it since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this gets handy to you since, in order to get updates you simply issue the `git pull` command from any folder of the repo. With this you will instantly get the new (versions of the) exercises and/or features currently under development. (In case you have modified some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.)
 
-You can also clone and/or place the TALight folder in any other directory of your preference as long as you interpret the following instructions accordingly.\
-
-In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assume that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
-Even in the future, you are free to rename it or move it elsewhere as long as you adapt all our instructions accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git pull` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
+You can also clone and/or place the TALight folder in any other directory of your preference as long as you interpret the following instructions accordingly. In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assume that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
+Even in the future, you are free to rename or move your folder elsewhere as long as you adapt all our instructions accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git pull` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
 
 
-## Phase 3: obtain the rtal binaries
+## Step 5: obtain the TALight binaries
 
 TALight consists of two programs, the `rtal` client, and the `rtald` server. Both are needed both by the problem solver and by the problem maker. The problem maker will also use the `rtalc` checker.
 After downloading this TALight project public repo, you can either choose to use the binaries made available for your platform (not yet made available at present) or compile them from the source code.\
-How to make these two binaries and the basic on how to use them is explained in the following.
+How to make these binaries and the basic on how to use them is explained in the following.
 
 ***
 
@@ -115,7 +133,7 @@ You can check this by asking them to display out their main help page.
 These pages will list out the parameters and subcommands of these three `TALight` commands.
 
 
-## Phase 4: setup of the path environment variable
+## Step 6: setup of the path environment variable
 
 Having to remember and digit the whole path `~/TALight/rtal/target/debug/` in order to use the `TALight` commands will soon appear too lengthy.
 
