@@ -1,6 +1,6 @@
 ## HOW TO USE TALIGHT: PROBLEM SOLVER
 
-**If you are a Problem Solver, usually is a student, then you are at right place!**
+**A problem solver is a person who wants to get into a problem or subject, to carry an active investigation, and to acquire competence and insight, usually is a student, a trainee, an emplyee or a researcher. Whether you are a problem solver, or aspire to become a problem maker, then you are at right place!**
 
 In this tutorial we start with examples concerning modality in which `rtald` is activated to serve requests concerning problems sitting on your local machine and coming from the local client, since all main features appear there.
 
@@ -11,7 +11,17 @@ As a **Problem Solver**, the time to connect to the internet comes only when you
 
 ## Make sure your default python is python3
 
-First of all, verify that you use python3 as a default python.
+TALight is language agnostic. For sure, the problem solver can code his solutions and bots in the language he prefers.
+Also the problem maker can freely choose the language he prefers to work on but, at least at present, python is the most convenient one for the following reasons:
+
+1. python is an high level language very suitable for fast prototyping. As such, it gives high proficiency while its limitaions do not seem to introduce serious drawbacks nor bottlenecks as for now;
+
+2. all problems we have developed had their first implementation in python, and also the libraries we have organized, which might be of use from other problems. When developing a new problem one tends to borrow code and structure from those already available. 
+
+Now, the problem solver may find it convenient to launch his own server and execute the problem maker python3 code in local rather than asking for those services from a servr in the web.
+This is the reason why it is rquired that the local python is at the right version. 
+
+First of all, verify that on yout local machine you use python3 as the default python.
 
 Use
 ```bash
@@ -38,6 +48,8 @@ Insert the following command in the terminal from where you intend to launch the
 ```bash
 export RUST_LOG=info
 ```
+
+The sorted list of possible options here is: info, debug, trace. 
 
 You can check that the environment variable is set with:  
 ```bash

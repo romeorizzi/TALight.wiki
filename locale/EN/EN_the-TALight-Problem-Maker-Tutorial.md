@@ -3,9 +3,15 @@
 **A problem maker is whom aspires to transmit a competence. It might be either an employer, or a trainer, or a teacher, or a senior trainee or student. If you want to try yourself as a problem maker then you are at right place!**
 
 The prerequisites are:
+
+* you want to transmit or promote some competences or methodology that you understand something about.
+
 * you have already made a full installation of TALlight on your local machine;
 
-* you have already played with some TALight problems as a problem slver, so that you have a first idea on what these problems might be about.
+* you have already played with some TALight problems as a problem solver, so that you have a first idea on what these problems might be about and can potentially reach out and offer.
+
+
+This section of the Wiki does not have a structure yet. We will take some time to sort out the few ideas we have begun collecting here. Right now we are conducting our first experimentations with the design and making of TALight problem.  
 
 We recommend you to take close inspiration (and also sheer borrow shared code) from the examples before developing your own solutions that might isolate you. We also recommend you to share what you develope. In this way, you might get extra motivations and even unexpected help. This is a general truth both in the world of open software but also in the education sector.
 
