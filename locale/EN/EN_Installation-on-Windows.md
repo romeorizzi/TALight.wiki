@@ -2,23 +2,34 @@ If you don't want or can not download and install programs on your PC then you c
 
 ## INSTALLATION ON WINDOWS
 
-In order to ask for the services of a TALight server you need the four phases listed here below.
+Here are the steps to follow for a full installation of TALight on Mac OS or Linux (more in general, for machines running a Unix based operating system).
 
-## Phase 1: verify to have or install the useful resources (GitBash terminal emulator and git)
+## Step 1: updated your Windows with the 2017 release **Creators Update**. This is a free of charge and very important update. How to check if you already have upgraded to include the Creators Update and how to do it now in case not is [explained here in clear details](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/):
 
-#### GitBash terminal emulator with a shell like bash or zsh
-You need to have a terminal emulator because Windows don't have a own terminal with a shell like bash or zsh.
+[https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/)
 
-Be warned that neither cmd nor Powershell do for it. Also for the rest of this tutorial, be told that when we say "terminal" we do actually mean **terminal** (or **terminal emulator**) and not just a surrogate of it. It should offer you a shell like `bash` or `zsh`. However, if you have installed git on your machine, and have been wise enough to opt for the installation that also includes a bash terminal than you already have it. Otherwise, you can get it as follows.
+If you did not know about this update you can get hints on the general empowerment and the new functionalities it brings about and that should be of interest even just for a consumer user [here](https://www.computerhope.com/jargon/c/creators-update.htm) and [here](https://www.howtogeek.com/278132/whats-new-in-windows-10s-creators-update/). Notice however that we are not pressing you to update your drivers, which might always be a different story (if you are happy with your drivers there might be no reason to update them).
 
-Install git (and be wise enough to opt for the installation that also includes the **Git Bash** and the support for the symlinks).
+## Step 2: activate the "developer mode" ("modalità sviluppatore"):
 
-#### Git and GitBash
-To follow us here in this more advanced section, you first need to set up `git` on your machine. If you did not already have `git`, then we consider this as a first clear example on how TALight prompts towards self-empowerment since `git` is the portal towards open source projects and communities.      
+This is not strictly necessary for problem solvers that have no interest neither in becoming problem makers nor in sharing open source projects, but will make your Windows environment a more adequate operating system. In particular, the feature we are interested into is the management of the true symlinks which avoids troubles when collaborating on repos.
+
+You can find the instructions here:
+[https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development](https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development)
+
+**Note:** when you install Git Bash you are now given your chance to activate the symlinks. If you missed that chance, or had already installed the Git Bash before installing this upgrade, then you should now unistall and reinstall git with the Git Bash as explained in the next section.
+
+## Step 3: verify to have or install the useful resources (git + GitBash terminal emulator)
+
+You need two things:
+1. For sure you need a terminal emulator offering a shell like bash or zsh. Be warned that neither cmd nor Powershell do for it. Also for the rest of this tutorial, when we say "terminal" we do actually mean **terminal** (or **terminal emulator**) and not just a surrogate of it. It should offer a shell like `bash` or `zsh`.
+2. Also, having git is highly desirable (and essentially required if you want to be a problem maker or collaborate on open source projects).
+
+Here is how to get them both. If you have installed git on your machine, and have been wise enough to opt for the installation that also includes a bash terminal than you already have it (but you should repeat that installation if done before the Creators Update and the upgrade to Developer Mode). Otherwise, you can get git + GitBash now as follows.
 
 The [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) of the [Git Community](https://git-scm.com/community) will give you the best updated instructions on how to install this game changer on your machine.
 
-For you, Windows user, here are two important pieces of advice to follow in the installation process:
+Here are two important pieces of advice to follow in the installation process:
 
 1. **Follow their suggestion (and default option) to get the Git Bash**\
 (as they say: "We’ll learn more about those things a little later, but suffice it to say they’re things you want.").
@@ -30,56 +41,31 @@ For you, Windows user, here are two important pieces of advice to follow in the 
 
 ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/Git_Bash_install_enable_symbolic_links_601x500.png)
 
-Even if you do not make any other more advanced use of git, having it installed will simplify other steps in the installation process to follow and, more importantly, will allow you to better connect to this repo or other reports (possibly of TALight problems). Even if you do not intend to contribute to their ongoing development, this means that it will be easy for you to maintain updated your local version of their contents and get the new exercises and/or features currently under development. To get the updates just launch the command
-```
-git pull
-```
-from any directory of the repo. (In case you have overwritten some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.) 
+Even if you do not make any other more advanced use of git, having it installed will simplify other steps in the installation process to follow and, more importantly, will allow you to better connect to this repo or other reports (possibly of TALight problems). Even if you do not intend to contribute to their ongoing development, this means that it will be easy for you to maintain updated your local version of their contents and get the new exercises and/or features currently under development.
 
-However, we also advise you to get at least a rough idea of what git has to offer you. Again, the [Documentation page of the Git community](https://git-scm.com/doc) is an ideal place where to get directions.
+After `git` is installed and set up we also advise you to get at least a rough idea of what git has to offer you. Again, the [Documentation page of the Git community](https://git-scm.com/doc) is an ideal place where to get directions.
+We can also suggest this [introductory video](https://www.youtube.com/watch?v=uR6G2v_WsRA).
 
+The main reasons for you to get into `git` are: not only `git` offers you important facilities (free and robust) like backups and working directories that you can in simplicity share among your devices, and powerful and robust time machines not to loose your work, but it offers you the means to share and collaborate on your projects and, in fact, it is the portal to the world of open source projects (git was designed by Linus Torvalds in order to scale up its projects concerning the development of the Linux operating system to a wide collaborative dimension).
+Not only TALight is open source software, but we foresee and foster that problem makers from different countries/regions (but maybe of a same discipline) might collaborate on more or less open didactic projects.
 
-## Phase 2: clone TALight repository (assuming you have git)
+## Step 4: clone this TALight repository
 
-Assuming you have `git` installed on your machine:
-1. open a shell (that is, a terminal, or cmd, or power shell)
-2. go to your home directory, and enter:
+1. open a shell (that is, a terminal)
+2. go to your home directory (`cd ~`) and enter:
 ```bash
-git clone https://github.com/romeorizzi/TALight.git
+git clone -c core.symlinks=true https://github.com/romeorizzi/TALight.git
 ```
-to clone the content of this repo.
-Of course, you can achieve the same result by any other means if you prefer.
+to clone the content of this repo. Of course, you can achieve the same result by any other means if you prefer.
 
-You can also clone and/or place the TALight folder in any other directory of your preference as long as you interpret the following instructions accordingly.\
-**Note:** cloning is better than downloading since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this is handy since, in order to update to the current version, you can simply go (from a terminal) to any folder of the repo and enter:
-```bash
-git pull
-```
+**Note:** Cloning a repo is much better than just downloading it since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this gets handy to you since, in order to get updates you simply issue the `git pull` command from any folder of the repo. With this you will instantly get the new (versions of the) exercises and/or features currently under development. (In case you have modified some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.)
 
-In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
-Of course, you are free to rename it at your will or place it elsewhere as long as you interpret all our instructions (also the following ones) accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git clone` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
+You can also clone and/or place the TALight folder in any other directory of your preference as long as you interpret the following instructions accordingly. In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assume that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
+Even in the future, you are free to rename or move your folder elsewhere as long as you adapt all our instructions accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git pull` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
 
 #### Two notes of strict attention for Windows users
-This TAL repo makes use of symlinks since they help avoding unnecessary and undesirable duplications of files and help keeping things well organized and readily accessible.
-
-1. **This means that for cloning it propery on Windows, after having opened the git bash as Administrator, you must launch the clone command with the correct parameter.** More precisely:
-
-   ```bash
-   git clone -c core.symlinks=true https://github.com/romeorizzi/TALight.git
-   ```
-   
-   Still, if you also intend to contribute to a git repo (act also pushes and not only pulls and clones), then be told that until recent versions of Windows 10, Windows could not manage symlinks in a fully satisfactory way.
-However, since a relatively recent version of Windows it is now possible (and we recommend you to do so) to activate the management of the true symlinks by activating the "developer mode" ("modalità sviluppatore"):
-
-   [https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development](https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development)
-
-   In order to have this possibility your Windows 10 should have been updated to the 2017 release (Creators Update, a free of charge and important update). How to check if you already have upgraded to include the Creators Update and how to do it now in case not is [explained here in clear details](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/):
-
-   [https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/)
-
-   If you did not know about this update you can get hints on new functionalities even just as a consumer user [here](https://www.computerhope.com/jargon/c/creators-update.htm) and [here](https://www.howtogeek.com/278132/whats-new-in-windows-10s-creators-update/). Notice however that we are not pressing you to update your drivers, which might always be a different story (if you are happy with your drivers there might be no reason to do that).
-
-   Also, when you install Git Bash you are given you chance to activate the symlinks. If you missed that chance, unistall and reinstall git with the Git Bash as explained in the previous section.
+This TAL repo makes use of symlinks since they help avoding unnecessary and undesirable duplications of files and help keeping things well organized and readily accessible. Be aware that until recent versions of Windows 10, Windows could not manage symlinks in a fully satisfactory way.
+However, since a relatively recent version of Windows it is now possible (and we recommend you to do so) to activate the management of the true symlinks by activating the "developer mode" ("modalità sviluppatore"). All these things are explained in a previous step. If you did not know about this update when you install git then you should now unistall it and reinstall as explained more above.
 
 2. **Windows uses '\\' instead of '/'** (like Unix Based or also like in the URLs you access from your browser) **in order to separate the names of the folders and subfolders encountered when walking along a path to a resource (file or folder) located in your filesystem**. Therefore, if you are on Windows, you should write `~\TALight` instead of `~/TALight` and interpret writings like `~/yourpath/text` as if we had written `~\yourpath\text` in this tutorial. In other words, you should adapt our instructions accordingly to this notice (and also further adapt these paths in case you have placed the `TALight` cloned repo in a place other than the one we assume.
 Your home is where you get if you ask for it with
@@ -94,7 +80,7 @@ Your home is where you get if you ask for it with
    cd ~
    ```
 
-## Phase 3: obtain the rtal binaries
+## Step 5: obtain the rtal binaries
 
 TALight consists of two programs, the `rtal` client, and the `rtald` server. Both are needed both by the problem solver and by the problem maker. The problem maker will also use the `rtalc` checker.
 After downloading this TALight project public repo, you can either choose to use the binaries made available for your platform (not yet made available at present) or compile them from the source code.\
@@ -108,7 +94,7 @@ This is a Rust implementation of the Turing Arena Light specification. It offers
 2. `rtald` (the rust implementation of the TA-light daemon)
 3. `rtalc` (the rust implementation of a checker of the consistency of the `meta.yaml` file listing the services of a problem)
 
-Now we explain how to build up all these TALight commands for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
+Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
 
 **Building the needed binaries**
 * **You will first need a working installation of the Rust compiler and Cargo.**\
@@ -155,7 +141,7 @@ You can check this by asking them to display out their main help page.
 These pages will list out the parameters and subcommands of these three `TALight` commands.
 
 
-## Phase 4: setup of the path environment variable
+## Step 6: setup of the path environment variable
 
 Having to remember and digit the whole path `~/TALight/rtal/target/debug/` in order to use the `TALight` commands will soon appear too lengthy.
 
@@ -205,6 +191,8 @@ For example, it will not take effect on the terminal from which you edited the f
   export TAL_HOME="$HOME/TALight"
   ```
   
+When defining the `TAL_HOME` environment variable we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and elsewhere.
+
   Again, remember that this update will be effective only for terminals you open after having modifyied the `~/.bashrc` file.
   If you want older terminals to get the update then you can issue from them the command
   ```bash
@@ -224,7 +212,31 @@ and
 rtald --help
 ```
 
-Either way, when defining the `TAL_HOME` environment variable we assumed that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
+## Step 7: install ConEmu and get acquainted with convenient terminal
+
+Given also the client/server architecture of TALight, it will soon come handy (expecially for problem makers) to have a terminal whose panel can be split in two or more.
+
+On Windows, an excellent solution is [ConEmu](https://conemu.github.io/).
+
+<details><summary>Avvio all'uso di ConEmu</summary>
+
+Dopo aver pigiato il tasto "Download" offerto sulla [pagina ufficiale di ConEmu)](https://conemu.github.io/), seleziona "ConEmu Preview+Alpha, Installer (32-bit, 64-bit)" come raffigurato di seguito:
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/ConEmu_download.png)
+e procedi con l'installazione.
+
+Al momento dell'utilizzo di ConEmu (in particolar modo a partire dal paragrafo della repo denominato "STARTING THE TALight DAEMON") assicurarsi di aprire bash di Git (non la shell cmd che ha i suoi ben noti limiti) nel seguente modo:
+
++ digita sulla tastiera "Win+Shift+W" (o scegliere l'opzione "Finestra nuova console")
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console1.png)
+
++ assicurati di avere nella selezione per la nuova console la bash di GIT e spuntare l'opzione per dividere lo schermo
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console2.png)
+In questo modo si avrà una finestra divisa in due terminali. Mi è stato riferito che il combo bash di GIT + ConEmu migliora di molto l'esperienza d'uso del terminale per utenti Windows.
+
+</details>
+
+Whatever is your operating system, a more powerful and multi-platform solution is [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497). Not only this has the extra benefit to be platform independent (bringing Linux, Mac, and Windows on a common ground) but it also allows you to manage sessions.
+Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) like `screen`, that may sit on any other basic terminal of your preference. While `Tmux` does not allow session sharing with other users it is however more user-friendly than `screen` and, for this reason, among the two we recommend `Tmux`. TMux is highly configurable, also allowing for projects whose editing is simplified by a [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
 
 ***
 

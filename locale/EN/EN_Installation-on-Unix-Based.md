@@ -57,7 +57,7 @@ The main reasons for you to get into `git` are: not only `git` offers you import
 Not only TALight is open source software, but we foresee and foster that problem makers from different countries/regions (but maybe of a same discipline) might collaborate on more or less open didactic projects.
 </details>
 
-## Step 4: clone this repo
+## Step 4: clone this TALight repository
 
 1. open a shell (that is, a terminal)
 2. go to your home directory (`cd ~`) and enter:
