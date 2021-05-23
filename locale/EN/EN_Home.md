@@ -6,11 +6,24 @@ In the menu on the right, click on a flag to switch to the pages in that languag
 
 ### Scenario 1
 
-If you need to get what TALight is about and what is its porpuse, then go to Section [What is TALight - general introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction). Though TALight is different and not meant for competitions, we recommend you to start from this section if you have no experience of systems and platforms for competitive programing, like CMS or HakerRank, which propose problems, test the programs written for their solutions, and provide feedback in the form of scores. Also, try to get at least the main points where TALight differs from these systems. After this read, consider also the possibility to try some of the TALight problems from your browser (see Section [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)). While installing TALight on your local machine offers you the best of it, these accesses might offer you the chance to quickly get a first impression, possibly even from a tablet or a smartphone. Be only told that different ways of access do impact on the experience one can make. However, if you use the browser on your PC to connect to an account on repl and access TALight services from there might provide an already good enough user experience for the purposes of following a computer programming course.
+Assuming that:
+
+1. you have a machine (Windows, Mac, Unix) on which you have permissions to install things,
+
+2. you already have some idea of what the tools and general approach/vision of TALight are meant to offer,
+
+3. you already have all your motivation to give it a serious try,
+
+then go to Section [TALight on your PC: Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) and opt for a full installation of TALight and (in case you do not already have them) all the important basic tools that empower you both as a computer user in general and in your apprach and experince with TALight in particular (git, a shell, a convenient terminal).
+After this, try out some of the example problems from the tutorial, till you get in the mood and foresee at least some of the possibilities disclosed and in reach for the TALight approach. Even if you aspire to be a problem maker, pretend to be a problem solver at first.
+You can leave all other sections and options for later consideration, and maybe even help us writing those pages, taking those choices, and finding out new solutions which might work better in your contexts.
+
 
 ### Scenario 2
 
-If you are already seriously motivated about giving TALight a try, and have a machine (Windows, Mac, Unix) on which you have permissions to install things, then start by installing TALight and then try it out on some of the example problems from the tutorial.  
+Start from Section [What is TALight - general introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction) if you need hints on what is the purpose of TALight and to broadly collocate what it could offer you. TALight certainly borrows and moves from systems and platforms for competitive programing, like CMS or HakerRank. Also these propose problems, test the programs written by the trainee for their solutions, and provide immidiate feedback (here in the form of scores). TALight's approach differs from these mainly in that it is meant for didactic and free exploration more than for just competitions. This change in perspective acts a radical pivot in what are the goals and agenda of the TALight development and use, and demands from TALight's problem makers a sharp differentiation from what standard with other content management systems like CMS.
+We recommend you to start from Section [What is TALight - general introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Introduction) if you have no idea of what is the standard servive offered by content management systems or to get at least the main points where TALight differs from them. After this read, consider also the possibility to try some of the TALight problems from your browser (see Section [TALight on Browser: replit](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit)). While installing TALight on your local machine offers you the best of it, these accesses might offer you the chance to quickly get a first impression, possibly even from a tablet or a smartphone. Be only told that different ways of access do impact on the experience one can make. However, using the browser on your PC to connect to an account on repl and access TALight services from there could already provide a fully functional user experience, e.g. for the purposes of following a computer programming course.
+
 
 ***
 
