@@ -83,12 +83,19 @@ If you want to do without git then you will proceed by downloading or inspecting
 ```bash
 git clone https://github.com/romeorizzi/TALight.git
 ```
-to clone the content of this repo. Of course, you can achieve the same result by any other means if you prefer.
+to clone the content of this repo.
 
-**Note:** Cloning a repo is much better than just downloading it since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this gets handy to you since, in order to get updates you simply issue the `git pull` command from any folder of the repo. With this you will instantly get the new (versions of the) exercises and/or features currently under development. (In case you have modified some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.)
+<details>
 
 You can also clone and/or place the TALight folder in any other directory of your preference as long as you interpret the following instructions accordingly. In the following we assume that `~/TALight` is the path to this TALight repo as cloned on your system, i.e., we assume that this repo has been cloned as a direct child of your home directory, which is the recommended choice. In case not then you should of course correspondingly adapt our explicit commands to your situation, both here and in the following.
 Even in the future, you are free to rename or move your folder elsewhere as long as you adapt all our instructions accordingly (do not be afraid: moving/renaming the home folder of a repo on your local machine will not disconnect it from the original repo in the cloud, you can still update it with `git pull` even if you later change its name in local). For example, if you use programs like Github Desktop to manage your git repositories (we however suggest using the bash terminal), you are given to choose the location of the repo on your local machine. Please, feel free to place the repo folder according to your preferences or conventions. We will anyhow call it `~/TALight` in the following instructions. Just replace `~/TALight` with your path. E.g., `~/text` becomes `~/yourpath/text`.
+
+**Note:** Cloning a repo is much better than just downloading it since in this way you get connected to the repo. Even if you do not intend to contribute to the project, still this gets handy to you since, in order to get updates you simply issue the `git pull` command from any folder of the repo. With this you will instantly get the new (versions of the) exercises and/or features currently under development. (In case you have modified some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.)
+
+
+**Note:** If you prefer to manage the repos from a graphical utiity like [gitkraken](https://www.GitKraken.com/) you are free to do so as long as you know what you do and correctly intrpret what above.
+
+</details>
 
 
 ## Step 5: obtain the TALight binaries
