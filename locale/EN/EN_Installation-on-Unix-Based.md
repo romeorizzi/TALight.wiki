@@ -109,12 +109,17 @@ After downloading this TALight project public repo, you can compile the Rust sou
 <summary>How to build the binaries for your platform and check they work properly
 </summary>
 
+#### How to build the binaries for your platform and check they work properly
+
 In the `rtal` folder of this `TALight` repo you find **Rust Turing Arena Light**. This is a Rust implementation of the Turing Arena Light specification. It offers two main programs plus other utilities mainly meant for the problem maker:
 1. `rtal` (the rust implementation of the TA-light client)
 2. `rtald` (the rust implementation of the TA-light daemon)
 3. `rtalc` (the rust implementation of a checker of the consistency of the `meta.yaml` file listing the services of a problem)
 
 Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
+
+<details>
+<summary>**Building the needed binaries**</summary>
 
 **Building the needed binaries**
 * **You will first need a working installation of the Rust compiler and Cargo.**\
