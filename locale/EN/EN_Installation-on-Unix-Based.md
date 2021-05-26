@@ -119,7 +119,7 @@ In the `rtal` folder of this `TALight` repo you find **Rust Turing Arena Light**
 Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
 
 <details>
-<summary>**Building the needed binaries**</summary>
+<summary><strong>Building the needed binaries</strong></summary>
 
 **Building the needed binaries**
 * **You will first need a working installation of the Rust compiler and Cargo.**\
@@ -145,12 +145,12 @@ cargo build --release
 You'll then find the built binaries in `target/release/`.
 
 </details>
-===
+---
 
 <details>
-<summary>Verify that your binaries work</summary>
+<summary><strong>Verify that your binaries work</strong></summary>
 
-#### Verify that your binaries work
+**Verify that your binaries work**
 In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
 
 <details><summary>How do I give executable permissions?</summary>
@@ -163,7 +163,7 @@ chmod a+x rtal
 Use `man chmod` to get the help page for the command, where to find out about other options and possibilitis).
 
 </details>
-===
+---
 
 You can now check that they work correctly by asking them to display out their main help page.
 
@@ -176,9 +176,9 @@ You can now check that they work correctly by asking them to display out their m
 These pages will list out the parameters and subcommands of these three `TALight` commands.
 
 </details>
-===
+---
 </details>
-===
+---
 
 ## Step 6: setup of the path environment variable
 
