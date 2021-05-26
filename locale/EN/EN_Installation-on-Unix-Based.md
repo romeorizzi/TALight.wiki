@@ -97,6 +97,7 @@ Even in the future, you are free to rename or move your folder elsewhere as long
 **Note:** If you prefer to manage the repos from a graphical utiity like [gitkraken](https://www.GitKraken.com/) you are free to do so as long as you know what you do and correctly intrpret what above.
 
 </details>
+---
 
 
 ## Step 5: obtain the TALight binaries
@@ -165,7 +166,6 @@ You can check this by asking them to display out their main help page.
 These pages will list out the parameters and subcommands of these three `TALight` commands.
 
 </details>
----
 
 ## Step 6: setup of the path environment variable
 

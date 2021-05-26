@@ -96,7 +96,7 @@ Your home is where you get if you ask for it with
    cd ~
    ```
 
-## Step 5: obtain the rtal binaries
+## Step 5: obtain the TALight binaries
 
 TALight consists of two programs, the `rtal` client, and the `rtald` server. Both are needed both by the problem solver and by the problem maker. The problem maker will also use the `rtalc` checker.
 After downloading this TALight project public repo, you can either choose to use the binaries made available for your platform (not yet made available at present) or compile them from the source code.\
