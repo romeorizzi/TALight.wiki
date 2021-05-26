@@ -6,7 +6,7 @@ Here are the steps to follow for a full installation of TALight on Mac OS or Lin
 
 ## Step 1: get and acquaint to a convenient terminal
 
-Both problem makers and solvers need to use the terminal. If you launch both `rtald` and `rtal` on your local machine to see how they interact (a necessity for problem makers but also suggested for problem solvers), then having a terminal that you can split in resizable panals will significantly improve your user experience and avoid you to loose a lot of time when debugging. Be told that tabs are not a substitute for panels.
+Both problem makers and solvers need to use the terminal. If you launch both `rtald` and `rtal` on your local machine to see how they interact (a necessity for problem makers but also suggested for problem solvers), then having a terminal that you can split in resizable panals will significantly improve your user experience and avoid you to sillily loose your time when debugging. Be told that tabs are not a substitute for panels.
 <details>
 <summary>If you do not already make use of multi-panels in terminals then consider ... </summary>
 
@@ -27,23 +27,23 @@ Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) 
 </details>
 
 
-## Step 2: access to a shell like `bash` or `zsh`
+## Step 2: access to a `bash` shell
 
-In all our step by step instructions, both for installation and use, we assume the `bash` shell. If you already have this shell, and conform to our choices for the few settings, then you can simply cut and paste most of our commands.
+In all our step by step instructions, both for TALight installation and use, we assume the `bash` shell. If you already have this shell, and conform to our choices for the few settings required (where to place the folders and a few environment variables), then you can simply cut and paste most of our commands.
 
 <details>
-<summary>Here are a few simple options in case your shell is not the `bash`</summary>
+<summary>Here are your best options in case your shell is not the `bash`</summary>
 
 On Linux the default shell is `bash`, in which case you can simply collapse and ignore this expansible point. 
 
-If you have a different shell like `zsh` or `tcsh`, then you could simpy adapt our commands (all shells are essentially equivalent and our few basic commands readily translate from one another) or, with most systems and terminal applications, you can simply ask the shell that is given to you to emulate the `bash` shell by simply entering the following command:
+If you have a different shell like `zsh` or `tcsh`, then you could always adapt our commands (all shells are essentially equivalent and our few basic commands readily translate from one another) or, with most systems and terminal applications, you can simply ask the available shell to start the emulation of a `bash` shell for the time needed. This is done by entering the following command:
 
 ```t
 bash
 ```
 
-Now the `bash` interpreter is running on that terminal panel and you can simply copy and paste our commands.
-When you later press Ctrl-D on that panal it will close the `bash` interpreter and switch back to its standard shell (otherwise just close that panel and everything will be back to normal). 
+Now the `bash` interpreter is running on that terminal panel and you can simply copy and paste our commands in there to get them executed.
+When you eventually press Ctrl-D on that panal it will close the `bash` interpreter and switch back to its standard shell (otherwise just close that panel and everything will be back to normal). 
 
 Be told that the setup of a `bash` interpreter is set by the `~/.bashrc` file whereas that of a `zsh` interpreter is set by the `~/.zshrc` file. Therefore, when setting up the environment variables for TALight you might consider acting on both files if you are on Mac OS, where the default shell is usually `zsh`. On Mac OS you can launch the emulation of a `bash` shell as explained above, but also have the `bash` shell available in the system and the possibility to set it as the default shell for your terminals. To set the `bash` as the default shell for the *Terminal* application on **Mac OS** use the commands:
   * ```chsh -s /bin/bash``` change the default shell to `bash`
@@ -56,9 +56,10 @@ Notice that it is quite handy to switch between the two.
 
 ## Step 3: install `git`
 
+We strongly recommend the use of git, expecially to problem makers.
 If you are already using `git` than you can skip this step.
 <details>
-<summary>otherwise ...</summary>
+<summary>otherwise, here is how you can install and/or set up git, where to find instructions for its use, and why git is highly recommended</summary>
 
 It is most likely that git is already installed by default on your system. You might find this out by issuing the `git --version` and/or the `git --help` commands from a terminal.
 
@@ -72,6 +73,8 @@ We can also suggest this [introductory video](https://www.youtube.com/watch?v=uR
 The main reasons for you to get into `git` are: not only `git` offers you important facilities (free and robust) like backups and working directories that you can in simplicity share among your devices, and powerful and robust time machines not to loose your work, but it offers you the means to share and collaborate on your projects and, in fact, it is the portal to the world of open source projects (git was designed by Linus Torvalds in order to scale up its projects concerning the development of the Linux operating system to a wide collaborative dimension).
 Not only TALight is open source software, but we foresee and foster that problem makers from different countries/regions (but maybe of a same discipline) might collaborate on more or less open didactic projects.
 </details>
+
+If you want to do without git then you will proceed by downloading or inspecting the needed repos rather than by cloning them. This is not optimal but still viable (also depending on your porpuses).
 
 ## Step 4: clone this TALight repository
 
@@ -129,7 +132,7 @@ You'll then find the built binaries in `target/release/`.
 
 ***
 
-#### Verify rtal works
+#### Verify that your binaries work
 In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
 
 <details><summary>How do I give executable permissions?</summary>

@@ -4,9 +4,12 @@ If you don't want or can not download and install programs on your PC then you c
 
 Here are the steps to follow for a full installation of TALight on Mac OS or Linux (more in general, for machines running a Unix based operating system).
 
+Steps&nbsp;1 and&nbsp;2 are recommended but required only if you want to collaborate on git repos. Notice that we are going to install `git` also as a convenient way to get you a `bash` interpreter. A functioning `bash` interpreter and terminal emulator (neither `cmd` nor `PowerShell` will do) is stricty required. 
+
+
 ## Step 1: updated your Windows with the 2017 release **Creators Update**
 
-This is a free of charge and very important update. How to check if you already have upgraded to include the Creators Update and how to do it now in case not is [explained here in clear details](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/):
+**Creators Update** is a free of charge and very important update. How to check if you already have upgraded to include the Creators Update and how to do it now in case not is [explained here in clear details](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/):
 
 [https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/](https://www.cnet.com/how-to/how-to-tell-if-your-pc-is-running-windows-10-creators-update/)
 
@@ -50,6 +53,9 @@ We can also suggest this [introductory video](https://www.youtube.com/watch?v=uR
 
 The main reasons for you to get into `git` are: not only `git` offers you important facilities (free and robust) like backups and working directories that you can in simplicity share among your devices, and powerful and robust time machines not to loose your work, but it offers you the means to share and collaborate on your projects and, in fact, it is the portal to the world of open source projects (git was designed by Linus Torvalds in order to scale up its projects concerning the development of the Linux operating system to a wide collaborative dimension).
 Not only TALight is open source software, but we foresee and foster that problem makers from different countries/regions (but maybe of a same discipline) might collaborate on more or less open didactic projects.
+
+You are actually required to get `git` as described above unless you do not find out another convenient way to get a `bash` shell. A functioning `bash` interpreter and terminal emulator (neither `cmd` nor `PowerShell` will do) is stricty required. Since you are anyhow about it, install your `git` for the best so to be prepared to use it when the occasion will arrive.   
+
 
 ## Step 4: clone this TALight repository
 
@@ -123,7 +129,7 @@ You'll then find the built binaries in `target/release/`.
 
 ***
 
-#### Verify rtal works
+#### Verify that your binaries work
 In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
 
 <details><summary>How do I give executable permissions?</summary>
