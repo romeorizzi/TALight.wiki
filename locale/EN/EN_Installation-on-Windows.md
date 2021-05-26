@@ -98,28 +98,31 @@ Your home is where you get if you ask for it with
 
 ## Step 5: obtain the TALight binaries
 
-TALight consists of two programs, the `rtal` client, and the `rtald` server. Both are needed both by the problem solver and by the problem maker. The problem maker will also use the `rtalc` checker.
-After downloading this TALight project public repo, you can either choose to use the binaries made available for your platform (not yet made available at present) or compile them from the source code.\
-How to make these two binaries and the basic on how to use them is explained in the following.
+TALight consists of a few programs:
+a client, a server, and other utilities mainly meant for the problem maker. In principle, of all these programs the problem solver needs only the client (partial installation) but, for what it costs at that point, we suggest him to also get the server (full installation). In fact, the problem solver has two different ways to interact with a problem, which are illustrated in [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server) and in [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server), respectively.
 
-***
-
-#### Rust Turing Arena Light
-This is a Rust implementation of the Turing Arena Light specification. It offers two main programs plus other utilities mainly meant for the problem maker:
-1. `rtal` (the rust implementation of the TA-light client)
-2. `rtald` (the rust implementation of the TA-light daemon)
+In the `rtal` folder of this `TALight` public repo you find **Rust Turing Arena Light**. This is a Rust implementation of the Turing Arena Light specification. It currently offers three programs:
+1. `rtal` (the rust implementation of the TALight client)
+2. `rtald` (the rust implementation of the TALight daemon)
 3. `rtalc` (the rust implementation of a checker of the consistency of the `meta.yaml` file listing the services of a problem)
 
-Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
+After downloading this repo, you can compile the Rust source files of these programs in order to build the binary files to be executed on your machine. The alternative is to download the binaries made available for your platform.
 
-**Building the needed binaries**
+In this Step&nbsp;5 of the Installation we show you how:
+
+<details><summary><strong>Build the binaries for your platform</strong></summary>
+
+**Build the binaries for your platform (it is simple)**
+
+Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to know anything about Rust: you will be followed step by step.
+
 * **You will first need a working installation of the Rust compiler and Cargo.**\
 If you don't already have these, the official service [rustup.rs](https://rustup.rs) from the rust community will guide you with updated instructions through the few simple steps needed to set these up. The service assumes you have a terminal at your disposal.
 * **Once Rust is set up, you have two options for the kinds of builds you intend to obtain.**
   * The **Relase build** is by far more efficient in term of performances.
   * The **Debug build** provides you with more detailed information when you use it.
 
-  For what it costs, we actually suggest you to make them both. However, using the debug version (binaries placed in the `~/TALight/rtal/target/debug` folder) rather than the release version (binaries placed in the `~/TALight/rtal/relase/debug` folder) is the best choice and practice, you can switch to the other in those few situations when in need for more performances.
+  For what it costs, we actually suggest you to make them both. However, using the debug version (binaries placed in the `~/TALight/rtal/target/debug` folder) rather than the release version (binaries placed in the `~/TALight/rtal/relase/debug` folder) is the best choice and practice, since it can provide you more information in case of problems. you can switch to the other in those few situations when in need for more performances.
 
 **Debug build**\
 To build this project in debug mode, first move to the directory `rtal` of this repo as downloaded on your local machine, and then issue the command:
@@ -135,18 +138,36 @@ cargo build --release
 ```
 You'll then find the built binaries in `target/release/`.
 
-***
+</details>
+---
 
-#### Verify that your binaries work
+<details><summary><strong>How to download the binaries for your platform</strong></summary>
+
+**How to download the binaries for your platform**
+
+Yet to be written.
+The binaries are available from the repo but I am not sure on how they get updated.
+</details>
+---
+
+<details><summary><strong>Check that the binaries you got work properly</strong></summary>
+
+**Verify that your binaries work**
 In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
 
 <details><summary>How do I give executable permissions?</summary>
 
-To change object access properties you can right-click the object, go into properties, and then security. If you're signed in as an administrator, you'll be able to modify access properties such as the read, write, and execute permissions.
+To change the permissions of a file use the `chmod` bash command. Enter the following command to give execution permission (x) to all users (a).
+
+<code>
+chmod a+x rtal
+</code>
+Use `man chmod` to get the help page for the command, where to find out about other options and possibilitis).
 
 </details>
+---
 
-You can check this by asking them to display out their main help page.
+You can now check that they work correctly by asking them to display out their main help page.
 
 ```bash
 ~/TALight/rtal/target/debug/rtal --help
@@ -155,6 +176,9 @@ You can check this by asking them to display out their main help page.
 ```
 
 These pages will list out the parameters and subcommands of these three `TALight` commands.
+
+</details>
+---
 
 
 ## Step 6: setup of the path environment variable
