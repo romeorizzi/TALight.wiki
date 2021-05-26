@@ -106,17 +106,16 @@ TALight consists of two programs, the `rtal` client, and the `rtald` server. Bot
 After downloading this TALight project public repo, you can compile the Rust source files of these programs in order to build the binary files that can be executed on your machine. The alternative is to download the binaries made available for your platform.
 
 <details>
-<summary>How to build the binaries for your platform and check they work properly
-</summary>
+<summary>How to build the binaries for your platform and check they work properly</summary>
 
-#### How to build the binaries for your platform and check they work properly
+**How to build the binaries for your platform and check they work properly**
 
 In the `rtal` folder of this `TALight` repo you find **Rust Turing Arena Light**. This is a Rust implementation of the Turing Arena Light specification. It offers two main programs plus other utilities mainly meant for the problem maker:
 1. `rtal` (the rust implementation of the TA-light client)
 2. `rtald` (the rust implementation of the TA-light daemon)
 3. `rtalc` (the rust implementation of a checker of the consistency of the `meta.yaml` file listing the services of a problem)
 
-Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to use nor know anything about Rust: you will be followed step by step.
+Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to know anything about Rust: you will be followed step by step.
 
 <details>
 <summary><strong>Building the needed binaries</strong></summary>
@@ -177,6 +176,15 @@ These pages will list out the parameters and subcommands of these three `TALight
 
 </details>
 ---
+</details>
+---
+<details>
+<summary>How to download the binaries for your platform</summary>
+
+**How to download the binaries for your platform**
+
+Yet to be written.
+The binaries are available from the repo but I am not sure on how they get updated.
 </details>
 ---
 
