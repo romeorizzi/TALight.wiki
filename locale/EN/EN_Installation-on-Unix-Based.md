@@ -139,7 +139,11 @@ cargo build --release
 ```
 You'll then find the built binaries in `target/release/`.
 
-***
+</details>
+===
+
+<details>
+<summary>Verify that your binaries work</summary>
 
 #### Verify that your binaries work
 In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
@@ -154,8 +158,9 @@ chmod a+x rtal
 Use `man chmod` to get the help page for the command, where to find out about other options and possibilitis).
 
 </details>
+===
 
-You can check this by asking them to display out their main help page.
+You can now check that they work correctly by asking them to display out their main help page.
 
 ```bash
 ~/TALight/rtal/target/debug/rtal --help
@@ -166,6 +171,9 @@ You can check this by asking them to display out their main help page.
 These pages will list out the parameters and subcommands of these three `TALight` commands.
 
 </details>
+===
+</details>
+===
 
 ## Step 6: setup of the path environment variable
 
