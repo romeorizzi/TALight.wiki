@@ -1,4 +1,4 @@
-If you don't want or can not download and install programs on your PC then you can access the TALight's services through a browser (go to [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser) to know more)
+If you don't want or can not download and install programs on your PC then you can access the TALight's services through a browser (go to [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) to know more)
 
 ## INSTALLATION ON WINDOWS
 
@@ -214,9 +214,9 @@ and
 rtald --help
 ```
 
-## Step 7: install ConEmu and get acquainted with a convenient terminal
+## Step 7: install ConEmu and get acquainted using it as your terminal
 
-Given also the client/server architecture of TALight, it will soon come handy (expecially for problem makers) to have a terminal whose panel can be split in two or more.
+Both problem makers and solvers need to use the terminal. If you launch both `rtald` and `rtal` on your local machine to see how they interact (a necessity for problem makers but also suggested for problem solvers), then having a terminal that you can split in resizable panals will significantly improve your user experience and avoid you to loose a lot of time when debugging. Be told that tabs are not a substitute for panels.
 
 On Windows, an excellent solution is [ConEmu](https://conemu.github.io/).
 
@@ -247,7 +247,7 @@ Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Home](https://github.com/romeorizzi/TALight/wiki/EN_Home)
 * [What is TALight - General Introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-General-Introduction)
-* [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser)
+* [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser)
 * [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
   * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
   * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)

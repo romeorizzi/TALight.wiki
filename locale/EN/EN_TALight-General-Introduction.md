@@ -29,7 +29,7 @@ TALight is quite new and so it is currently many things, which are actually movi
 
 
 If you are already seriously motivated about giving TALight a try, and have a machine (Windows, Mac, Unix) on which you have permissions to install things, then start by installing TALight and then try it out on some of the example problems from the tutorial.  
-Otherwise, consider also the possibility to try some of the TALight problems from your browser (see Section [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser)). While installing TALight on your local machine offers you the best of it, this might offer you the chance to quickly get a first impression, possibly even from a tablet or a cell phone.
+Otherwise, consider also the possibility to try some of the TALight problems from your browser (see Section [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser)). While installing TALight on your local machine offers you the best of it, this might offer you the chance to quickly get a first impression, possibly even from a tablet or a cell phone.
 
 ***
 
@@ -38,7 +38,7 @@ Otherwise, consider also the possibility to try some of the TALight problems fro
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Home](https://github.com/romeorizzi/TALight/wiki/EN_Home)
 * [What is TALight - General Introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-General-Introduction)
-* [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser)
+* [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser)
 * [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
   * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
   * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)

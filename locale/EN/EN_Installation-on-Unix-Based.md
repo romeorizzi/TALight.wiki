@@ -1,12 +1,15 @@
-If you don't want or can not download and install programs on your PC then you can access the TALight's services through a browser (go to [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser) to know more)
+If you don't want or can not download and install programs on your PC then you can access the TALight's services through a browser (go to [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) to know more)
 
 ## INSTALLATION ON UNIX BASED OPERATING SYSTEMS (LINUX, MAC OS, ..)
 
 Here are the steps to follow for a full installation of TALight on Mac OS or Linux (more in general, for machines running a Unix based operating system).
 
-## Step 1: get acquainted with convenient terminal
+## Step 1: get and acquaint to a convenient terminal
 
-Given also the client/server architecture of TALight, it will soon come handy (expecially for problem makers) to have a terminal whose panel can be split in two or more.
+Both problem makers and solvers need to use the terminal. If you launch both `rtald` and `rtal` on your local machine to see how they interact (a necessity for problem makers but also suggested for problem solvers), then having a terminal that you can split in resizable panals will significantly improve your user experience and avoid you to loose a lot of time when debugging. Be told that tabs are not a substitute for panels.
+<details>
+<summary>If you do not already make use of multi-panels in terminals then consider ... </summary>
+
 On Mac, the default terminal currently is [iTerm2](https://iterm2.com/) which already has this feature and represents a very good option (but you can keep reading for more alternatives).
 
 On Linux, the most user friendy terminal that does this is `Terminator`. To [install Terminator on Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h) issue the following commands on the bash shell:
@@ -21,21 +24,34 @@ It is easy to find good tutorials and videos on the use of Terminator in the web
 
 Whatever is your operating system, a more powerful and multi-platform solution is [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497). Not only this has the extra benefit to be platform independent (bringing Linux, Mac, and Windows on a common ground) but it also allows you to manage sessions.
 Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) like `screen`, that may sit on any other basic terminal of your preference. While `Tmux` does not allow session sharing with other users it is however more user-friendly than `screen` and, for this reason, among the two we recommend `Tmux`. TMux is highly configurable, also allowing for projects whose editing is simplified by a [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
+</details>
 
 
 ## Step 2: access to a shell like `bash` or `zsh`
 
-In all our step by step instructions in the following we assume the `bash` shell. If you already have this shell, and conform to our choices, then you can simply cut and paste most of our commands. Otherwise you can either adapt them (all shells are equivalent, and it is easy to translate from one to another for basic operations as ours) or, most often, you can simply ask the shell that is given to you to emulate the `bash` shell by simply entering the following command:
+In all our step by step instructions, both for installation and use, we assume the `bash` shell. If you already have this shell, and conform to our choices for the few settings, then you can simply cut and paste most of our commands.
+
+<details>
+<summary>Here are a few simple options in case your shell is not the `bash`</summary>
+
+On Linux the default shell is `bash`, in which case you can simply collapse and ignore this expansible point. 
+
+If you have a different shell like `zsh` or `tcsh`, then you could simpy adapt our commands (all shells are essentially equivalent and our few basic commands readily translate from one another) or, with most systems and terminal applications, you can simply ask the shell that is given to you to emulate the `bash` shell by simply entering the following command:
 
 ```t
 bash
 ```
 
-On Linux the default shell is usually `bash`, and so there is nothing to add here if you are on Linux.
+Now the `bash` interpreter is running on that terminal panel and you can simply copy and paste our commands.
+When you later press Ctrl-D on that panal it will close the `bash` interpreter and switch back to its standard shell (otherwise just close that panel and everything will be back to normal). 
 
-On Mac OS the default shell is usually `zsh` but you also have the `bash` shell conveniently available and you can launch the emulation of a `bash` shell as explained above (it used to be the default one until recently). Moreover, most `bash` commands are also `zsh` commands and for the few ones that are not it is very easy to render them somehow else. As a third option, you can easily set the `bash` as the default shell for the *Terminal* application on **Mac OS**. This can be done as follows:
+Be told that the setup of a `bash` interpreter is set by the `~/.bashrc` file whereas that of a `zsh` interpreter is set by the `~/.zshrc` file. Therefore, when setting up the environment variables for TALight you might consider acting on both files if you are on Mac OS, where the default shell is usually `zsh`. On Mac OS you can launch the emulation of a `bash` shell as explained above, but also have the `bash` shell available in the system and the possibility to set it as the default shell for your terminals. To set the `bash` as the default shell for the *Terminal* application on **Mac OS** use the commands:
   * ```chsh -s /bin/bash``` change the default shell to `bash`
   * ```chsh -s /bin/zsh``` change the default shell back to `zsh`
+
+Notice that it is quite handy to switch between the two.
+
+</details>
 
 
 ## Step 3: install `git`
@@ -75,13 +91,13 @@ Even in the future, you are free to rename or move your folder elsewhere as long
 ## Step 5: obtain the TALight binaries
 
 TALight consists of two programs, the `rtal` client, and the `rtald` server. Both are needed both by the problem solver and by the problem maker. The problem maker will also use the `rtalc` checker.
-After downloading this TALight project public repo, you can either choose to use the binaries made available for your platform (not yet made available at present) or compile them from the source code.\
-How to make these binaries and the basic on how to use them is explained in the following.
+After downloading this TALight project public repo, you can compile the Rust source files of these programs in order to build the binary files that can be executed on your machine. The alternative is to download the binaries made available for your platform.
 
-***
+<details>
+<summary>How to build the binaries for your platform and check they work properly
+</summary>
 
-#### Rust Turing Arena Light
-This is a Rust implementation of the Turing Arena Light specification. It offers two main programs plus other utilities mainly meant for the problem maker:
+In the `rtal` folder of this `TALight` repo you find **Rust Turing Arena Light**. This is a Rust implementation of the Turing Arena Light specification. It offers two main programs plus other utilities mainly meant for the problem maker:
 1. `rtal` (the rust implementation of the TA-light client)
 2. `rtald` (the rust implementation of the TA-light daemon)
 3. `rtalc` (the rust implementation of a checker of the consistency of the `meta.yaml` file listing the services of a problem)
@@ -136,6 +152,8 @@ You can check this by asking them to display out their main help page.
 ```
 
 These pages will list out the parameters and subcommands of these three `TALight` commands.
+
+</details>
 
 
 ## Step 6: setup of the path environment variable
@@ -214,7 +232,7 @@ rtald --help
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Home](https://github.com/romeorizzi/TALight/wiki/EN_Home)
 * [What is TALight - General Introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-General-Introduction)
-* [TALight from Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-Browser)
+* [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser)
 * [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
   * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
   * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
