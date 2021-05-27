@@ -353,6 +353,7 @@ In case you get error messages complaining the fact that the rtal file you just 
 
 ## Step 7: install ConEmu and get acquainted using it as your terminal
 
+This step is not strictly required but let us explain why it is worth doing.
 Both problem makers and solvers are required to use the terminal for running `rtald` on their machines and also for a direct access to the TALight services. If you launch both `rtald` and `rtal` on your local machine to see how they interact (a necessity for problem makers but also a modality that can often be convenient to the problem solvers), then having a terminal that you can split in resizable panals will significantly improve your user experience and avoid you to loose a lot of time when debugging. Be told that tabs are not a substitute for panels.
 
 On Windows, an excellent solution is [ConEmu](https://conemu.github.io/).
@@ -376,6 +377,12 @@ In questo modo si avrà una finestra divisa in due terminali. Mi è stato riferi
 
 Whatever is your operating system, a more powerful and multi-platform solution is [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497). Not only this has the extra benefit to be platform independent (bringing Linux, Mac, and Windows on a common ground) but it also allows you to manage sessions.
 Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) like `screen`, that may sit on any other basic terminal of your preference. While `Tmux` does not allow session sharing with other users it is however more user-friendly than `screen` and, for this reason, among the two we recommend `Tmux`. TMux is highly configurable, also allowing for projects whose editing is simplified by a [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
+
+
+## Where to go next
+
+The installation is complete. The user guide of TALight comprises a sequence of three tutorials containd in this Wiki (see the Wiki index here below). Even if you aspire to become a problem maker, we suggest to read them in this order. These tutorials are short and after just reading the first you can already access the offered TALight problems as a problem solvers. Since you have got here we stricty advise you the take this first step, and then you will see.
+
 
 ***
 

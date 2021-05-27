@@ -283,6 +283,11 @@ and
 rtald --help
 ```
 
+## Where to go next
+
+The installation is complete. The user guide of TALight comprises a sequence of three tutorials containd in this Wiki (see the Wiki index here below). Even if you aspire to become a problem maker, we suggest to read them in this order. These tutorials are short and after just reading the first you can already access the offered TALight problems as a problem solvers. Since you have got here we stricty advise you the take this first step, and then you will see.
+
+
 ***
 
 ### Directions:
