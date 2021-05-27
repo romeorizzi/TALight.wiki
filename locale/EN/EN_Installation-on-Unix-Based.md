@@ -112,7 +112,7 @@ In the `rtal` folder of this `TALight` public repo you find **Rust Turing Arena 
 
 After downloading this repo, you can compile the Rust source files of these programs in order to build the binary files to be executed on your machine. The alternative is to download the binaries made available for your platform.
 
-In this Step&nbsp;5 of the Installation we show you how:
+In this Step&nbsp;5 of the Installation we show you how to:
 
 <details><summary><strong>Build the binaries for your platform</strong></summary>
 
@@ -149,57 +149,59 @@ You'll then find the built binaries in `target/release/`.
 
 **How to download the binaries for your platform**
 
-Here the phases are: downloading, placing and uncompressing, testing and giving convenient accessibility. 
+Here we show you how to download the archive which is right for your architecture, uncompress it, correctly place the binaries, and make sure that they receive the needed execution permissions. 
 
-<details><summary>How to download the binary</summary>
+Go to [the binaries download page](https://github.com/romeorizzi/TALight/releases/) and choose the correct `rtal` binary for your platform and download the compressed file. For Mac you have one single option (64 bits) and the binary should work equally well on an Intel or an AMD processor. In the case of Linux we assume the 64 bits but you have to choose between the Intel-AMD architecture or the ARM architecture (usually meant for servers).
 
-Go to [the binaries download page](https://github.com/romeorizzi/TALight/releases/) and choose the correct `rtal` binary for your platform and download the compressed file. For Mac you have one single option (64 bits) and the binary should work equally well on an Intel or an AMD processor. The same with Windows, but here you have two options (32 bits versus 64 bits) and you can [see here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d) for instructions on how to find out which one of the two is the right one for your machine (nowadays 64 bits almost always). In the case of Linux we assume the 64 bits but you have to choose between the Intel-AMD architecture or the ARM architecture (usually meant for servers).
-
-Place the downloaded file in the folder you prefer. If you have already cloned or downloaded this repo then we suggest you to place it in a folder named `TALight/rtal/target/debug` within the copy of this repo on your local machine (to create subfolders you can use the `mkdir` command).
+We assume you have already cloned or downloaded this repo placing it in your home folder. We suggest you to place the downloaded compressed archive in the folder named `~/TALight/rtal/target/debug`. This path falls within the copy of this repo on your local machine (to create subfolders you can use the `mkdir` command).
 After having placed the file which is correct for your platform on your local machine, proceed as follows.
 
-<strong>Linux/Mac:</strong>
 You downloaded a .xz file (the `.xz` extension stands for files compressed with LZMA/LZMA2 compression algorithm). To uncompress this file issue the following command from a terminal: 
 ```bash
 tar xvf filename.tar.xz
 ```
-If in your case the `tar` command does not recognize the file, be told that tar supports .xz from version 1.22 onwards. Update your version if older (check this with `tar --version`). Otherwise, try with a second download (after downloading with a different name or in a different folder, you can also check with the `diff` command whether the content of the two downloads are the same; if they are, you can then exclude a transmission problem). If you get here, contact us for help.
-
-<strong>Windows:</strong>
-You downloaded a .zip file. To uncompress this file use any utility like 7-Zip or WinZip, or issue a command like `unzip` from a terminal: 
-```bash
-unzip filename.zip
-```
-If all your attempts to unzip the file fail, try with a second download (after downloading with a different name or in a different folder, you can also check with the `diff` command whether the two downloads of the file are identical; if they are, you can then exclude a transmission problem). If you get here, contact us for help.
+If in your case the `tar` command does not recognize the file, be told that tar supports .xz from version 1.22 onwards. Update your version if older (check this with `tar --version`). Otherwise, try with a second download (after downloading with a different name or in a different folder, you can also check with the `diff` command whether the content of the two downloads are the same; if they are, you can then exclude a transmission problem). If you get to this stall point, contact us for help.
 
 </details> 
-
-
-
-XXXXXXXX
-Yet to be written.
-The binaries are available from the repo but I am not sure on how they get updated.
-</details>
 ---
 
-<details><summary><strong>Check that the binaries you got work properly</strong></summary>
+<details><summary><strong>Check that the binaries you got do work</strong></summary>
 
-**Verify that your binaries work**
-In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
+**Here we check that the binaries you got do work**
+We assume that you have built your binaries or downloaded and uncompressed the archive file as explained above.
+In either case, if you open a terminal and issue
 
-<details><summary>How do I give executable permissions?</summary>
+```bash
+ls -l ~/TALight/rtal/target/debug/rtal
+```
 
-To change the permissions of a file use the `chmod` bash command. Enter the following command to give execution permission (x) to all users (a).
+you should see something like
+
+```bash
+-rwxrwxr-x 2 romeo romeo 49678472 Mar 13 15:50 /home/romeo/TALight/rtal/target/debug/rtal
+```
+
+what matters here are the three 'x' characters is the permissions string `-rwxrwxr-x`. These mean that the file has all three execution permissions. In case you do not have these three 'x' characters then you should assign the execution permissions to this binary file.  
+
+<details><summary>How do I assign permissions to a file?</summary>
+
+To change the permissions of a file use the `chmod` bash command. For example, enter the following command to give execution permission (x), for the file rtal, to all users (a).
 
 <code>
 chmod a+x rtal
 </code>
-Use `man chmod` to get the help page for the command, where to find out about other options and possibilitis).
+If you need to know more about a `bash` command like `chmod`, you can read the manual pages for the command by entering
 
+```bash
+man chmod
+```
+Nowadays it often comes even more convenient to search for help and instructions in the web, but it is also good that you know about these old-fashioned but official and embedded documentation systems specific to your platform and installation. These are part of what the terminal interaction has to offer you.
 </details>
 ---
 
-You can now check that they work correctly by asking them to display out their main help page.
+If you have built your binaries then you also have `rtald` and `rtalc` (which makes for a full installation) and you should do the same with them as well.
+
+You can now check that the binaries you have got work correctly by asking them to display out their main help page. You do this by issuing them with the `--help` parameter, like
 
 ```bash
 ~/TALight/rtal/target/debug/rtal --help
@@ -207,7 +209,7 @@ You can now check that they work correctly by asking them to display out their m
 ~/TALight/rtal/target/debug/rtalc --help
 ```
 
-These pages will list out the parameters and subcommands of these three `TALight` commands.
+We refer to the Problem Solver Tutorials and the Problem Maker Tutorial to know more about the parameters and subcommands of these three `TALight` commands. In the next and final step of this Installation guide we explain how to set up your environment so that everything is conveniently accessible. If you set up everything according to our indications then all our commands can be taken verbatim also in the later tutorials. 
 
 </details>
 ---

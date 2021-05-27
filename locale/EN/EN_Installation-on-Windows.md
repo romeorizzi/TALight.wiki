@@ -4,7 +4,7 @@ If you don't want or can not download and install programs on your PC then you c
 
 Here are the steps to follow for a full installation of TALight on Mac OS or Linux (more in general, for machines running a Unix based operating system).
 
-Steps&nbsp;1 and&nbsp;2 are recommended but required only if you want to collaborate on git repos. Notice that we are going to install `git` also as a convenient way to get you a `bash` interpreter. A functioning `bash` interpreter and terminal emulator (neither `cmd` nor `PowerShell` will do) is stricty required. 
+Steps&nbsp;1 and&nbsp;2 are recommended but required only if you want to collaborate on git repos. Notice that we are going to install `git` also as a convenient way to get you a `bash` interpreter. A functioning `bash` interpreter and terminal emulator (neither `CMD` nor `PowerShell` will do) is stricty required. 
 
 
 ## Step 1: updated your Windows with the 2017 release **Creators Update**
@@ -54,7 +54,7 @@ We can also suggest this [introductory video](https://www.youtube.com/watch?v=uR
 The main reasons for you to get into `git` are: not only `git` offers you important facilities (free and robust) like backups and working directories that you can in simplicity share among your devices, and powerful and robust time machines not to loose your work, but it offers you the means to share and collaborate on your projects and, in fact, it is the portal to the world of open source projects (git was designed by Linus Torvalds in order to scale up its projects concerning the development of the Linux operating system to a wide collaborative dimension).
 Not only TALight is open source software, but we foresee and foster that problem makers from different countries/regions (but maybe of a same discipline) might collaborate on more or less open didactic projects.
 
-You are actually required to get `git` as described above unless you do not find out another convenient way to get a `bash` shell. A functioning `bash` interpreter and terminal emulator (neither `cmd` nor `PowerShell` will do) is stricty required. Since you are anyhow about it, install your `git` for the best so to be prepared to use it when the occasion will arrive.   
+You are actually required to get `git` as described above unless you do not find out another convenient way to get a `bash` shell. A functioning `bash` interpreter and terminal emulator (neither `CMD` nor `PowerShell` will do) is stricty required. Since you are anyhow about it, install your `git` for the best so to be prepared to use it when the occasion will arrive.   
 
 
 ## Step 4: clone this TALight repository
@@ -145,29 +145,61 @@ You'll then find the built binaries in `target/release/`.
 
 **How to download the binaries for your platform**
 
-Yet to be written.
-The binaries are available from the repo but I am not sure on how they get updated.
-</details>
+Here we show you how to download the archive which is right for your architecture, uncompress it, correctly place the binaries, and make sure that they receive the needed execution permissions. 
+
+Go to [the binaries download page](https://github.com/romeorizzi/TALight/releases/) and choose the correct `rtal` binary for your platform and download the compressed file. For Windows the binaries should work equally well on an Intel or an AMD processor, yet you have two different options (32 bits versus 64 bits) and you can [see here](https://support.microsoft.com/en-us/windows/32-bit-and-64-bit-windows-frequently-asked-questions-c6ca9541-8dce-4d48-0415-94a3faa2e13d) for instructions on how to find out which one of the two is the right one for your machine (nowadays 64 bits almost always).
+
+We assume you have already cloned or downloaded this repo placing it in your home folder. We suggest you to place the downloaded compressed archive in the folder named `~/TALight/rtal/target/debug`. This path falls within the copy of this repo on your local machine (to create subfolders you can use the `mkdir` command).
+After having placed the file which is correct for your platform on your local machine, proceed as follows.
+
+You downloaded a .zip file. To uncompress this file use any utility like 7-Zip or WinZip, or issue a command like `unzip` from a terminal: 
+```bash
+unzip filename.zip
+```
+If all your attempts to unzip the file fail, try with a second download (after downloading with a different name or in a different folder, you can also check with the `diff` command whether the two downloads of the file are identical; if they are, you can then exclude a transmission problem). If you get here, contact us for help.
+
+</details> 
 ---
 
-<details><summary><strong>Check that the binaries you got work properly</strong></summary>
+<details><summary><strong>Check that the binaries you got do work</strong></summary>
 
-**Verify that your binaries work**
-In the following we assume that the files `~/TALight/rtal/target/debug/rtal` and `~/TALight/rtal/target/debug/rtald` exist (possibly with a different placement, as explained above) on your machine and have execution permission.
+**Check that the binaries you got do work**
+We assume that you have either built your binaries or downloaded and uncompressed the archive file as explained above.
+In the first case you are going for a full installation and, if you open a terminal and issue
 
-<details><summary>How do I give executable permissions?</summary>
+```bash
+ls -l ~/TALight/rtal/target/debug/rtal*
+```
 
-To change the permissions of a file use the `chmod` bash command. Enter the following command to give execution permission (x) to all users (a).
+then, among others, you should get three lines that look something like
+
+```bash
+-rwxrwxr-x 2 romeo romeo 49678472 Mar 13 15:50 /home/romeo/TALight/rtal/target/debug/rtal
+-rwxrwxr-x 2 romeo romeo 28010032 Mar 13 15:50 /home/romeo/TALight/rtal/target/debug/rtalc
+-rwxrwxr-x 2 romeo romeo 49678472 Mar 13 15:50 /home/romeo/TALight/rtal/target/debug/rtal
+```
+
+**Note:** if you download the archive rather then building them, then you have got only the TALight client program (partial installation). Moreover, the name of this binary will be `rtal.exe` rather than `rtal`. Consider that the first option is that you build your binaries. Therefore, if you have preferred the downloading root, then you are likely to be either an unexperienced user or an user with no rights on his machine and end up in a "protected user" category. We will spot out the main implications of this difference in the sequel of the tutorial, which is otherwise written taking as reference the full installation.
+
+Besides the name of the file and their number, what matters in the output lines here above are the three 'x' characters is the permissions string `-rwxrwxr-x`. These mean that the file has all three execution permissions. In case you do not have these three 'x' characters then you should assign the execution permissions to these binary files.  
+
+<details><summary>How do I assign permissions to a file?</summary>
+
+To change the permissions of a file use the `chmod` bash command. For example, enter the following command to give execution permission (x), for the file rtal, to all users (a).
 
 <code>
 chmod a+x rtal
 </code>
-Use `man chmod` to get the help page for the command, where to find out about other options and possibilitis).
+If you need to know more about a `bash` command like `chmod`, you can read the manual pages for the command by entering
 
+```bash
+man chmod
+```
+Nowadays it often comes even more convenient to search for help and instructions in the web, but it is also good that you know about these old-fashioned but official and embedded documentation systems specific to your platform and installation. These are part of what the terminal interaction has to offer you.
 </details>
 ---
 
-You can now check that they work correctly by asking them to display out their main help page.
+You can now check that the binaries you have got work correctly by asking them to display out their main help page. You do this by issuing them with the `--help` parameter, like
 
 ```bash
 ~/TALight/rtal/target/debug/rtal --help
@@ -175,17 +207,24 @@ You can now check that they work correctly by asking them to display out their m
 ~/TALight/rtal/target/debug/rtalc --help
 ```
 
-These pages will list out the parameters and subcommands of these three `TALight` commands.
+Of course, if you have downloaded the binaries rather then building them then you cannot act the second and third actions and for the first you should type
+
+```bash
+~/TALight/rtal/target/debug/rtal.exe --help
+```
+
+We refer to the Problem Solver Tutorials and the Problem Maker Tutorial to know more about the parameters and subcommands of these three `TALight` commands. In the next and final step of this Installation guide we explain how to set up your environment so that everything is conveniently accessible. If you set up everything according to our indications then all our commands can be taken verbatim also in the later tutorials. 
 
 </details>
 ---
-
 
 ## Step 6: setup of the path environment variable
 
 Having to remember and digit the whole path `~/TALight/rtal/target/debug/` in order to use the `TALight` commands will soon appear too lengthy.
 
 There are many ways to solve this nuisance, we list them out from the fastest fixes to the best ones.
+
+First, we describe what needs to be done and how to do it assuming you have a `bash` shell. Then we will cover the ways around and the nuisances to go through in order to get things going when you do not have the shell.
 
 * **Add the path `$HOME/TALight/rtal/target/debug/` to your `PATH` environment variable and define the `TAL_HOME` environment variable**\
   To do this, enter the following two command lines in the Git Bash:
@@ -224,7 +263,7 @@ For example, it will not take effect on the terminal from which you edited the f
   ln -s ~/TALight/TAL_utils/problem_solver/TA_send_txt_file.py ~/.bin/ 
   ```
   
-  Then (assuming you have the shell, if you correctly installed git with the Git Bash) add the following lines at the end of your `~/.bashrc` file.
+  Then add the following lines at the end of your `~/.bashrc` file.
 
   ```bash
   export PATH="$PATH:$HOME/.bin"
@@ -252,9 +291,69 @@ and
 rtald --help
 ```
 
+Again, if you have downloaded the binaries rather then building them then you cannot act the second action and for the first you should type
+
+```bash
+rtal.exe --help
+```
+
+**What if you do not have the `bash` shell**
+
+We now assume that yu are on Windows AND could not install a `bash` shell, like e.g. the Git Bash that cames with git.
+
+When the binaries and the problem files are at their place with the correct permissions, then you can already call the TALight client from the `CMD`. But rather than using the examples in our tutorials verbatim, you should then adapt their syntax accordingly.
+
+Like in URLs (the uniform resurce locators used e.g. in browsers), any shell uses '/' in order to separate the names of the directories when walking along a path in your filesystem. On the contrary, `PowerShell` and the `CMD` use '\' as in the Windows anti-standard. Therefore, if you are on the `CMD` or setting things like environment variables through the Windows internal systems, then you should write `~\TALight` instead of `~/TALight` and interpret writings like `~/yourpath/text` as if we had written `~\yourpath\text` in this tutorial.
+
+If you want to call `rtal` or any other utility without having to specify each time the whole path, then you can update your PATH environment variable from a GUI of Windows. You can easily find instructions on how this goes in internet, the GUI interface depends on the version of Windows but the syntax remains the same from version to version of Windows.
+To get the syntax that works you can try it first from the `CMD`. Be told that the syntax you are using is different from that you will be using from a shell like bash. In particular:  
+
+1. the separator of the the various paths listed within the `PATH` variable is `;` rather than `:`
+
+2. you use spaces without escaping them with `\`)
+
+3. to refer to the current value of `PATH` (or any other environment variable) you write `%PATH%` rather than `$PATH`
+   So, for example, you could end up writing something like:
+```
+    SET "PATH=%PATH%;C:\Program Files\TALight"
+```
+
+However, we suggest you to create the `TALight` folder (where to place the `rtal` binary) in your home folder (you can find it with `cd %HOME%` or just `cd ~`).
+
+
+DESCRIPTION SHORT:
+You have to put your .exe file's path into enviroment variable path. To do this go to:
+   "My computer -> properties -> advanced -> environment variables -> Path"
+and edit path to adding .exe's directory into path.
+```
+
+<details><summary>DESCRIPTION LONG for how to set environment variables on Windows</summary>
+
+Windows 10, 8.1, 8
+
+Open start menu,
+
+```
+Type Edit environment variables
+Open the option Edit the system environment variables
+Click Environment variables... button
+There you see two boxes, in System Variables box find path variable
+Click Edit
+a window pops up, click New
+Type the Directory path of your .exe or batch file (Directory means exclude the file name from path)
+Click Ok on all open windows and start a new terminal (the previously open one will not be affcted by the change).
+```
+</details>
+
+In case you get error messages complaining about the fact that `rtal` has non been found then check your path.
+In case you get error messages complaining you do not have the proper permissions to execute it then you are likely on Windows and should instruct it (or learn how) to launch the terminal as administrator.
+In case you get error messages complaining the fact that the rtal file you just downloaded is not executable then you should tell your system that it should regard it as an executable. If on Linux/Mac this is once again an issue of permissions. In any case, here are the instructions to fix things in this last case.
+
+
+
 ## Step 7: install ConEmu and get acquainted using it as your terminal
 
-Both problem makers and solvers need to use the terminal. If you launch both `rtald` and `rtal` on your local machine to see how they interact (a necessity for problem makers but also suggested for problem solvers), then having a terminal that you can split in resizable panals will significantly improve your user experience and avoid you to loose a lot of time when debugging. Be told that tabs are not a substitute for panels.
+Both problem makers and solvers are required to use the terminal for running `rtald` on their machines and also for a direct access to the TALight services. If you launch both `rtald` and `rtal` on your local machine to see how they interact (a necessity for problem makers but also a modality that can often be convenient to the problem solvers), then having a terminal that you can split in resizable panals will significantly improve your user experience and avoid you to loose a lot of time when debugging. Be told that tabs are not a substitute for panels.
 
 On Windows, an excellent solution is [ConEmu](https://conemu.github.io/).
 
