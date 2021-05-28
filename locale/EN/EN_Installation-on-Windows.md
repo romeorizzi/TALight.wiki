@@ -321,12 +321,7 @@ To get the syntax that works you can try it first from the `CMD`. Be told that t
 However, we suggest you to create the `TALight` folder (where to place the `rtal` binary) in your home folder (you can find it with `cd %HOME%` or just `cd ~`).
 
 
-DESCRIPTION SHORT:
-You have to put your .exe file's path into enviroment variable path. To do this go to:
-   "My computer -> properties -> advanced -> environment variables -> Path"
-and edit path to adding .exe's directory into path.
-
-<details><summary>DESCRIPTION LONG for how to set environment variables on Windows</summary>
+<details><summary>DESCRIPTION IN LONG for how to set environment variables on Windows</summary>
 
 Windows 10, 8.1, 8
 
@@ -340,9 +335,15 @@ There you see two boxes, in System Variables box find path variable
 Click Edit
 a window pops up, click New
 Type the Directory path of your .exe or batch file (Directory means exclude the file name from path)
-Click Ok on all open windows and start a new terminal (the previously open one will not be affcted by the change).
+Click Ok on all open windows and start a new terminal (the previously open one will not be affected by the change).
 ```
 </details>
+
+DESCRIPTION IN SHORT:
+You have to put your .exe file's path into enviroment variable path. To do this go to:
+   "My computer -> properties -> advanced -> environment variables -> Path"
+and edit path to adding .exe's directory into path.
+
 
 In case you get error messages complaining about the fact that `rtal` has non been found then check your path.
 In case you get error messages complaining you do not have the proper permissions to execute it then you are likely on Windows and should instruct it (or learn how) to launch the terminal as administrator.
@@ -357,7 +358,7 @@ Both problem makers and solvers are required to use the terminal for running `rt
 
 On Windows, an excellent solution is [ConEmu](https://conemu.github.io/).
 
-<details><summary>ConEmu: installationa and first instructions</summary>
+<details><summary><strong>ConEmu: installation and first instructions</strong></summary>
 
 <!-- ITALIAN:
 
