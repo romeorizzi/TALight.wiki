@@ -1,9 +1,14 @@
 ## HOW TO USE TALIGHT
 
-TALight assumes that the `rtal` client is invoked on a POSIX-like shell so that the communication with the `rtald` server happens through standard POSIX streams. 
-In all the examples we offer in our tutorials we assume that this POSIX-like shell is a `bash` shell. This is not required by TALight but the various shells are rather similar and it will not hurt and actually be convenient for everybody to work out all of our examples taking always the `bash` as reference.\
-Before aiming at the [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial) one should first fully exploit the [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server)
+Welcome to the User Guide Area of this Wiki. It assumes you have installed TALight on your machine following the [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) Section.
+The User Guide Area comprises tutorials that show you how to interact with TALight problems from a terminal with a shell like `bash`, `zsh` or `tcsh`. You can simply copy and paste the examples in these tutorials and you will quickly get into the game. If you have installed everything as suggested they are all these examples are guranteed to work on the `bash` and, with the exception of very few of them, they also work verbatim on the other shells as well. TALight is meant to foster exploration and to grow faster your authonomy we suggest you anyhow to try retyping yourself these commands and experiment with free and fantasious variants in the arguments.
+
+The tutorials are meant to be read in their order. Before aiming at the [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial) one should first have all competences required from a problem solver. He can get them very quickly going through:
+
+  * [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server)
   * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server) which offers not only concrete examples of problems that can be rendered in TALight but also explains how the problem solvers are expected to apprach them by appealing to the services made available by the problem maker. Understanding the general protocol and possibilities of these interactions is clearly a fundamental prerequisite for any problem maker.
+
+Note: TALight assumes that the `rtal` client is invoked from a POSIX-like shell so that the communication with the `rtald` server happens through standard POSIX streams. We are also developing solutions to access TALight services directly from your browser, but they currently are in their infancy and the CLI interaction is here to stay and will remain at the basis and a key competence to have also in the future.
 
 ## Introduction
 
