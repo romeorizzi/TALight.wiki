@@ -99,7 +99,7 @@ Your home is where you get if you ask for it with
 ## Step 5: obtain the TALight binaries
 
 TALight consists of a few programs:
-a client, a server, and other utilities mainly meant for the problem maker. In principle, of all these programs the problem solver needs only the client (partial installation) but, for what it costs at that point, we suggest him to also get the server (full installation). In fact, the problem solver has two different ways to interact with a problem, which are illustrated in [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server) and in [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server), respectively.
+a client, a server, and other utilities mainly meant for the problem maker. In principle, of all these programs the problem solver needs only the client (partial installation) but, for what it costs at that point, we suggest him to also get the server (full installation). In fact, the problem solver has two different ways to interact with a problem, which are illustrated in [The Problem Solver Tutorial 1 - with internet server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-internet-server) and in [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server), respectively.
 
 In the `rtal` folder of this `TALight` public repo you find **Rust Turing Arena Light**. This is a Rust implementation of the Turing Arena Light specification. It currently offers three programs:
 1. `rtal` (the rust implementation of the TALight client)
@@ -415,6 +415,6 @@ The installation is complete. You can now move to the user guide of TALight cont
   * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
   * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
 * [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
-  * [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server)
+  * [The Problem Solver Tutorial 1 - with internet server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-internet-server)
   * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server)
   * [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)
