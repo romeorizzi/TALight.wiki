@@ -10,7 +10,7 @@ Both problem makers and solvers need to use the terminal. If you launch both `rt
 <details>
 <summary>If you do not already make use of multi-panels in terminals then consider ... </summary>
 
-On Mac, the default terminal currently is [iTerm2](https://iterm2.com/) which already has this feature and represents a very good option (but you can keep reading for more alternatives).
+On Mac, the default terminal currently is [iTerm2](https://iterm2.com/) which already has this feature and represents a very good option (but you can keep reading for more alternatives). In case you do not have iTerm2, go to [iTerm2](https://iterm2.com/) to get and install it or choose the alternative you prefer.
 
 On Linux, the most user friendy terminal that does this is `Terminator`. To [install Terminator on Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h) issue the following commands on the bash shell:
 

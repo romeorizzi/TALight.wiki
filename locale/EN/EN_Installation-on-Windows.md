@@ -358,26 +358,45 @@ Both problem makers and solvers are required to use the terminal for running `rt
 
 On Windows, an excellent solution is [ConEmu](https://conemu.github.io/).
 
-<details><summary>Avvio all'uso di ConEmu</summary>
+<details><summary>ConEmu: installationa and first instructions</summary>
 
-Dopo aver pigiato il tasto "Download" offerto sulla [pagina ufficiale di ConEmu)](https://conemu.github.io/), seleziona "ConEmu Preview+Alpha, Installer (32-bit, 64-bit)" come raffigurato di seguito:
+<!-- ITALIAN:
+
+<details><summary>ConEmu: installazione ed avvio all'uso</summary>
+
+Dopo aver pigiato il tasto "Download" offerto sulla [pagina ufficiale di ConEmu)](https://conemu.github.io/), seleziona "ConEmu Preview+Alpha, Installer (32-bit, 64-bit)" come raffigurato in figura:
 ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/ConEmu_download.png)
-e procedi con l'installazione.
+quindi procedi con l'installazione.
 
-Al momento dell'utilizzo di ConEmu (in particolar modo a partire dal paragrafo della repo denominato "STARTING THE TALight DAEMON") assicurarsi di aprire bash di Git (non la shell cmd che ha i suoi ben noti limiti) nel seguente modo:
+Per utilizzare `ConEmu` apri la `GitBash` (non il `cmd` che ha i suoi ben noti limiti) nel seguente modo:
 
 + digita sulla tastiera "Win+Shift+W" (o scegliere l'opzione "Finestra nuova console")
 ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console1.png)
 
-+ assicurati di avere nella selezione per la nuova console la bash di GIT e spuntare l'opzione per dividere lo schermo
++ assicurati di avere settata la GitBash come selezione per la nuova console, e spunta l'opzione per dividere lo schermo
 ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console2.png)
-In questo modo si avrà una finestra divisa in due terminali. Mi è stato riferito che il combo bash di GIT + ConEmu migliora di molto l'esperienza d'uso del terminale per utenti Windows.
+In questo modo si avrà una finestra divisa in due pannelli terminale. Mi è stato riferito che il combo bash di GIT + ConEmu migliora di molto l'esperienza d'uso del terminale per utenti Windows.
 
 </details>
 
-Whatever is your operating system, a more powerful and multi-platform solution is [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497). Not only this has the extra benefit to be platform independent (bringing Linux, Mac, and Windows on a common ground) but it also allows you to manage sessions.
-Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) like `screen`, that may sit on any other basic terminal of your preference. While `Tmux` does not allow session sharing with other users it is however more user-friendly than `screen` and, for this reason, among the two we recommend `Tmux`. TMux is highly configurable, also allowing for projects whose editing is simplified by a [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
+-->
 
+Click the "download" button on the [ConEmu official page](https://conemu.github.io/) and select "ConEmu Preview+Alpha, Installer (32-bit, 64-bit)" as in the picture:\
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/ConEmu_download.png)\
+then proceed with the installation.
+
+To use ConEmu you must open `GitBash` (`cmd` cannot do) in this precise way:
+
+* Type on the keyboard "Win+Shift+W", or select the "New console dialog.." option:\
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console1.png)
+
+* Make sure that GitBash is set in the selection for the new console, and check the split screen option:\
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console2.png)\
+In this way you will have a window split in two terminal panels.\
+The GitBash + ConEmu combo gets better the terminal use experience for Windows users.
+
+
+</details>
 
 ## Where to go next
 

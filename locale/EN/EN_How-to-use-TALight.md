@@ -1,12 +1,14 @@
 ## HOW TO USE TALIGHT
 
 Welcome to the User Guide Area of this Wiki. It assumes you have installed TALight on your machine following the [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) Section.
-The User Guide Area comprises tutorials that show you how to interact with TALight problems from a terminal with a shell like `bash`, `zsh` or `tcsh`. You can simply copy and paste the examples in these tutorials and you will quickly get into the game. If you have installed everything as suggested they are all these examples are guranteed to work on the `bash` and, with the exception of very few of them, they also work verbatim on the other shells as well. TALight is meant to foster exploration and to grow faster your authonomy we suggest you anyhow to try retyping yourself these commands and experiment with free and fantasious variants in the arguments.
+The User Guide Area comprises tutorials that show you how to interact with TALight problems from a terminal with a shell like `bash`, `zsh` or `tcsh`. You can simply copy and paste the examples in these tutorials and you will quickly get into the game. If you have installed everything as suggested all these examples are guaranteed to work on the `bash` and, with the exception of very few of them, they also work verbatim on the other shells as well. Anyhow, TALight is meant to foster exploration and to grow faster your authonomy we suggest you anyhow to try retyping yourself these commands and freely experiment with variants in the arguments. The fact that the commands should work as written is only for the benefit of a solid reference and to speed up the editing when the arguments of a command get many or have long names.
 
 The tutorials are meant to be read in their order. Before aiming at the [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial) one should first have all competences required from a problem solver. He can get them very quickly going through:
 
   * [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server)
-  * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server) which offers not only concrete examples of problems that can be rendered in TALight but also explains how the problem solvers are expected to apprach them by appealing to the services made available by the problem maker. Understanding the general protocol and possibilities of these interactions is clearly a fundamental prerequisite for any problem maker.
+  * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server)
+
+which offers not only concrete examples of problems that can be rendered in TALight but also explains how the problem solvers are expected to apprach them by appealing to the services made available by the problem maker. Understanding the general protocol and possibilities of these interactions is clearly a fundamental prerequisite for any problem maker.
 
 Note: TALight assumes that the `rtal` client is invoked from a POSIX-like shell so that the communication with the `rtald` server happens through standard POSIX streams. We are also developing solutions to access TALight services directly from your browser, but they currently are in their infancy and the CLI interaction is here to stay and will remain at the basis and a key competence to have also in the future.
 
@@ -138,7 +140,7 @@ rtal -s wss://talight.tk/tutorial get sum
 
 you invoke the `get` subcommand of the command `rtal` to download the `.tar` file `sum.tar`. This file is the archive of the public folder of problem `sum` on the `wss://talight.tk` server. Once you untar this folder, you find into it the statement of the problem `sum` and all other material relating to the problem (explanations, videos, links, ...) that the problem maker has collected and decided to make public (i.e., accessible to you through this simple mechanism). The folder `public` may be a rich tree of directories, and the whole tree, together with any material that is symlinked from within the tree (even if the material il placed outside) will then end up in the transmitted archive.
 
-<details><summary><b>How to untar an archive into the original folder</b></summary>  
+<details><summary><b>How to untar an archive</b></summary>  
 
 Untar with:
 

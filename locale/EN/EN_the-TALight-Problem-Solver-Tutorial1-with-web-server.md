@@ -1,34 +1,37 @@
-## HOW TO USE TALIGHT: PROBLEM SOLVER
+## HOW TO USE TALIGHT WITH THE SERVER ALSO RUNNING IN LOCAL: PROBLEM SOLVER TUTORIAL 2
 
-**A problem solver is a person who wants to get into a problem or subject, to carry an active investigation, and to acquire competence and insight, usually is a student, a trainee, an emplyee or a researcher. Whether you are a problem solver, or aspire to become a problem maker, then you are at right place!**
+A problem solver is a person who wants to get into a problem or subject, to carry an active investigation, and to acquire competence and insight. Could be a student, a trainee, an emplyee or a researcher. This tutorial is meant both for problem solvers and for problem makers.
 
-In this tutorial we start with examples concerning modality in which `rtald` is activated to serve requests concerning problems sitting on your local machine and coming from the local client, since all main features appear there.
+As for this second tutorial on how to use TALight, we assume that you have a full installation of TALight on your machine. If you only have the partial installation then you can already use TALight as a problem solver as shown in [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server). This second tutorial gives you the possibility to play with a problem that is not deployed by a web server to which you have access, or to work on it even when you are disconnected, but it also allows you to get a more direct interaction with the problem services, which allows for more freedom and control. This more advanced modality can be helpful for problem makers and it is necessary for problem makers though they should strive to design and implement their problems so that they are accessible even with only the `rtal` client. Actually, also that component is not stricty necessary to problem solvers.
 
-In particular, this is certainly true with the problems of this tutorial that are entirely public and already downloaded with this repo.\
-Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`.
+If for any reason you do not want or cannot install anything on your machine then the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki shows how you can make use of TALight problems as a problem solver, as long as they are openly hosted in the web and properly made.
 
-As a **Problem Solver**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
+In this second tutorial you learn how to activate the `rtald` server on your local machine so that it will serve your requests for TALight problems sitting on your local machine. It will also show how to send these requests from your local `rtal` client. Since this will differ only in a small detail from what shown in the first tutorial, this will be covered quite shortly. We will rather concentrate on exploring the new possibilities and provide you general advice.
 
-## Make sure your default python is python3
+**Note: in order to use this more advanced modality of access to the problem services, you need to have the problem sitting in local in its entirety. Problem makers are of course free not to expose their problems in their entirety, which they can prefer for various reasons.
+In any case, all the problems of this tutorial are fully public and, actually, you already have them downloaded in their entirety on your machine with this repo.**
 
-TALight is language agnostic. For sure, the problem solver can code his solutions and bots in the language he prefers.
-Also the problem maker can freely choose the language he prefers to work on but, at least at present, python is the most convenient one for the following reasons:
+Working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`. The best time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...), or, if you are a problem maker, at the time of deployment.
 
-1. python is an high level language very suitable for fast prototyping. As such, it gives high proficiency while its limitaions do not seem to introduce serious drawbacks nor bottlenecks as for now;
+#### Make sure your default `python` is `python3`
 
-2. all problems we have developed had their first implementation in python, and also the libraries we have organized, which might be of use from other problems. When developing a new problem one tends to borrow code and structure from those already available. 
+TALight is language agnostic. In particular, the problem solver can code his solutions and bots in the language he prefers.
+Also the problem maker can freely choose the language he prefers to work with and implement his problems into, but, whenever he will use `python`, that will actually be `python3` since this is the current standard for `python`, with `python2` that is gradually becoming obsolete and getting abandoned.  
 
-Now, the problem solver may find it convenient to launch his own server and execute the problem maker python3 code in local rather than asking for those services from a servr in the web.
-This is the reason why it is rquired that the local python is at the right version. 
 
-First of all, verify that on yout local machine you use python3 as the default python.
+, at least at present, python is the most convenient language for coding the service servers for the following reasons:
 
-Use
+1. python is an high level language very suitable for fast prototyping. As such, it gives high proficiency while its main drawbacks do not seem to have any serious impact at least as for now;
+
+2. all problems we have developed for this tutorial had their first implementation in python, and this is also true for the libraries we have developed and organized, which might be of use from other problems. When developing a new problem one tends to borrow code and structure from those already available. 
+
+When through the `rtal` client you ask the `rtal` server to run a problem service, all three sitting on your machine, and this service is a program that whas written in `python3`, then it is essential that `python3` is the current version of `python` also on your machine.
+
+To verify that `python3` is the default python on yout local machine issue:
 ```bash
 python --version
 ```
-to make sure that python3 is the defaut python on your machine. 
-If not, then it is time (and needed) that you make python3 the default. 
+In case it is not, then it is time (and needed by the TALight problems written in python, if you want to have local access to them) that you make `python3` the default. 
 
 If you are on Ubuntu, this can be achieved with:
 
@@ -38,11 +41,9 @@ sudo apt install python-is-python3
 
 ## Starting the TALight daemon
 
-To operate with problems you have on your local machine, you first activate the TALight daemon rtald on your machine to serve requests coming from your machine itself. When starting the daemon, it is a good idea to first turn on logging, by setting the environment variable RUST_LOG=info.
+To operate with problems you have on your local machine, you first activate the TALight daemon `rtald` on your machine so that it will later serve the `rtal` client requests coming from your machine. When starting the daemon, it is a good idea to first turn on logging, by setting the environment variable RUST_LOG=info.
 
 #### How to correctly set the environment variable `RUST_LOG=info`
-We first show you a way to do it that works on the standard shells of Linux or Mac (`bash`, `sh` or `zsh`). It therefore works also on Windows since we assume you operate from the terminal you have installed together with `git`. It can also work on every terminal that allows you to switch to a bash shell by means of a `bash` command invocation.\
-If you have read the [installation guide](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) then you know what we are saying.
 
 Insert the following command in the terminal from where you intend to launch the daemon `rtald` and monitor its interactions and working: 
 ```bash
@@ -55,27 +56,30 @@ You can check that the environment variable is set with:
 ```bash
 echo $RUST_LOG
 ```
-If it is correctly set than you get the string "info" in the following line, otherwise you get an empty line if the variable is not set. 
+If it is correctly set then you get the string "info" in the following line, otherwise you get an empty line if the variable is not set. 
 
-The simplest and most effective way to unset all environment variables set up for the current terminal after its instantiation? Just close the terminal and open another one. But usually there is no need for a refresh.
+The simplest and most effective way to unset all environment variables set up for the current terminal after its instantiation? Just close the terminal and open another one. But usually there will be no need for a refresh.
+
+The above commands work on any standard shell like `bash`, `zsh`, `sh` or `tcsh`). They work also on Windows since we assume you operate from the Git Bash terminal you have installed together with `git` (see the installation section of this Wiki).
 
 #### The directory containing the TALight problems
-You must always specify to the daemon the directory containing the `TALight` problems it should take care of. It is assumed that this directory is located on your local file system and each problem is a direct subdirectory of it.
-In the case of the problems comprising this tutorial they are placed in the `~/TALight/example_problems/tutorial` directory. Therefore, you activate the `TALight` daemon with the following command from a terminal where the `RUST_LOG` environment variable has been set:
+
+When you activate the `rtald` daemon you must specify the directory containing the `TALight` problems it should serve to the client's calls. It is assumed that this directory is located on your local file system and each problem is a direct subdirectory of it.
+In the case of the problems comprising this tutorial they are placed in the `~/TALight/example_problems/tutorial` directory. Therefore, if you want to experiment with these (which is the plan of this tutorial) you activate the `TALight` daemon with the following command from a terminal where the `RUST_LOG` environment variable has been set as above:
 
 ```bash
 rtald -d ~/TALight/example_problems/tutorial
 ```
 
-If the variable `RUST_LOG` was unset you can still set it now, and specifically for this execution of `rtald` with:
+If the variable `RUST_LOG` was unset, you can still set it now, and specifically for this execution of `rtald`:
 
 ```bash
 RUST_LOG=info rtald -d ~/TALight/example_problems/tutorial
 ```
-This second possibility holds only for the `bash` shell and will not work for the `zsh` you are given by default if you are on Mac. (You can however launch another shell, like the `bash`, from other shells. On the `zsh` of Mac just enter th command `bash` and, after this, the `bash` is operating on that terminal. At this point the second option is available also for you, on that terminal.)
+This second variant works only for the `bash` but has the advantage that when you stop the daemon (to stop the running daemon you should press `Ctrl-d` in the terminal panel where you launched it. This is also the panel it sends its feedback messages when you require services with the `rtal` client, issuing commands from another panel) then the environment variables for that shell are precisely as before you launched the daemond. This variant will not work for the `zsh` you are given by default if you are on Mac. (You can however launch another shell, like the `bash`, from the `zsh`. Just enter the command `bash` and, after this, the `bash` is operating on that terminal. At this point the second option is available also for you, on that terminal.)
 
 The `rtald` daemon is now active and ready to serve requests concerning the problems present in the directory `~/TALight/example_problems/tutorial`.
-The terminal where you issued its activation will now be the place where the server `rtald` updates you about the requests of service it receives and what is going on with them. If `RUST_LOG` was not set, then you will only get the error messages of the problem service server (the one called when you issued a request through the `rtal` client), if it crashes or malfunctions, but if the environment variable was set you will have access to further feedback that can help you out. 
+The terminal where you issued its activation will now be the place where the server `rtald` updates you about the requests of service it receives and what is going on with them. If `RUST_LOG` was not set, then you will only get the error messages of the problem service server (the one called when you issued a request through the `rtal` client), if it crashes or malfunctions, but if the environment variable was set you will receive further useful feedback that can help you out in debugging, expecially if you are a problem maker. 
 
 The help page of the `rtald` command lists its optional parameters that allow you to expose the service in the wide rather than just in local.
 Still, when creating and experimenting, you will launch `rtald` as above and operate with no need for an internet connection. Only at deploy time (and if the intended use asks for it) you will expose services for your problems to requests coming from the outside.
@@ -86,48 +90,10 @@ Anyhow, now that the `rtald` daemon is active and ready to serve our requests fo
  
 Since the previous terminal is now the downstream channel of the daemon you have activated, in order to enjoy and explore the services it gives you access to, you need to open another terminal. Better yet, rather than opening another terminal, I actually suggest you to vertically split the terminal into two, let the left panel to the visualization of this logging, and issue the `rtal` client commands in the right panel so that you will keep constantly aware of the interactions between the two (expecially useful for the problem maker).
 
-**How to split a terminal into two or more**
-<details><summary>On Linux</summary>
-On Linux, the easiest way to do this is to use `Terminator` as your terminal. It also manages with high simplicity the possibility to multicast your typings on preselected subsets of the variuous panels you have open (though not needed here, this is a feature missing in all other tools here mentioned). In the web it is easy to find good tutorials and videos presenting the functionalities of Terminator and how to access them.
+If you do not know how to split a terminal in resizable panels then we redirect you back to the installation instructions where a whole step of that tutorial was dedicated to this issue (the last step with ConEmu in the case of Windows, and the very first step if you are on a Unix-based system).
 
-To [install Terminator on Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h):
-<code>
-sudo add-apt-repository ppa:gnome-terminator
-sudo apt-get update
-sudo apt-get install terminator
-</code>
-</details>
 
-<details><summary>On Mac OS</summary>
-
-On Mac, <b>the best solution is [iTerm2](https://iterm2.com/)</b>.
-
-After clicking the "download" button on the [iTerm2 official page](https://iterm2.com/), unzipping your file with compression utility available on right click (or writing `unzip filename.zip` on terminal).
-
-Click on iTerm to open and install, and "Move to Applications Folder". Now, we suggest you to check updates available when asking you or, in alternative, clicking on iTerm tab and "Check For Updates...".
-</details>
-
-<details><summary>On Windows</summary>
-
-On Windows, <b>the best solution is [ConEmu](https://conemu.github.io/)</b>.
-
-After clicking the "download" button on the [ConEmu official page](https://conemu.github.io/), select "ConEmu Preview+Alpha, Installer (32-bit, 64-bit)" as follows:\
-![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/ConEmu_download.png)\
-and proceed with the installation.
-
-At the time of using ConEmu (and in particular from the beginning of this chapter) you make sure to open GitBash (not cmd, it has its limits) in this mode:
-
-* Type on the keyboard "Win+Shift+W", or select the "New console dialog.." option:\
-![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console1.png)
-
-* You make sure have, in the selection to new console, the GitBash and check to split the screen option:\
-![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/new_console2.png)\
-In this way you will have a window split in two terminals.\
-The GitBash + ConEmu combo gets better the terminal use experience for Windows users.
-</details>
-
-Actually, if you want to invest more on this, a more powerful solution is [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497) on all three platforms. Not only this has the extra benefit to be platform independent (bringing Linux, Mac, and Windows on a common ground) but it also allows you to manage sessions.
-Indeed, Tmux is a [terminal multiplexer](https://linuxhint.com/tmux_vs_screen/) like `screen`, that may sit on any other basic terminal of your preference. While `Tmux` does not allow session sharing with other users it is however more user-friendly than `screen` and, for this reason, among the two we recommend `Tmux`. TMux is highly configurable, also allowing for projects whose editing is simplified by a [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
+## Use
 
 First, to list the problems available, and thus check that both the client and the server are working, try the following command:
 ```bash
