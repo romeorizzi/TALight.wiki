@@ -1,47 +1,22 @@
 ## HOW TO USE TALIGHT
 
 Welcome to the User Guide Area of this Wiki. It assumes you have installed TALight on your machine following the [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) Section.
-The User Guide Area comprises tutorials that show you how to interact with TALight problems from a terminal with a shell like `bash`, `zsh`, `sh` or `tcsh`. You can simply copy and paste the examples in these tutorials and you will quickly get into the game. If you have installed everything as suggested all these examples are guaranteed to work on the `bash` and, with the exception of very few of them, they also work verbatim on the other shells as well. Anyhow, TALight is meant to foster exploration and to grow faster your authonomy we suggest you to retype yourself these commands and freely experiment with variants in the arguments. The fact that the commands should work as written is only for the benefit of a solid reference and to speed up the editing when the arguments of a command get many or have long names.
+This is the main avenue but, if for any reason you do not want or cannot install anything on your machine, then see Section [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser)) for possible alternatives.
+
+This User Guide Area comprises tutorials that show you how to interact with TALight problems from a terminal with a shell like `bash`, `zsh`, `sh` or `tcsh`. You can simply copy and paste the examples in these tutorials and you will quickly get into the game. If you have installed everything as suggested all these examples are guaranteed to work on the `bash` and, with the exception of very few of them, they also work verbatim on the other shells as well. Anyhow, TALight is meant to foster exploration and to grow faster your authonomy we suggest you to retype yourself these commands and freely experiment with variants in the arguments. The fact that the commands should work as written is only for the benefit of a solid reference and to speed up the editing when the arguments of a command get many or have long names.
 
 The tutorials are meant to be read in their order. Before aiming at the [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial) one should first have all competences required for a problem solver. One can get these very quickly going through:
 
   * [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server)
+    This interaction modality requires at least a partial installation of TALight. 
   * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server)
+    This interaction modality requires a full installation of TALight. 
 
-which offer not only concrete examples of problems that can be rendered in TALight but also explain how the problem solvers are expected to apprach them by appealing to the services made available by the problem maker. Understanding the general protocol and possibilities of these interactions is clearly a fundamental prerequisite for any problem maker.
+Both tutorials offer concrete examples of problems that can be rendered in TALight but also explain how the problem solvers are expected to approach them by appealing to the services made available by the problem maker. Understanding the general protocol and possibilities of these interactions is clearly a fundamental prerequisite for any problem maker.
+
+Turn to the [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial) only after having experimented yourself both of these modalitis to access the services of a problem. Also this last tutorial requires a full installation of TALight.
 
 Note: TALight assumes that the `rtal` client is invoked from a POSIX-like shell so that the communication with the `rtald` server happens through standard POSIX streams. We are also developing solutions to access TALight services directly from your browser, but they currently are in their infancy and the CLI interaction is here to stay: it will remain at the basis of the TALight architecture and a key competence to have also in the future.
-
-## Introduction
-
-Once the two executable `rtal` and `rtald` are built and conveniently available then you can already use `TALight` both in local and in connection to an external server exposing TALight problems and other material for a course, a didactic path or project, a competition, a scouting selection, a challenge, or a game.
-
-Whether you are a **Problem Solver (usually a student)** or a **Problem Maker (usually a teacher, or a senior student)**, a general truth and assumption in `TALight` is that [working first in local](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation), whenever possible, is the best way to experiment, learn and develop. You go out in the wide when ready. Active learning is better organized as a multistage process.
-
-After [downloading this repo](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) you already have on your machine a set of working test problems to experiment with, and this section offers you a tutorial on them.
-
-The first thing to understand is the way the server and the client interact. This can be confusing at first but every mistery will soon be dispelled. Though the `rtald` command might not be necessary (at least in principle) to the student in certain settings, for experimenting with the problems in our tutorial you need to launch both the server and the client and let them interact. The server `rtald` is the daemon and you need to activate it first, then you can issue many requests to it through the client `rtal`. The server offers two main modalities of activation:
-
-1. `rtald` activated to serve requests concerning problems sitting on your local machine and coming from the local client.
-
-2. `rtald` activated by a problem maker or provider/dispatcher to serve requests concerning problems sitting on your local machine and coming from clients on other machines but reaching it through the internet. In this case your `rtald` daemon will need the bind address and the port from where to listen from the outside world and on which to establish connection with other `rtald` daemons.
-
-In this tutorial we start with examples concerning modality 1 since all main features appear there.
-In particular, this is certainly true with the problems of this tutorial that are entirely public and already downloaded with this repo.
-Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`.
-
-* **As a [The Problem Solver Tutorial 1 - with web server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-web-server)
-  * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server)**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
-
-* **As a [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)**, you should consider offering the services for a problem from an internet server when your aim is to manage a competition, scouting selection, exam, or you want to offer a challenge through the internet with some control on the flow of information (for example when with your problems you want to instruct a client to the use of a product). Or possibly when you want to offer a very user friendly and attractive service.
-
-When creating a problem and designing, implementing and experimenting its services within `TALight` you do not need to offer these services online through an internet server. You can experiment them in local and share them by other means with other problem solvers or makers and collaborators to that project. Each of these recipients will have the possibility to make them alive in local with the open source `TALight` platform.
-In good conclusion, you need modality 2 almost only to offer a service on the web for problems where some services to the problem solver require pieces that for some reason you do not want to make public. Though the example problems are fully public (you download them as a whole with this repo), still their directory structure is organized as they were not. In the public directory of a problem it is customary to place links to all the materials of the problem that can be made public without spoilering in any way the problem (as for its intended use). 
-
-In the case of the problems of this tutorial the whole of the materials comprising them is included in the directory with their names.
-Nonetheless, one of the first uses of the `rtal` client you will see in this tutorial is how to get the public material for a problem.
-
-
 
 ***
 
