@@ -325,7 +325,6 @@ DESCRIPTION SHORT:
 You have to put your .exe file's path into enviroment variable path. To do this go to:
    "My computer -> properties -> advanced -> environment variables -> Path"
 and edit path to adding .exe's directory into path.
-```
 
 <details><summary>DESCRIPTION LONG for how to set environment variables on Windows</summary>
 
