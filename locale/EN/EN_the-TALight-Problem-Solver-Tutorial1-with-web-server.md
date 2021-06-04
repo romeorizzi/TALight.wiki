@@ -78,7 +78,7 @@ To verbose out the format for the arguments supported by a problem service:
 rtal -s wss://talight.tk/tutorial list -v sum
 ```
 
-Avendo quindi compre che il problema `sum` offre un servizio di `help`  quali siano le opzioni disponibili per quel parametro potremmo andare a scoprire informazioni più specifiche riguardo ai servizi del problema con:
+Avendo quindi compreso che il problema `sum` offre un servizio di `help`  quali siano le opzioni disponibili per quel parametro potremmo andare a scoprire informazioni più specifiche riguardo ai servizi del problema con:
 ```bash
 ./rtal -s wss://talight.tk/tutorial connect sum -a page=sum_and_difference help
 ```
