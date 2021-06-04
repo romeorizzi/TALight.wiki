@@ -39,7 +39,7 @@ Click on Code tab to view the README.txt in which you can find all the informati
 In particular, open the shell and ask for the TALight services from its command line. To do so, issue the rtal executable we placed there. The rtal command takes in a set of arguments that can be extended by the problem maker. You have to find out yourself the arbitrarily rich possibilities made available for each single problem.
 Free exploration is the intended approach within TALight, but, just to give you a first start with this, here are a few examples of commands one could issue to explore what services are offered by the tutorial problems collection hosted at `wss://talight.tk/tutorial`.
 
-To get general help:
+To get general help on the `rtal` command and its subcommands:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial help
@@ -51,7 +51,7 @@ To get more specific help on an `rtal` subcommand:
 rtal -s wss://talight.tk/tutorial help connect
 ```
 
-To see the list of problems currently available on our tutorial collection server use the `list` subcommand of the `rtal command`:
+To see the list of problems currently available on our tutorial collection as deployed from `wss://talight.tk/tutorial`, use the `list` subcommand of the `rtal command`:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list
@@ -63,7 +63,7 @@ With:
 rtal -s wss://talight.tk/tutorial get sum
 ```
 
-you invoke the `get` subcommand of the command `rtal` to download the `.tar` file `sum.tar`. This file is the archive of the public folder of problem `sum` on the `wss://talight.tk` server. Once you untar this folder, you find into it the statement of the problem `sum` and all other material relating to the problem (explanations, videos, links, ...) that the problem maker has collected and decided to make public (i.e., accessible to you through this simple mechanism). The folder `public` may be a rich tree of directories, and the whole tree, together with any material that is symlinked from within the tree (even if the material il placed outside) will then end up in the transmitted archive.
+you invoke the `get` subcommand to download the `.tar` file `sum.tar`. This file is the archive of the public folder of problem `sum` on the `wss://talight.tk` server. Once you untar this folder, you find into it the statement of the problem `sum` and all other material relating to the problem (explanations, videos, links, ...) that the problem maker has collected and decided to make public (i.e., accessible to you through this simple mechanism). The folder `public` may be a rich tree of directories, and the whole tree, together with any material that is symlinked from within the tree (even if the material il placed outside) will then end up in the archive downoladed by the problem solver.
 
 <details><summary><b>How to untar an archive</b></summary>  
 
@@ -87,8 +87,12 @@ On Windows you can also use any utility like 7-Zip or WinZip.
 
 By using the `-v` flag of the `list` subcommand
 
-you get a more verbose output where, for each problem, the sublist of all services currently available for that problem is also listed out.
-However, this whole list will be too long while usually you will be interested in exploring just one single problem. To list the services for one single deployed problem, e.g. for problem `sum`, issue the following:
+```bash 
+rtal -s wss://talight.tk/tutorial list -v
+```
+
+you get a more verbose output where, for each problem, all services currently available for that problem are also listed out in a sublist.
+However, this whole list will be too long while usually you are interested in exploring the one single problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service but, for now, just issue the following command in order to get information specific e.g. to problem `sum`:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list sum
@@ -119,10 +123,10 @@ rtal -s wss://talight.tk/tutorial list sum
 
 In this way you learn that 5 services are currently available for problem `sum`:
 `free_sum`, `sum_and_difference`, `sum_and_product`, `help` and `synopsis`.
-For each of these services you also get the sublist of its arguments. An argument may have a default value (reported within the brackets), in which case the argument is optional. Otherwise the argument is mandatory. When an argument is optional and you do not specify a value for it, then its default value is assumed. or mandatory, and specifying all possible options for that argument and their meaning.
+For each of these services you also get the sublist of its arguments. An argument may have a default value (reported within the brackets), in which case the argument is optional. Otherwise the argument is mandatory. When an argument is optional and you do not specify a value for it, then its default value is assumed.
 
 But how do you know the set of possible values for a given parameter?
-To verbose out the format for the arguments supported by a problem service you can use:
+To verbose out all possible options for the arguments use:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list -v sum
@@ -139,8 +143,8 @@ For example, looking only at the items relating to the `free_sum` service we now
     # obj [any] ^(any|max_product)$
 ```
 Notice how the possible values of an argument are specifyied by means of a regular expression.
-Therefore, the 3 possible values for the argument `lang` are `hardcoded`,`en` and `it` whereas the 30 possible values for the argument `num_questions` are the integers in the closed interval [1,30].
-We refer to [regexp syntax](https://docs.rs/regex/1.4.3/regex/#syntax) to know more about the syntax of our regular expressions (the standard ones for the Rust language).
+Therefore, the 3 possible values for the argument `lang` are `hardcoded`, `en` and `it` whereas the 30 possible values for the argument `num_questions` are the integers in the closed interval [1,30].
+We refer to [regexp syntax](https://docs.rs/regex/1.4.3/regex/#syntax) to know more about the syntax of the regular expressions we have adopted (the standard ones for the Rust language).
  
 
 <!--
@@ -151,7 +155,10 @@ rtal -s wss://talight.tk/tutorial connect sum help
 ```
 -->
 
-All problems offer a `synopsis` service. This is meant to provide help and convey time contextual information on the porpuse, usage, and syntax on any service of a problem. To specify the service use the `service` argument as follows:
+
+### the `synopsis` service 
+
+All problems offer a `synopsis` service. This is meant to provide help and convey time contextual information on the porpuse, usage, and syntax for a best possible use of any service problem. To specify the service use the `service` argument as follows:
 
 ```bash
 ./rtal -s wss://talight.tk/tutorial connect sum synopsis -a service=free_sum
@@ -169,6 +176,21 @@ To know more about the `synopsis` service just call it as follows.
 Indeed, the default argument for the synopsis service is usually `synopsis` itself.
 
 
+### the `help` service 
+
+Problem `sum` also offers an `help` service
+
+```bash
+./rtal -s wss://talight.tk/tutorial connect sum -a page=sum_and_difference help
+```
+
+This is meant to expose a sort of man pages on a problem. What written in these pages is less constrained and follows a less rigid format than the information conveyed by the `synopsis` service.
+However, currently we have done this only for the `sum` problem and we still have to take decisions on whether and how to structure and/or organize this further information channel.
+
+## Services and bots
+
+Some services involve the problem solver in an interaction designed by the problem maker. Often, the problem solver can make a bot that will conduct that interaction on his behalf. And some services are meant just for bots.
+
 Here is an example on how you might call service `free_sum` of the problem `sum`, with argument `obj` set to `max_product`.
 
 
@@ -176,11 +198,6 @@ Here is an example on how you might call service `free_sum` of the problem `sum`
 rtal -s wss://talight.tk/tutorial connect -a obj=max_product sum free_sum
 ```
 
-Problem `sum` also offers an `help` service
-
-```bash
-./rtal -s wss://talight.tk/tutorial connect sum -a page=sum_and_difference help
-```
 
 We suggest you to try out first a simple example service as:
 
@@ -199,6 +216,8 @@ In this way the bot will conduct that same interaction on your behalf and expres
 However, not all TALight services are meant for bots. Indeed, TALight is meant to be used also by problem solvers that do now know how to code and can offer a supportive and entertaining environment also for them. And even problems explicitly addressing coding comptences can comprise a rich set of services meant just for human exploration.
 
 A bot is any automatic system set up by the problm solver. It can be written in any language and then trigger any other software component or library. The problem solver has full control over it since it runs on its local machine.
+
+  
 
 
 ***
