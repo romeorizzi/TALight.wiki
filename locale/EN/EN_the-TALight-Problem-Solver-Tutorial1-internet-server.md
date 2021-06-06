@@ -11,7 +11,12 @@ Either way you can now make use of TALight problems and access their services as
 
 
 ## Some commands to prove the available functionalities
+
 **We assume that, in one way or the other ([TALight on browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit) or [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)), you now have the terminal and an `rtal` executable properly placed and working as explained above.**
+
+Free exploration is the intended approach within TALight, but, just to give you a first start with this, here are a few examples of commands one could issue to explore what services are offered by the tutorial problems collection hosted at `wss://talight.tk/tutorial`.
+
+
 From here, try out the following actions.
 
 To get general help on the `rtal` command and its subcommands:
