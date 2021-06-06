@@ -2,7 +2,7 @@
 
 A problem solver is a person who wants to get into a problem or subject, to carry an active investigation, and to acquire competence and insight. Could be a student, a trainee, an emplyee or a researcher. This tutorial is meant both for problem solvers and for problem makers.
 
-As for this second tutorial on how to use TALight, we assume that you have a full installation of TALight on your machine. If you only have the partial installation then you can already use TALight as a problem solver as shown in [The Problem Solver Tutorial 1 - with internet server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-internet-server). This second tutorial gives you the possibility to play with a problem that is not deployed by a web server to which you have access, or to work on it even when you are disconnected, but it also allows you to get a more direct interaction with the problem services, which allows for more freedom and control. This more advanced modality can be helpful for problem makers and it is necessary for problem makers though they should strive to design and implement their problems so that they are accessible even with only the `rtal` client.
+As for this second tutorial on how to use TALight, we assume that you have a full installation of TALight on your machine. If you only have the partial installation then you can already use TALight as a problem solver as shown in [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server). This second tutorial gives you the possibility to play with a problem that is not deployed by a web server to which you have access, or to work on it even when you are disconnected, but it also allows you to get a more direct interaction with the problem services, which allows for more freedom and control. This more advanced modality can be helpful for problem makers and it is necessary for problem makers though they should strive to design and implement their problems so that they are accessible even with only the `rtal` client.
 
 Actually, also the `rtal` component is not stricty necessary to problem solvers. If for any reason you do not want or cannot install anything on your machine then the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki shows how you can make use of TALight problems as a problem solver, as long as they are openly hosted in the web and properly made.
 
@@ -290,8 +290,8 @@ In this tutorial we start with examples concerning modality 1 since all main fea
 In particular, this is certainly true with the problems of this tutorial that are entirely public and already downloaded with this repo.
 Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`.
 
-* **As a [The Problem Solver Tutorial 1 - with internet server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-internet-server)
-  * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server)**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
+* **As a [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server)
+  * [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server)**, the time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...) or to multiplayer problems or games.
 
 * **As a [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)**, you should consider offering the services for a problem from an internet server when your aim is to manage a competition, scouting selection, exam, or you want to offer a challenge through the internet with some control on the flow of information (for example when with your problems you want to instruct a client to the use of a product). Or possibly when you want to offer a very user friendly and attractive service.
 
@@ -316,7 +316,7 @@ Nonetheless, one of the first uses of the `rtal` client you will see in this tut
   * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
   * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
 * [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
-  * [The Problem Solver Tutorial 1 - with internet server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-with-internet-server)
-  * [The Problem Solver Tutorial 2 - with local server](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-with-local-server)
+  * [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server)
+  * [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server)
   * [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)
   
