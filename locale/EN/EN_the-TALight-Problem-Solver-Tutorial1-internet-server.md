@@ -1,8 +1,13 @@
 #### User Guide Area - Problem Solver TUTORIAL 1:
-# HOW TO ACCESS FROM YOUR CLI A TALIGHT SERVER IN THE INTERNET
+# HOW TO ACCESS FROM A CLI A TALIGHT SERVER IN THE INTERNET
 
-This first tutorial on how to use TALight assumes that you have at least a partial installation of TALight on your machine.
-If for any reason you do not want or cannot install anything on your machine then the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki shows how you can make use of TALight problems as a problem solver, as long as they are openly hosted in the web and properly made.
+This first tutorial on how to use TALight assumes that you can launch the `rtal` client from a `bash` like Command Line Interpreter (CLI). Here are two ways in which you can meet this requirement:
+
+1. if you have at least a partial installation of TALight on your machine. See Section [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) for instructions on how to get such an installation.
+2. if for any reason you do not want or cannot install anything on your machine then the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki shows how you can get access from your browser to a functioning `bash` CLI environment where the `rtal` client is installed.
+
+
+Either way you can now make use of TALight problems and access their services as a problem solver, as long as they are deployed in the internet and made available to you.
 
 
 ## Some commands to prove the available functionalities
@@ -147,6 +152,81 @@ Problem `sum` also offers an `help` service
 This is meant to expose a sort of man pages on a problem. What written in these pages is less constrained and follows a less rigid format than the information conveyed by the `synopsis` service.
 However, currently we have done this only for the `sum` problem and we still have to take decisions on whether and how to structure and/or organize this further information channel.
 
+## Invoking a Service
+
+
+Some services will interact with the problem solver only in order to get in all the input data they need. Other services demand higher levels of interaction. In any case, the protocol of the interaction has been designed by the problem maker.
+
+## Interactive Services
+
+Some services involve the problem solver in an interaction designed by the problem maker. For a first example of an interaction besed services, try calling the service `free_sum` of the problem `sum`:  
+
+```bash 
+rtal -s wss://talight.tk/tutorial connect sum free_sum
+```
+
+And here is an example on how to call a service with a non-default value for a parameter:
+```bash 
+rtal -s wss://talight.tk/tutorial connect -a obj=max_product sum free_sum
+```
+
+
+## Interactive services and bots
+
+The problem solver can make a bot that will conduct that interaction on his behalf. Some interaction based services are meant just for bots.
+
+Here is an example on how you might call service `free_sum` of the problem `sum`, with argument `obj` set to `max_product`.
+
+
+```bash 
+rtal -s wss://talight.tk/tutorial connect -a obj=max_product sum free_sum
+```
+
+
+We suggest you to try out first a simple example service as:
+
+```bash 
+rtal -s wss://talight.tk/tutorial connect sum free_sum
+```
+
+After having experimented with the interaction offered by a service like `free_sum`, connect to it a bot you have in local.   
+
+```bash 
+./rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
+```
+
+<details><summary><b>If you are on Windows than you should write...</b></summary>
+<code>
+rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
+</code>
+This is because only `.exe` files can be executed on Windows, scripts can not (even if their first line is the correct she-bang).
+
+Of course, you can also use this second and longer form of the command also on Linux and Mac, but then it must be the case that the version of python set as default in your current environment is the correct one to run the bot. 
+</details>
+
+
+In this way the bot will conduct that same interaction on your behalf and express your competence on the problem. Thanks to the `-e` flag you can observe the dialogue between your bot sitting in local and the service server in the cloud. Here, for this tutorial, you could find the bot `free_sum_mysimplebot.py` among the files of this repo, but the idea is that the problem solver will organize and meta reflect on the involved competences while preparing his own bots. Such a service is meant to offer a convenient way to test the bot and get rich and informative feedback on its behaviuor. This will help to cleanse out the programming bugs at first, but it is meant to assess the competences themselves, and to provide further awareness and challenges. Indeed, the behaviour of most of the services meant for bots can be regulated through arguments which allow the problem solver to set both its own goals and the feedback level he desires from the server. The idea is to let the problem solver authonomously decide when he needs more help or when he does not want to get any spoilering on the problem.  
+
+However, not all TALight services are meant for bots. Indeed, TALight is meant to be used also by problem solvers that do now know how to code and can offer a supportive and entertaining environment also for them. And even problems explicitly addressing coding comptences can comprise a rich set of services meant just for human exploration.
+
+A bot is any automatic system set up by the problm solver. It can be written in any language and then trigger any other software component or library. The problem solver has full control over it since it runs on its local machine.
+
+We assume the bot `sum_mysimplebot.py` run with success, getting positive feedback from the service.
+Now, if you run it as follows:
+
+```bash 
+rtal -s wss://talight.tk/tutorial connect -e -aobj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
+```
+
+then the feedback you get should dramatically change since what is required from the bot is different. But you can try out the `sum_mymaxproductbot.py` in the same directory (of this report that you have cloned in local). 
+
+When you succeed teaching a competence (like when you succeed instructing a bot to do something) then you get confirmed to have acquired that competence in the deep. Therefore, the submission of a bot offers a means to assess the competence. The service then offers you an evaluation on your submissions.
+
+# OUTDATED SOLUTIONS
+
+OUTDATED 1: Apart for checking what is going on, you might then prefer to turn off the full report on the interaction between your bot and the program written by the problem maker who designed the service. In this case, just drop the `-e` flag.
+
+OUTDATED 2: To turn off the colors in the feedback (in case your situation does not support for it and our automatic detection mechanism for this limit has failed, then strange strings (called escape sequences in jargon) will clutter the feedback) 
 
 
 
