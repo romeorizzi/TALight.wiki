@@ -1,5 +1,4 @@
-#### User Guide Area
-### Problem Solver TUTORIAL 2
+#### User Guide Area - Problem Solver TUTORIAL 2:
 # HOW TO USE TALIGHT WITH BOTH THE CLIENT AND THE SERVER RUNNING IN LOCAL
 
 Whether you are a Problem Solver or a Problem Maker, a general truth and assumption in `TALight` is that working first in local is the best way to experiment, learn and develop. As a general principle, you go out in the wide when ready. For problem solvers, active learning is better organized as a multistage process. Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`. The best time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...), or, if you are a problem maker, at the time of deployment.
