@@ -1,10 +1,13 @@
-# User Guide: the Problem Solver TUTORIAL 1
+#### User Guide Area
+### Problem Solver TUTORIAL 1
+# HOW TO ACCESS FROM YOUR CLI A TALIGHT SERVER IN THE INTERNET
 
 ## General Introduction
 
-Once the two executable `rtal` and `rtald` are built and conveniently available then you can already use `TALight` both in local and in connection to an external server exposing TALight problems and other material for a course, a didactic path or project, a competition, a scouting selection, a challenge, or a game.
+This first tutorial on how to use TALight assumes that you have at least a partial installation of TALight on your machine.
+If for any reason you do not want or cannot install anything on your machine then the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki shows how you can make use of TALight problems as a problem solver, as long as they are openly hosted in the web and properly made.
 
-Whether you are a **Problem Solver (usually a student)** or a **Problem Maker (usually a teacher, or a senior student)**, a general truth and assumption in `TALight` is that [working first in local](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation), whenever possible, is the best way to experiment, learn and develop. You go out in the wide when ready. Active learning is better organized as a multistage process.
+
 
 After [downloading this repo](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) you already have on your machine a set of working test problems to experiment with, and this section offers you a tutorial on them.
 
