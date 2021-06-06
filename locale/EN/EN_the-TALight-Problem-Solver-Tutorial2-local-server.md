@@ -2,8 +2,7 @@
 ### Problem Solver TUTORIAL 2
 # HOW TO USE TALIGHT WITH BOTH THE CLIENT AND THE SERVER RUNNING IN LOCAL
 
-Whether you are a **Problem Solver (usually a student)** or a **Problem Maker (usually a teacher, or a senior student)**, a general truth and assumption in `TALight` is that [working first in local](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation), whenever possible, is the best way to experiment, learn and develop. You go out in the wide when ready. Active learning is better organized as a multistage process.
-
+Whether you are a Problem Solver or a Problem Maker, a general truth and assumption in `TALight` is that working first in local is the best way to experiment, learn and develop. As a general principle, you go out in the wide when ready. For problem solvers, active learning is better organized as a multistage process. Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`. The best time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...), or, if you are a problem maker, at the time of deployment.
 
 This second tutorial on how to use TALight assumes that you have a full installation of TALight on your machine. If you only have the partial installation then you can already use TALight as a problem solver as shown in [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server). This second tutorial gives you the possibility to play with a problem that is not deployed by a web server to which you have access, or to work on it even when you are disconnected, but it also allows you to get a more direct interaction with the problem services, which allows for more freedom and control. This more advanced modality can be helpful for problem makers and it is necessary for problem makers though they should strive to design and implement their problems so that they are accessible even with only the `rtal` client.
 
@@ -14,7 +13,6 @@ In this second tutorial you learn how to activate the `rtald` server on your loc
 **Note: in order to use this more advanced modality of access to the problem services, you need to have the problem sitting in local in its entirety. Problem makers are of course free not to expose their problems in their entirety, which they can prefer for various reasons.
 In any case, all the problems of this tutorial are fully public and, actually, you already have them downloaded in their entirety on your machine with this repo.**
 
-Working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`. The best time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...), or, if you are a problem maker, at the time of deployment.
 
 #### Make sure your default `python` is `python3`
 
