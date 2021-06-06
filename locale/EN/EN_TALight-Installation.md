@@ -27,7 +27,7 @@ Therefore, for the step by step tutorial on the Installation choose between:
 * [Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
 * [Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
 
-On Unix based systems the installation is likely to go smoother and, if you have free choice on which operating system to use, then we suggest a Unix based system. 
+On Unix based systems the installation is likely to go smoother and, if you have free choice on which operating system to use, then we suggest a Unix based system. You should consider this only as a mild preference, however.
 
 ### Further reasons why you should go for a full installation when possible
 
