@@ -227,7 +227,7 @@ then the feedback you get should dramatically change since what is required from
 
 When you succeed teaching a competence (like when you succeed instructing a bot to do something) then you get confirmed to have acquired that competence in the deep. Therefore, the submission of a bot offers a means to assess the competence. The service then offers you an evaluation on your submissions.
 
-# OUTDATED SOLUTIONS
+# OUTDATED STUFF (lo tengo solo a promemoria di alcuni controlli da fare)
 
 OUTDATED 1: Apart for checking what is going on, you might then prefer to turn off the full report on the interaction between your bot and the program written by the problem maker who designed the service. In this case, just drop the `-e` flag.
 
