@@ -114,8 +114,8 @@ or in
 rtal -s wss://talight.tk/tutorial list -v ^p[a-z]*$
 ```
 
-you get a more verbose output where, for each problem in the collection (whose name contains only lower-case letters and begins with `p`), all services currently available for that problem are also listed out in a sublist.
-Usually you are interested in exploring the services for the sole problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service that will be presented more below. However, just for now, also the filtering mechanism can be useful:
+you get a more verbose output where, for each problem in the collection (whose name contains only lower-case letters and begins with `p`, as for in the second case), all services currently available for that problem are also listed out in a sublist.
+Usually you are interested in exploring the services for the sole problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service that will be presented more below. However, just for now, also the filtering mechanism can be used:
 
 Entering:
 
@@ -128,7 +128,7 @@ or, more specifically:
 ```bash 
 rtal -s wss://talight.tk/tutorial list ^sum$
 ```
-
+you will get the following output:
 
 ```
 - sum
@@ -178,20 +178,22 @@ Notice how the possible values of an argument are specifyied by means of a regul
 Therefore, the 3 possible values for the argument `lang` are `hardcoded`, `en` and `it` whereas the 30 possible values for the argument `num_questions` are the integers in the closed interval [1,30].
 We refer to [regexp syntax](https://docs.rs/regex/1.4.3/regex/#syntax) to know more about the syntax of the regular expressions we have adopted (the standard ones for the Rust language).
 
-From the above list you might infer that the three services `sum`, `sum_and_difference`, and `sum_and_product` are meant to conduct a dialogue where you (or a bot you designed to act on your behalf) will be asked 10 questions (all instances of a problem defined by the service). Indeed, 10 is the default value for the parameter `num_questions`. You can specify a different value for this parameter which can take only integers in the interval $[1,30]$ as specified by the regexp `^([1-9]|[1-2][0-9]|30)$` reported above.
+From these output you might infer that the three services `sum`, `sum_and_difference`, and `sum_and_product` are meant to conduct a dialogue where you (or a bot you designed to act on your behalf) will be asked 10 questions (all instances of a problem defined by the service). Indeed, 10 is the default value for the parameter `num_questions`. You can specify a different value for this parameter which can take only integers in the interval $[1,30]$ as specified by the regexp `^([1-9]|[1-2][0-9]|30)$` reported above.
 
-Combining the problem specific information you got above by issuing `rtal list sum -v` with the TALight core instructions you get with `rtal connect --help` you could decide to try one of the following services:
+Combining the problem specific information you got by issuing `rtal list sum -v` with the TALight core instructions got with `rtal connect --help` you could decide to try out the service `free_sum`:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect sum free_sum
 ```
 
+And also try to call it with other non-standard combinations for its arguments: 
+
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -a num_questions=13 -a numbers=big sum sum_and_product
+rtal -s wss://talight.tk/tutorial  connect -a num_questions=13 -a numbers=onedigit sum sum_and_product
 ```
 
 Connecting to the services in this direct way you will enjoy a direct interaction with the server through the terminal. This can help you to find out about the service and the protocol of the interaction.
-Actively experiment also with the arguments of the service, they are thought to help you and sometimes they are also meant to offer an excalation on a problem that starts simple to better approach your curiosity and open mindness. For example:
+Actively experiment also with the arguments of the service, they are thought to help you and sometimes they are also meant to offer an excalation on a problem that starts simple to better approach your curiosity and open mindness. Try for example:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -a numbers=big sum free_sum
@@ -234,14 +236,10 @@ Problem `sum` also offers an `help` service
 This is meant to expose a sort of man pages on a problem. What written in these pages is less constrained and follows a less rigid format than the information conveyed by the `synopsis` service.
 However, currently we have done this only for the `sum` problem and we still have to take decisions on whether and how to structure and/or organize this further information channel.
 
-## Invoking a Service
-
-
-Some services will interact with the problem solver only in order to get in all the input data they need. Other services demand higher levels of interaction. In any case, the protocol of the interaction has been designed by the problem maker.
 
 ## Interactive Services
 
-Some services involve the problem solver in an interaction designed by the problem maker. We have already seen above a few examples of interaction based services, like the service `free_sum` of the problem `sum` which you can request by issuing:  
+Some services will interact with the problem solver only in order to get in all the input data they need. Other services demand higher levels of interaction. The protocol of the interaction has been designed in full freedom by the problem maker. Its details or general idea may have been described in the statement of the problem, or may get revealed through the synopsis service or get dispelled by experimenting with the service and its arguments. We have already seen above a few examples of interaction based services, like the service `free_sum` of the problem `sum` which you can invoke by issuing:  
 
 ```bash 
 rtal -s wss://talight.tk/tutorial connect sum free_sum
@@ -262,44 +260,52 @@ rtal <problem_collection> connect <problem> <service> -- <my_executable_bot>
 where the bot containing your solution is assumed to ultimately be an executable command on your machine. It is also assumed that your bot exchanges with the outside world through the stdin and stdout (and stderr if you want to debug it) streams.
 (The standard but not required assumption is that it is also located on your machine and that you have forged it yourself.)
 
-For example, if you have written your bot in python (or pick up one already done bots from this repo, under the `bots` folder for the problem of your interest), then a working plug in could be the following:
+For example, if you have written your bot in python (or pick up one already done bot from this repo, under the `bots` folder for the problem of your interest), then a working plug in could be the following:
 
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- python free_sum_mysimplebot.py
+rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
 ```
 
-Actually, if you are on Linux/Max and the python script `free_sum_mysimplebot.py` is given excution permission, as it is the case in the repo you have cloned (again, better cloning than downloading, but you can also assign these permissions with the `chmod` command of the shell), then you could more simply write:
+
+The `-e` flag at the beginning allows you to assist to the interaction occurring between your bot and the service server. Try omitting it for the service call to proceed silent.
+
+
+Actually, if you are on Linux/Mac and the python script `free_sum_mysimplebot.py` is given excution permission, as it is the case in the repo you have cloned (again, better cloning than downloading, but you can also assign these permissions with the `chmod` command of the shell), then you could more simply write:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- free_sum_mysimplebot.py
+rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
 ```
 
-The `-e` flag at the beginning is there because right now you want to assist to the interaction occurring between your bot and the service server. Try omitting it for the service call to proceed silent.
+<details><summary><b>Why the second writing is better and why you can not use it on Windows</b></summary>
 
-And try out a few other interactions, like the ones triggered by one of the following problem service invocations: 
+This is because only `.exe` files can be executed on Windows, scripts can not (even if their first line is the correct she-bang).
+
+Of course, you can also use the first and longer form of the command also on Linux and Mac, but then it must be the case that the version of python set as default in your current environment is the correct one to run the bot. 
+</details>
+
+
+Try out a few other interactions, like: 
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -e -a numbers=big sum free_sum -- python free_sum_mysimplebot.py
+rtal -s wss://talight.tk/tutorial  connect -e -a numbers=big sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
 ```
+
+or:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -a obj=max_product sum free_sum -- python free_sum_mymaxproductbot.py
+rtal -s wss://talight.tk/tutorial  connect -a numbers=big -a obj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mymaxproductbot.py
 ```
 
-```bash
-rtal -s wss://talight.tk/tutorial  connect -a numbers=big -a obj=max_product sum free_sum -- python free_sum_mymaxproductbot.py
-```
-
-In all these examples the bot had been written in python, but it could be just a binary with permission to be executed on your local system. For example:
+In all these examples the bot had been written in python, but it could be just any binary with permission to be executed on your local system. For example:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- free_sum_mysimplebot
 ```
 
-Where the excutable binary `free_sum_mysimplebot` could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
+Where the executable binary `free_sum_mysimplebot`, which we assumed to sit in the current directory, could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
 
-## To summarize
+### To summarize
 
  With interaction based services the problem solver can make a bot that will conduct that interaction on his behalf. Some interaction based services are meant just for bots.
 
@@ -315,15 +321,6 @@ After having experimented with the interaction offered by a service like `free_s
 ./rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
 ```
 
-<details><summary><b>If you are on Windows then you should write...</b></summary>
-<code>
-rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
-</code>
-This is because only `.exe` files can be executed on Windows, scripts can not (even if their first line is the correct she-bang).
-
-Of course, you can also use this second and longer form of the command also on Linux and Mac, but then it must be the case that the version of python set as default in your current environment is the correct one to run the bot. 
-</details>
-
 
 In this way the bot will conduct that same interaction on your behalf and express your competence on the problem. Thanks to the `-e` flag you can observe the dialogue between your bot sitting in local and the service server in the cloud. Here, for this tutorial, you could find the bot `free_sum_mysimplebot.py` among the files of this repo, but the idea is that the problem solver will organize and meta reflect on the involved competences while preparing his own bots. Such a service is meant to offer a convenient way to test the bot and get rich and informative feedback on its behaviuor. This will help to cleanse out the programming bugs at first, but it is meant to assess the competences themselves, and to provide further awareness and challenges. Indeed, the behaviour of most of the services meant for bots can be regulated through arguments which allow the problem solver to set both its own goals and the feedback level he desires from the server. The idea is to let the problem solver authonomously decide when he needs more help or when he does not want to get any spoilering on the problem.  
 
@@ -338,9 +335,10 @@ Now, if you run it as follows:
 rtal -s wss://talight.tk/tutorial connect -e -aobj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
 ```
 
-then the feedback you get should dramatically change since what is required from the bot is different. But you can try out the `sum_mymaxproductbot.py` in the same directory (of this report that you have cloned in local). 
+then the feedback you get should dramatically change since what is required from the bot is different. But you can try out the `sum_mymaxproductbot.py` in the same directory (of this repo that you have cloned in local). 
 
-When you succeed teaching a competence (like when you succeed instructing a bot to do something) then you get confirmed to have acquired that competence in the deep. Therefore, the submission of a bot offers a means to assess the competence. The service then offers you an evaluation on your submissions.
+When you succeed teaching a competence (like when you succeed instructing a bot to do something) then you get confirmed to have acquired that competence in the deep. Therefore, the submission of a bot offers a means to assess the competence. When the service offers you an evaluation on your submissions it confirms you about your advancements and can suggest you further goals and challenges.
+
 
 # OUTDATED STUFF (lo tengo solo a promemoria di alcuni controlli da fare)
 
