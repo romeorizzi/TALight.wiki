@@ -97,23 +97,38 @@ For example, with
 rtal -s wss://talight.tk/tutorial list ^p[a-z]*$
 ```
 
-you get the list of all those problems in the collection whose name contains only lower-case letters and begins with `p`.
+you get the list of all those problems in the collection whose name contains only lower-case letters and begins with `p`. In regular expressions the `^` and `$` characters are used to impose a match from the very beginning and up to the very end of the candidate string.
 
 
 ## Exploring the services available for a problem
 
-By using the `-v` flag of the `list` subcommand
+By using the `-v` flag of the `list` subcommand like in
+
+```bash 
+rtal -s wss://talight.tk/tutorial list -v
+```
+
+or in
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list -v ^p[a-z]*$
 ```
 
-you get a more verbose output where, for each problem whose name contains only lower-case letters and begins with `p`, all services currently available for that problem are also listed out in a sublist.
-However, this whole list will be too long while usually you are interested in exploring the one single problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service that will be presented more below. However, just for now, issue the following command in order to get information specific to one single problem, e.g. to problem `sum`:
+you get a more verbose output where, for each problem in the collection (whose name contains only lower-case letters and begins with `p`), all services currently available for that problem are also listed out in a sublist.
+Usually you are interested in exploring the services for the sole problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service that will be presented more below. However, just for now, also the filtering mechanism can be useful:
+
+Entering:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list sum
 ```
+
+or, more specifically:
+
+```bash 
+rtal -s wss://talight.tk/tutorial list ^sum$
+```
+
 
 ```
 - sum
