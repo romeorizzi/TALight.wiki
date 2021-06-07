@@ -1,24 +1,60 @@
 #### User Guide Area - Problem Solver TUTORIAL 2:
 # HOW TO USE TALIGHT WITH BOTH THE CLIENT AND THE SERVER RUNNING IN LOCAL
 
-Whether you are a Problem Solver or a Problem Maker, a general truth and assumption in `TALight` is that working first in local is the best way to experiment, learn and develop. As a general principle, you go out in the wide when ready. For problem solvers, active learning is better organized as a multistage process. Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`. The best time to connect to the internet comes only when you want to work on problems that (in full or in part) are not openly published (competitions, exams, didactic reasons, privacy reasons, copyright reasons, ...), or, if you are a problem maker, at the time of deployment.
+This second tutorial on how to use TALight assumes that you have a full installation of TALight on your machine. If you only have the partial installation then you can already access as a problem solver the services for those TALight problems that are openly deployed in the internet. This can be done as shown in [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server) or, if for any reason you do not want or cannot install anything on your machine, then you can adopt the solutions proposed in the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki.
 
-This second tutorial on how to use TALight assumes that you have a full installation of TALight on your machine. If you only have the partial installation then you can already use TALight as a problem solver as shown in [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server). Or, if for any reason you do not want or cannot install anything on your machine then the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki shows how you can make use of TALight problems as a problem solver, as long as they are openly deployed in the internet.
-This second tutorial gives you the possibility to play with a problem that is not deployed by a web server to which you have access, or to work on it even when you are disconnected, but it also allows you to get a more direct interaction with the problem services, which allows for more freedom and control. This more advanced modality can be helpful to problem solvers and is necessary to problem makers.
+This second tutorial gives you the possibility to play with a problem that is not deployed by a web server to which you have access, or to work on it even when you are disconnected, but it also allows you to get a more direct interaction with the problem services, which allows for more freedom and control. This more advanced modality is necessary and the standard one for the problem maker, but it can also be helpful to the problem solver and, depending on various factors, it can actually be the most advisable to him as well.
 
-In this second tutorial you learn how to activate the `rtald` server on your local machine so that it will serve your requests for TALight problems sitting on your local machine. It will also show how to send these requests from your local `rtal` client. Since this will differ only in a small detail from what shown in the first tutorial, this will be covered quite shortly. We will rather concentrate on exploring the new possibilities and provide you general advice.
+<details><summary>from the problem solver perspective</summary>
 
-**Note: in order to use this more advanced modality of access to the problem services, you need to have the problem sitting in local in its entirety. Problem makers are of course free not to expose their problems in their entirety, which they can prefer for various reasons.
-In any case, all the problems of this tutorial are fully public and, actually, you already have them downloaded in their entirety on your machine with this repo.**
+First thing to say, the choice between launching a local `rtal` server or resorting to one available in the internet might not always be with you, either way:
+
+ - you can not serve yourself the problems from your local machine when you cannot get a full installation of TALight on your device or when you do not have access to the source codes of the services comprising one specific problem or problem collection. In fact, the problem maker can decide to make available his problems only through their services as deployed from an internet server. The reasons and general advice on these choices are discussed in [the Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial). Competitions, exams, didactic organization or style, intended audience, privacy, copyrights, ... all these considerations might factor in and offer good reasons not to openly publish (in full or in part) a set of problems.
+
+ - you can not access the services for a problem from the internet when you have no internet connection but also when no server has been set up for their deployment from the internet, or when its services are restricted and you do not have the credentials, or when this server is down or falls behind a firewall.
+
+All problems in the tutorial collection are available in full in the `TALight/example_problems/tutorial/` directory of this repo. As such, you already have them in your local file system. Each problem is located in a different subdirectory which not only contains all the sources for the services but also tries to offer all the auxiliary material that might be convenient. Therefore, you will always have the possibility to experiment with these problems as served from your `rtald` daemond running in local, as explained in this second tutorial. This guarantees that you can follow this tutorial step by step meanwhile experimenting yourself with variations. We suggest you to embrace this free exploration appraoch.
+
+We also offer access to the services of the problems in the tutorial collection from a public and unrestricted internet server exposed at the URL `wss://talight.tk/tutorial`. This will allow you to experiment and interact with TALight problems even when you cannot install anything on your device, as long as it offers you a browser and an internet connection. Unfortunately, we can not guarantee that our server will always be up and running.
+
+Assuming you have the choice, what is best for you is for you to find out. We suggest you to make use of the problems in the tutorial collection also to realize the differences. As a general rule, you should embrace the approach discussed in this second tutorial whenever it is an available option for you. This availability might also be tampered for the less experienced users of computers, which might feel intimidated by the CLI. Whether you are a problem solver or a problem maker, a general truth and assumption in `TALight` is that working first in local is the best way to experiment, learn and develop. For problem solvers, active learning is better organized as a multistage process. Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`.
+
+</details>
+
+<details><summary>from the problem maker perspective</summary>
+
+First, you are supposed to read also the expansible boxes specifically addressed to the problem solver, like the one above.
+
+A problem maker will try accessing services deployed from the internet only for final or occasional testing, and also to better get the perspective of the problem solvers.
+In fact, developing and experimenting is more convenient in local where any behaviour can be more directly observed and addressed.
+
+Still you should keep a double perspective in your mind.
+
+On one side there is no doubt that you will rest on your `rtald` server running in local to assist you in the development and testing phase. 
+You will activate `rtald` for a service to the cloud from a server of yours only at the time and for the sake of deployment in the wide AND only if you have the availability of such a server. Indeed, whether you opt for such a deployment of your problems from the internet or not, you will always have the main option to make the sources of your problems available (in full or in part) to a restricted audience or to anyone. The suggested way is to use a `git` repo. This will give more value to your problems and open possibilities for fruitful collaborations. Using both modalities could easily be the best option. 
+
+On the other side, while it might be good and didactically rewarding to allow and promote students for a more mature and independent use of TALight problems, still you should pay attention to design things in such a way that your problems might be used also by students that for some reason or another can only access them as deployed from an internet service. This can enlarge significantly the potential audience for your problems and allow for a far more appealing and inclusive access to them through graphical interfaces. Depending also on the intended audience, there is much space for you to move in this direction while anyhow remaining in charge not to exchange cool comfort for change. And while we advise you to look at your intended audience first, there is also a value in designing problems which might gather a wider interest.   
+
+</details>
 
 
-#### Make sure your default `python` is `python3`
+In this second tutorial you learn how to activate the `rtald` server on your local machine so that it will serve your requests for TALight problems sitting on your local machine. How to send these requests from your local `rtal` client to get them served by the server will differ only in a small detail from what seen in the first tutorial, hence this will be covered quite shortly to avoid undue redundancies. Rather, we will later concentrate on exploring the new possibilities and provide you general advice.
+
+## Three prerequisites
+
+1. a `bash` CLI and both `rtal` and `rtald` installed on your machine
+
+2. the problems you intend to experiment with should be present in your local file system. These problem folders should include the source codes of the service servers prepared by the problem maker that implemented these problems. All the problems of this tutorial are fully public and, actually, you already have them cloned in their entirety on your machine with this repo.
+
+3. make sure your default `python` is `python3`
+
+#### Why this last requirement concerning `python`
 
 TALight is language agnostic. In particular, the problem solver can code his solutions and bots in the language he prefers.
 Also the problem maker can freely choose the language he prefers to work with and implement his problems into, but, whenever he will use `python`, that will actually be `python3` since this is the current standard for `python`, with `python2` that is gradually becoming obsolete and getting abandoned.  
 
 
-, at least at present, python is the most convenient language for coding the service servers for the following reasons:
+At present, python might be the most convenient language for coding the service servers. The reasons for this are the following:
 
 1. python is an high level language very suitable for fast prototyping. As such, it gives high proficiency while its main drawbacks do not seem to have any serious impact at least as for now;
 
@@ -84,7 +120,8 @@ The help page of the `rtald` command lists its optional parameters that allow yo
 Still, when creating and experimenting, you will launch `rtald` as above and operate with no need for an internet connection. Only at deploy time (and if the intended use asks for it) you will expose services for your problems to requests coming from the outside.
 One way to stop the daemon is to `Ctrl-C` when the focus is on this terminal.
 
-#### How to move with terminal
+#### How to move within the terminal
+
 Anyhow, now that the `rtald` daemon is active and ready to serve our requests for a collection of problems, we are going to access the services available for these problems through the `rtal` client.  
  
 Since the previous terminal is now the downstream channel of the daemon you have activated, in order to enjoy and explore the services it gives you access to, you need to open another terminal. Better yet, rather than opening another terminal, I actually suggest you to vertically split the terminal into two, let the left panel to the visualization of this logging, and issue the `rtal` client commands in the right panel so that you will keep constantly aware of the interactions between the two (expecially useful for the problem maker).
@@ -92,7 +129,7 @@ Since the previous terminal is now the downstream channel of the daemon you have
 If you do not know how to split a terminal in resizable panels then we redirect you back to the installation instructions where a whole step of that tutorial was dedicated to this issue (the last step with ConEmu in the case of Windows, and the very first step if you are on a Unix-based system).
 
 
-## Use
+## Use - requesting the services with the `rtal` client
 
 First, to list the problems available, and thus check that both the client and the server are working, try the following command:
 ```bash
@@ -268,9 +305,6 @@ rtal connect -e sum free_sum -- free_sum_mysimplebot
 ```
 
 Where the excutable binary `free_sum_mysimplebot` could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
-
-## Other commands to prove the available functionalities
-If you would like discover other commands go to [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight).
 
 
 
