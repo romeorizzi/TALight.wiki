@@ -46,7 +46,7 @@ Therefore, the returned list of the available problems will depend on the URL yo
  ERROR rtal > Cannot connect to ws://127.0.0.1:8080/
 ```
 
-We assume you launched the whole command above, or you entirely omitted the `-s` option but launched the command after properly launching the `rtald` daemon in local (as explained in Section [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server)) asking it to serve the problems of the tutorials.  
+We assume you launched the whole command above, or you entirely omitted the `-s` option but launched the command after properly launching the `rtald` daemon in local using the `-d` option to ask it to serve the problems of the tutorial (as explained in Section [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server).  
 
 In this case, the returned list of the available problems should contain, among many others, the example problem `sum` that we are going to explore next.
 With:
@@ -75,6 +75,29 @@ tar -xvzf sum.tgz
 On Windows you can also use any utility like 7-Zip or WinZip.
 
 </details>
+
+The list subcommand also offers a rudimentary search facility.
+If you issue
+
+```bash 
+rtal -s wss://talight.tk/tutorial list sum
+```
+
+or 
+
+```bash 
+rtal -s wss://talight.tk/tutorial list um
+```
+
+you will be returned a list comprising only of the problem `sum` since it is currently the only problem whose name contains the `um` substring.
+This filtering capability actually supports any regular expression.
+For example, with
+
+```bash 
+rtal -s wss://talight.tk/tutorial list ^p[a-z]*$
+```
+
+you get the list of all those problems in the collection whose name contains only lower-case letters and begins with `p`.
 
 
 ## Exploring the services available for a problem

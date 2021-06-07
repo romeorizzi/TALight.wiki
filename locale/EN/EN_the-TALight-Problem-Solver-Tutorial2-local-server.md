@@ -194,7 +194,7 @@ Since the previous terminal is now the downstream channel of the daemon you have
 If you do not know how to split a terminal in resizable panels then we redirect you back to the installation instructions where a whole step of that tutorial was dedicated to this issue (the last step with ConEmu in the case of Windows, and the very first step if you are on a Unix-based system).
 
 
-## Use - requesting the services with the `rtal` client
+## Requesting the services with the `rtal` client
 
 First, to list the problems available, and thus check that both the client and the server are working, try the following command that provides general help on the `rtal` command and its subcommands:
 
