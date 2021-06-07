@@ -25,18 +25,30 @@ To get general help on the `rtal` command and its subcommands:
 rtal -s wss://talight.tk/tutorial help
 ```
 
+From the visualized help page you might learn that the option `--server`, or just `-s` in short, allows you to specify the URL of the server to which the `rtal` client is sending the request. Therefore, your request has travelled through the internet and the help page has been served to you from `wss://talight.tk/tutorial`. 
+
 To get more specific help on an `rtal` subcommand:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial help connect
+rtal -s wss://talight.tk/tutorial help list
 ```
 
-To see the list of problems currently available on our tutorial collection as deployed from `wss://talight.tk/tutorial`, use the `list` subcommand of the `rtal command`:
+Therefore, to see the whole list of problems currently available on our tutorial collection as deployed from `wss://talight.tk/tutorial`, use the `list` subcommand of the `rtal command` without imposing any filter:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list
 ```
 
+Different problem collections may comprise and offer completely different sets of problems.
+Therefore, the returned list of the available problems will depend on the URL you have specified after the `-s` option. This option is explaind when you run `rtal --help`. If you entirely omit this option then the `rtal` client will try to send your request to an `rtald` daemon running in local. If no such daemon is running on your local machine then you get
+
+```bash
+ ERROR rtal > Cannot connect to ws://127.0.0.1:8080/
+```
+
+We assume you launched the whole command above, or you entirely omitted the `-s` option but launched the command after properly launching the `rtald` daemon in local (as explained in Section [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server)) asking it to serve the problems of the tutorials.  
+
+In this case, the returned list of the available problems should contain, among many others, the example problem `sum` that we are going to explore next.
 With:
 
 ```bash 
@@ -65,14 +77,16 @@ On Windows you can also use any utility like 7-Zip or WinZip.
 </details>
 
 
+## Exploring the services available for a problem
+
 By using the `-v` flag of the `list` subcommand
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list -v
+rtal -s wss://talight.tk/tutorial list -v ^p[a-z]*$
 ```
 
-you get a more verbose output where, for each problem, all services currently available for that problem are also listed out in a sublist.
-However, this whole list will be too long while usually you are interested in exploring the one single problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service but, for now, just issue the following command in order to get information specific to one single problem, e.g. to problem `sum`:
+you get a more verbose output where, for each problem whose name contains only lower-case letters and begins with `p`, all services currently available for that problem are also listed out in a sublist.
+However, this whole list will be too long while usually you are interested in exploring the one single problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service that will be presented more below. However, just for now, issue the following command in order to get information specific to one single problem, e.g. to problem `sum`:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list sum
@@ -109,7 +123,7 @@ But how do you know the set of possible values for a given parameter?
 To verbose out all possible options for the arguments use:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list -v sum
+rtal -s wss://talight.tk/tutorial list sum -v
 ```
 
 Here you should get a list with the very same length and items as the one displayed above, but the description of the items is now expanded.
@@ -125,6 +139,31 @@ For example, looking only at the items relating to the `free_sum` service we now
 Notice how the possible values of an argument are specifyied by means of a regular expression.
 Therefore, the 3 possible values for the argument `lang` are `hardcoded`, `en` and `it` whereas the 30 possible values for the argument `num_questions` are the integers in the closed interval [1,30].
 We refer to [regexp syntax](https://docs.rs/regex/1.4.3/regex/#syntax) to know more about the syntax of the regular expressions we have adopted (the standard ones for the Rust language).
+
+From the above list you might infer that the three services `sum`, `sum_and_difference`, and `sum_and_product` are meant to conduct a dialogue where you (or a bot you designed to act on your behalf) will be asked 10 questions (all instances of a problem defined by the service). Indeed, 10 is the default value for the parameter `num_questions`. You can specify a different value for this parameter which can take only integers in the interval $[1,30]$ as specified by the regexp `^([1-9]|[1-2][0-9]|30)$` reported above.
+
+Combining the problem specific information you got above by issuing `rtal list sum -v` with the TALight core instructions you get with `rtal connect --help` you could decide to try one of the following services:
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect sum free_sum
+```
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -a num_questions=13 -a numbers=big sum sum_and_product
+```
+
+Connecting to the services in this direct way you will enjoy a direct interaction with the server through the terminal. This can help you to find out about the service and the protocol of the interaction.
+Actively experiment also with the arguments of the service, they are thought to help you and sometimes they are also meant to offer an excalation on a problem that starts simple to better approach your curiosity and open mindness. For example:
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -a numbers=big sum free_sum
+```
+
+or
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -a obj=max_product sum free_sum
+```
 
 ### the `synopsis` service 
 
@@ -164,29 +203,67 @@ Some services will interact with the problem solver only in order to get in all 
 
 ## Interactive Services
 
-Some services involve the problem solver in an interaction designed by the problem maker. For a first example of an interaction besed services, try calling the service `free_sum` of the problem `sum`:  
+Some services involve the problem solver in an interaction designed by the problem maker. We have already seen above a few examples of interaction based services, like the service `free_sum` of the problem `sum` which you can request by issuing:  
 
 ```bash 
 rtal -s wss://talight.tk/tutorial connect sum free_sum
 ```
 
-And here is an example on how to call a service with a non-default value for a parameter:
-```bash 
-rtal -s wss://talight.tk/tutorial connect -a obj=max_product sum free_sum
-```
-
+It is quite natural for humans to grasp the simple structure of this interaction and its underling protocol.
 
 ## Interactive services and bots
 
-The problem solver can make a bot that will conduct that interaction on his behalf. Some interaction based services are meant just for bots.
+After you have got what competence the problem is trying to address, and the protocol for your interaction with it, you can then go for making a bot exhibiting that competence on your behalf.
 
-Here is an example on how you might call service `free_sum` of the problem `sum`, with argument `obj` set to `max_product`.
+The plug in of the bot follows this simple template/mechanism:
 
-
-```bash 
-rtal -s wss://talight.tk/tutorial connect -a obj=max_product sum free_sum
+```bash
+rtal <problem_collection> connect <problem> <service> -- <my_executable_bot>
 ```
 
+where the bot containing your solution is assumed to ultimately be an executable command on your machine. It is also assumed that your bot exchanges with the outside world through the stdin and stdout (and stderr if you want to debug it) streams.
+(The standard but not required assumption is that it is also located on your machine and that you have forged it yourself.)
+
+For example, if you have written your bot in python (or pick up one already done bots from this repo, under the `bots` folder for the problem of your interest), then a working plug in could be the following:
+
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- python free_sum_mysimplebot.py
+```
+
+Actually, if you are on Linux/Max and the python script `free_sum_mysimplebot.py` is given excution permission, as it is the case in the repo you have cloned (again, better cloning than downloading, but you can also assign these permissions with the `chmod` command of the shell), then you could more simply write:
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- free_sum_mysimplebot.py
+```
+
+The `-e` flag at the beginning is there because right now you want to assist to the interaction occurring between your bot and the service server. Try omitting it for the service call to proceed silent.
+
+And try out a few other interactions, like the ones triggered by one of the following problem service invocations: 
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -e -a numbers=big sum free_sum -- python free_sum_mysimplebot.py
+```
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -a obj=max_product sum free_sum -- python free_sum_mymaxproductbot.py
+```
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -a numbers=big -a obj=max_product sum free_sum -- python free_sum_mymaxproductbot.py
+```
+
+In all these examples the bot had been written in python, but it could be just a binary with permission to be executed on your local system. For example:
+
+```bash
+rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- free_sum_mysimplebot
+```
+
+Where the excutable binary `free_sum_mysimplebot` could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
+
+## To summarize
+
+ With interaction based services the problem solver can make a bot that will conduct that interaction on his behalf. Some interaction based services are meant just for bots.
 
 We suggest you to try out first a simple example service as:
 
@@ -200,7 +277,7 @@ After having experimented with the interaction offered by a service like `free_s
 ./rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
 ```
 
-<details><summary><b>If you are on Windows than you should write...</b></summary>
+<details><summary><b>If you are on Windows then you should write...</b></summary>
 <code>
 rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
 </code>
@@ -214,7 +291,7 @@ In this way the bot will conduct that same interaction on your behalf and expres
 
 However, not all TALight services are meant for bots. Indeed, TALight is meant to be used also by problem solvers that do now know how to code and can offer a supportive and entertaining environment also for them. And even problems explicitly addressing coding comptences can comprise a rich set of services meant just for human exploration.
 
-A bot is any automatic system set up by the problm solver. It can be written in any language and then trigger any other software component or library. The problem solver has full control over it since it runs on its local machine.
+A bot is any automatic system set up by the problem solver. It can be written in any language and then trigger any other software component or library. The problem solver has full control over it since it runs on its local machine.
 
 We assume the bot `sum_mysimplebot.py` run with success, getting positive feedback from the service.
 Now, if you run it as follows:

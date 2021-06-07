@@ -48,7 +48,72 @@ In this second tutorial you learn how to activate the `rtald` server on your loc
 
 3. make sure your default `python` is `python3`
 
-#### Why this last requirement concerning `python`
+A fourth prerequiste would be to have your terminal with the bash CLI conveniently set up as explained in previous sections of this Wiki. In particular, it will soon prove helpful that you know how to split it up in resizable panels. Also, it will be handy if the prompt explicits relevant informations like the current time with fine precision.
+
+
+<details><summary><b>How to customize your prompt</b></summary>
+The point is and should remain: we want to customize the prompt with the aim to make it more useful, not to make it fancier (and impress our girlfriends, right boys?).   
+
+Currently, the best way to get a great prompt is to install the [starship prompt util](https://starship.rs/). It is highly robust and lightspeed (written in Rust) which is surprising considered the high amount of information it manages to convey to you.  
+
+The starship prompt is [highly costumizable](https://starship.rs/config/#prompt). When you do this, it is convenient to also install some Nerd fonts like the Fira Code Nerd Fonts. On Ubuntu this can be done with:
+
+<code>
+sudo apt-get install -y fonts-firacode
+</code>
+
+The configuration of `starship` is writtn in a `.toml` file usually named `starship.toml`) and placed in the ~/.config folder. 
+In the `starship` folder of this repo we offer two possible versions for this file that could be convenient to assume when collaborating on TALight problems (uniform environments facilitate cross assistance).
+Use the file `starship-no-nerd-fonts.toml` if you have installed some Nerd Fonts, or `starship-no-nerd-fonts.toml` otherwise.
+
+The old way to customize the prompt appearence was to work on the `PROMPT` environment variable (some instructions are given below but we suggest using `starship` instead). 
+
+A minimal useful prompt should show the path and time (and do not forget the environment you are operating into when you activate environments). We suggest you to perform this customization now. Follow [these instructions](https://starship.rs/config/#prompt) on how to do it via starship.
+
+<details><summary><b>The old way (before starship)</b></summary>
+
+ We need to open and modify the file `./bashrc` hence we use the command:   
+ <code>
+ vi ./baschrc
+ </code>
+ 
+ Will appear a file like this:  
+ 
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/bashrc.png)  
+ 
+ so we press i and add the line:   
+ ```export PS1=" your_customization $"``` 
+ where your_customization is a combination, as you prefer, of :   
+
+*   `\ d` date
+*   `\ t` time
+*   `\ h` host name
+*   `\ #` number of commad
+*   `\ u` username
+*   `\ W `current directory
+*   `\ w` directory and complete path
+ 
+after your choice and the addition of the line press and digit:  
+
+ 1. `esc`  
+ 2. `:w` and enter: this allows us to save what we wrote   
+ 3. `:q` and enter: that allows us to exit  
+ to show the new prompt we use source `~/.bashrc`
+   
+ 
+ Some examples:
+ 
+ * <code>export PS1="\d \h \u@\W $"</code>the prompt dispalys date, host ,username and the current directory in this way:   
+![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example1.png)
+ *   <code>export PS1="\t\u@\w $"</code> the prompt dispalys time, username and complete path in this way:  
+   ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example2.png)
+
+</details>
+</details>
+
+
+
+#### Why the third requirement concerning `python`
 
 TALight is language agnostic. In particular, the problem solver can code his solutions and bots in the language he prefers.
 Also the problem maker can freely choose the language he prefers to work with and implement his problems into, but, whenever he will use `python`, that will actually be `python3` since this is the current standard for `python`, with `python2` that is gradually becoming obsolete and getting abandoned.  
@@ -131,180 +196,33 @@ If you do not know how to split a terminal in resizable panels then we redirect 
 
 ## Use - requesting the services with the `rtal` client
 
-First, to list the problems available, and thus check that both the client and the server are working, try the following command:
-```bash
-rtal list
-```
-In the list of available problems at least the example problem `sum` should appear.
+First, to list the problems available, and thus check that both the client and the server are working, try the following command that provides general help on the `rtal` command and its subcommands:
 
-If you want to know more about the `list` subcommand of `rtal` you can, as for any other subcommand, try
-
-```bash
-rtal list --help
+```bash 
+rtal help
 ```
 
-<details><summary><b>How to customize your prompt</b></summary>
-The point is and should remain: we want to customize the prompt with the aim to make it more useful, not to make it fancier (and impress our girlfriends, right boys?).   
+From the visualized help page you might learn that the option `--server`, or just `-s` in short, allows you to specify the URL of the server to which the `rtal` client is sending the request. Notice that in Section [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server) we used the very same `help` subcommand as above, but in the longer form:
 
-Currently, the best way to get a great prompt is to install the [starship prompt util](https://starship.rs/). It is highly robust and lightspeed (written in Rust) which is surprising considered the high amount of information it manages to convey to you.  
-
-The starship prompt is [highly costumizable](https://starship.rs/config/#prompt). When you do this, it is convenient to also install some Nerd fonts like the Fira Code Nerd Fonts. On Ubuntu this can be done with:
-
-<code>
-sudo apt-get install -y fonts-firacode
-</code>
-
-The configuration of `starship` is writtn in a `.toml` file usually named `starship.toml`) and placed in the ~/.config folder. 
-In the `starship` folder of this repo we offer two possible versions for this file that could be convenient to assume when collaborating on TALight problems (uniform environments facilitate cross assistance).
-Use the file `starship-no-nerd-fonts.toml` if you have installed some Nerd Fonts, or `starship-no-nerd-fonts.toml` otherwise.
-
-The old way to customize the prompt appearence was to work on the `PROMPT` environment variable (some instructions are given below but we suggest using `starship` instead). 
-
-A minimal useful prompt should show the path and time (and do not forget the environment you are operating into when you activate environments). We suggest you to perform this customization now. Follow [these instructions](https://starship.rs/config/#prompt) on how to do it via starship.
-
-<details><summary><b>The old way (before starship)</b></summary>
-
- We need to open and modify the file `./bashrc` hence we use the command:   
- <code>
- vi ./baschrc
- </code>
- 
- Will appear a file like this:  
- 
-![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/bashrc.png)  
- 
- so we press i and add the line:   
- ```export PS1=" your_customization $"``` 
- where your_customization is a combination, as you prefer, of :   
-
-*   `\ d` date
-*   `\ t` time
-*   `\ h` host name
-*   `\ #` number of commad
-*   `\ u` username
-*   `\ W `current directory
-*   `\ w` directory and complete path
- 
-after your choice and the addition of the line press and digit:  
-
- 1. `esc`  
- 2. `:w` and enter: this allows us to save what we wrote   
- 3. `:q` and enter: that allows us to exit  
- to show the new prompt we use source `~/.bashrc`
-   
- 
- Some examples:
- 
- * <code>export PS1="\d \h \u@\W $"</code>the prompt dispalys date, host ,username and the current directory in this way:   
-![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example1.png)
- *   <code>export PS1="\t\u@\w $"</code> the prompt dispalys time, username and complete path in this way:  
-   ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example2.png)
-
-</details>
-</details>
-
-## Exploring the services available for a problem
-
-To explore the services available for the example problem `sum` try issuing
-```bash
-rtal list sum -v
+```bash 
+rtal -s wss://talight.tk/tutorial help
 ```
-For this first `rtal` problem-set specific request, and for all the others that will follow, be told that if you want to address them to another server made available online (and serving the same problems) you simply need to use the `-s` option that is mentioned when you run `rtal --help`.
+What is the difference? When you specified the URL of the server then your request travelled through the internet and the help page was sent back to you from `wss://talight.tk/tutorial`. When omitting the specification of the URL then the request was addressed to the `rtald` server launched in local as explained more above. If your terminal is conveniently split in two panels as suggested, and if the environment variable `RUST_LOG` has been set to `info` as previously explained, then you may have noticed that your `rtald` daemon in local has printed some logs on its panel in the terminal. This same panel will display every log from the `rtald` running in local but also every error message printed by the program written by the problem maker for implementing the requested problem service. In this way, you can monitor at your will what happens on both sides of the wall. This gives you full control on the ongoing process, which is the reason why working with a local `rtal` server is the default option for the problm maker but also quite advisable for a problem solver that wants to expand his understanding and get full control on what is going on. 
 
-Either way, you should get something like
-```bash
-- sum
-  * sum
-    # lang [it] ^(en|it)$
-    # num_questions [10] ^([1-9]|[1-2][0-9]|30)$
-    # numbers [twodigits] ^(onedigit|twodigits|big)$
-    # obj [any] ^(any|max_product)$
-  * sum_and_difference
-    # lang [it] ^(en|it)$
-    # num_questions [10] ^([1-9]|[1-2][0-9]|30)$
-    # numbers [onedigit] ^(onedigit|twodigits|big)$
-  * sum_and_product
-    # lang [it] ^(en|it)$
-    # num_questions [10] ^([1-9]|[1-2][0-9]|30)$
-    # numbers [onedigit] ^(onedigit|twodigits|big)$
-```
+From here, this central and main section of this tutorial would just replicate the same steps as in Section [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server), with the only difference to dro the `-s wss://talight.tk/tutorial` substring from every command that we propose you to issue and try out.
 
-From this you understand that three services (`sum`, `sum_and_difference`, and `sum_and_product`) are up for this problem on your local machine. All three services will conduct a dialogue where you (or a bot you designed to act in your place) will be asked 10 questions (all instances of a problem defined by the service). Indeed, 10 is the default value for the parameter `num_questions`. You can specify a different value for this parameter (in the next example it is set to 13) but it can take only integers in the interval $[1,30]$ as specified by the regexp `^([1-9]|[1-2][0-9]|30)$` reported above.
-To know how to interpret (if a problem solver) or write (if a problem maker) these regexps, we refer you to [regexp syntax](https://docs.rs/regex/1.4.3/regex/#syntax).
-You can also change the default values of the parameters by editing the `meta.yaml` file in the directory of the problem. For example, try changing the default value for the `lang` parameter as specifyied in the `meta.yaml` file.
+We omit replicating that central part on the use of the `rtal` client here in this page, since it is better to avoid any dull redundance.
+We hope you agree with this choice and are happy to be redirected to Section [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server) for this central purpose of the tutorial.
+
+## New possibilities
+
+When the `rtald` server runs in local and serves problems on your local file system then you can play on both sides of the wall.
+Let's start with just getting some extra customization.
+
+You can change the default values of the parameters of a problem by editing the `meta.yaml` file in the directory of the problem. For example, try changing the default value for the `lang` parameter as specifyied in the `meta.yaml` file.
 Not all parameters that `rtal` sends to the daemon to adapt the behavior of the services are specified in the `meta.yaml`.
 For example, for all problems you can ask that the feedback is sent to you in black and white even when `rtal` detects that your `tty` supports the use of the colors. You can enforce the suppressing of the colors in any case with the `-no-color` flag (`-n` is its short form). You get to know about these service-agnostic flags and parameters by issuing `rtal connect --help`.
 
-Combining the problem specific information you got above by issuing `rtal list sum -v` with the TALight core instructions you get with `rtal connect --help` you could decide to try one of the following services:
-
-```bash
-rtal connect sum free_sum
-```
-
-```bash
-rtal connect -a num_questions=13 -a numbers=big sum sum_and_product
-```
-
-Connecting to the services in this direct way you will enjoy a direct interaction with the server through the terminal. This can help you to find out about the service and the protocol of the interaction.
-Actively experiment also with the arguments of the service, they are thought to help you and sometimes they are also meant to offer an excalation on a problem that starts simple to better approach your curiosity and open mindness. For example:
-
-```bash
-rtal connect -a numbers=big sum free_sum
-```
-
-or
-
-```bash
-rtal connect -a obj=max_product sum free_sum
-```
-
-After you have got what competence the problem is trying to address, and the protocol for your interaction with it, you can then go for making a bot exhibiting that competence on your behalf.
-
-The plug in of the bot follows this simple template/mechanism:
-
-```bash
-rtal connect <problem> <service> -- <my_executable_bot>
-```
-
-where the bot containing your solution is assumed to ultimately be an executable command on your machine. It is also assumed that your bot exchanges with the outside world through the stdin and stdout (and stderr if you want to debug it) streams.
-(The standard but not required assumption is that it is also located on your machine and that you have forged it yourself.)
-
-For example, if you have written your bot in python (or pick up one already done bots from this repo, under the `bots` folder for the problem of your interest), then a working plug in could be the following:
-
-
-```bash
-rtal connect -e sum free_sum -- python free_sum_mysimplebot.py
-```
-
-Actually, if you are on Linux/Max and the python script `free_sum_mysimplebot.py` is given excution permission, as it is the case in the repo you have cloned (again, better cloning than downloading, but you can also assign these permissions with the `chmod` command of the shell), then you could more simply write:
-
-```bash
-rtal connect -e sum free_sum -- free_sum_mysimplebot.py
-```
-
-The `-e` flag at the beginning is there because right now you want to assist to the interaction occurring between your bot and the service server. Try omitting it for the service call to proceed silent.
-
-And try out a few other interactions, like the ones triggered by one of the following problem service invocations: 
-
-```bash
-rtal connect -e -a numbers=big sum free_sum -- python free_sum_mysimplebot.py
-```
-
-```bash
-rtal connect -a obj=max_product sum free_sum -- python free_sum_mymaxproductbot.py
-```
-
-```bash
-rtal connect -a numbers=big -a obj=max_product sum free_sum -- python free_sum_mymaxproductbot.py
-```
-
-In all these examples the bot had been written in python, but it could be just a binary with permission to be executed on your local system. For example:
-
-```bash
-rtal connect -e sum free_sum -- free_sum_mysimplebot
-```
-
-Where the excutable binary `free_sum_mysimplebot` could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
 
 
 
