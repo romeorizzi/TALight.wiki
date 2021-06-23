@@ -53,7 +53,7 @@ A fourth prerequiste would be to have your terminal with the bash CLI convenient
 
 We now go through the why and how for these prerquisites. If you already have them in place then you can skip this preparatory part.
 
-#### prerequisite 1. if you got to this sectin of the Wiki then `rtal` and `rtald` are already both installed on your machine, and you have a `bash` CLI. However, further customizations of your CLI intrfac might be beneficial. Here we propose some of them.
+#### prerequisite 1. if you got to this section of the Wiki then `rtal` and `rtald` are already both installed on your machine, and you have a `bash` CLI. However, further customizations of your CLI interface might be beneficial. Here we propose some of them.
 
 <details><summary><b>How to customize your prompt</b></summary>
 The point is and should remain: we want to customize the prompt with the aim to make it more useful, not to make it fancier (and impress our girlfriends, right boys?).   
@@ -115,7 +115,7 @@ after your choice and the addition of the line press and digit:
 </details>
 </details>
 
-#### prerequisite 2. the problems you intend to experiment with should be present in your local file system. These problem folders should include the source codes of the service servers prepared by the problem maker that implemented these problems. All the problems of this tutorial are fully public and, actually, you already have them cloned in their entirety on your machine with this repo.
+#### prerequisite 2. the best way to have the problem sources in your local file system is to have cloned this repo. If you are here, we assume you have already done this.
 
 #### prerequisite 3. make sure your default `python` is `python3`
 
