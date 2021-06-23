@@ -48,8 +48,12 @@ In this second tutorial you learn how to activate the `rtald` server on your loc
 
 3. make sure your default `python` is `python3`
 
+
 A fourth prerequiste would be to have your terminal with the bash CLI conveniently set up as explained in previous sections of this Wiki. In particular, it will soon prove helpful that you know how to split it up in resizable panels. Also, it will be handy if the prompt explicits relevant informations like the current time with fine precision.
 
+We now go through the why and how for these prerquisites. If you already have them in place then you can skip this preparatory part.
+
+#### prerequisite 1. if you got to this sectin of the Wiki then `rtal` and `rtald` are already both installed on your machine, and you have a `bash` CLI. However, further customizations of your CLI intrfac might be beneficial. Here we propose some of them.
 
 <details><summary><b>How to customize your prompt</b></summary>
 The point is and should remain: we want to customize the prompt with the aim to make it more useful, not to make it fancier (and impress our girlfriends, right boys?).   
@@ -111,6 +115,23 @@ after your choice and the addition of the line press and digit:
 </details>
 </details>
 
+#### prerequisite 2. the problems you intend to experiment with should be present in your local file system. These problem folders should include the source codes of the service servers prepared by the problem maker that implemented these problems. All the problems of this tutorial are fully public and, actually, you already have them cloned in their entirety on your machine with this repo.
+
+#### prerequisite 3. make sure your default `python` is `python3`
+
+To verify that `python3` is the default python on your local machine issue:
+```bash
+python --version
+```
+In case it is not, then it is time that you make `python3` the default. If you are on Ubuntu, this can be achieved with:
+
+```bash
+sudo apt install python-is-python3 
+```
+
+If you are on Mac, then follow [these instructions](https://dev.to/malwarebo/how-to-set-python3-as-a-default-python-version-on-mac-4jjf) in order to set python3 as the default python version on MacOS.
+
+If you are on Windows, then follow [these instructions](https://wittysparks.com/ways-to-make-python3-default-in-windows-os/).
 
 
 #### Why the third requirement concerning `python`
@@ -127,17 +148,6 @@ At present, python might be the most convenient language for coding the service 
 
 When through the `rtal` client you ask the `rtal` server to run a problem service, all three sitting on your machine, and this service is a program that whas written in `python3`, then it is essential that `python3` is the current version of `python` also on your machine.
 
-To verify that `python3` is the default python on yout local machine issue:
-```bash
-python --version
-```
-In case it is not, then it is time (and needed by the TALight problems written in python, if you want to have local access to them) that you make `python3` the default. 
-
-If you are on Ubuntu, this can be achieved with:
-
-```bash
-sudo apt install python-is-python3 
-```
 
 ## Starting the TALight daemon
 
