@@ -129,7 +129,7 @@ In case it is not, then it is time that you make `python3` the default. If you a
 sudo apt install python-is-python3 
 ```
 
-If you are on Mac, then follow [these instructions](https://dev.to/malwarebo/how-to-set-python3-as-a-default-python-version-on-mac-4jjf) in order to set python3 as the default python version on MacOS.
+If you are on Mac, then follow [these instructions](https://dev.to/malwarebo/how-to-set-python3-as-a-default-python-version-on-mac-4jjf) in order to set python3 as the default python version on MacOS. In short, if you already have `python3` installed but the default version has remained `python2`, then create the symlink with `ln -s -f your_python3_path /usr/local/bin/python`.  
 
 If you are on Windows, then follow [these instructions](https://wittysparks.com/ways-to-make-python3-default-in-windows-os/).
 
