@@ -1,6 +1,6 @@
 ### Benvenuti sulla Wiki di TALight in lingua italiana!
 
-Nel menù Pages (sulla destra o sotto), clicca sulla bandiera per cambiare le pagine Wiki in quella determinata lingua. L'indice sottostante alle bandiere fornisce l'accesso diretto alla sezione della suddetta Wiki.
+Nel menù Pages (sulla destra o sotto, a seconda del tuo schermo), clicca su una bandiera per passare alle pagine Wiki della rispettiva lingua. L'indice sottostante alle bandiere offre accesso diretto alle sezioni della Wiki.
 
 ## Quale sezione dovrei visitare per prima?
 
