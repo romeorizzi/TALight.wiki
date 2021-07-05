@@ -1,18 +1,18 @@
-Se non vuoi o non puoi scaricare e installare programmi sul tuo PC, allora puoi accedere ai servizi di TALight tramite un browser (vai alla Sezione [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser) per saperne di più).
+Se non vuoi o non puoi scaricare e installare programmi sul tuo PC, allora puoi accedere ai servizi di TALight tramite un browser (vai alla sezione [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser) per saperne di più).
 
 ## INSTALLAZIONE SU SISTEMI OPERATIVI UNIX BASED (LINUX, MAC OS, ..)
 
-Di seguito gli step da seguire per un'installazione completa di TALight su Mac OS o Linux (più in generale, per macchine che eseguono un sistema operativo basato su Unix).
+Di seguito troverai gli step da seguire per un'installazione completa di TALight su Mac OS o Linux (più in generale, per macchine con sistema operativo basato su Unix).
 
-## Passaggio 1: usare e conoscere un terminale conveniente
+## Step 1: usare e conoscere un terminale adeguato
 
-Sia i problem maker che i problem solver devono utilizzare il terminale. Se avvii sia `rtald` che `rtal` sul tuo computer locale per vedere come interagiscono (una necessità per i problem maker, ma anche un consiglio per i problem solver), avere un terminale che puoi dividere in pannelli ridimensionabili migliora significativamente la tua esperienza utente, e ti evita di perdere stupidamente il tuo tempo durante la fase di debug. Sappi che le schede non sostituiscono i pannelli.
+Sia i problem maker che i problem solver devono utilizzare il terminale. Se avvii sia `rtald` che `rtal` sul tuo computer locale per vedere come interagiscono tra loro (una necessità per i problem maker, ma anche un consiglio per i problem solver), avere un terminale che può essere diviso in più pannelli ridimensionabili migliora significativamente la tua esperienza, e ti evita di perdere stupidamente tempo durante la fase di debug. Sappi che le schede non sostituiscono i pannelli.
 <details>
-<summary>Se non utilizzi già terminali con multipannelli, allora considera ... </summary>
+<summary>Se non utilizzi ancora nessun terminale con multipannelli, allora considera ... </summary>
 
 Su Mac, il terminale predefinito attualmente è [iTerm2](https://iterm2.com/) che ha già questa funzione e rappresenta un'ottima opzione (ma puoi continuare a leggere per ulteriori alternative). Se non hai iTerm2, vai su [iTerm2](https://iterm2.com/) per scaricarlo e installarlo, o scegli l'alternativa che preferisci.
 
-Su Linux, il terminale più facile da usare che fa questo è `Terminator`. Per [installare Terminator su Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h) eseguire i seguenti comandi sulla shell bash:
+Su Linux, il terminale più facile da usare è `Terminator`. Per [installare Terminator su Linux](https://dev.to/xeroxism/how-to-install-terminator-a-linux-terminal-emulator-on-steroids-1m3h) eseguire i seguenti comandi sulla shell bash:
 
 ```bash
 sudo add-apt-repository ppa:gnome-terminator
@@ -20,32 +20,32 @@ sudo apt-get update
 sudo apt-get install terminator
 ```
 
-È facile trovare tutorial e video sull'uso di Terminator sul web.
+È facile trovare tutorial e video sull'uso di Terminator in rete, nel caso ti fosse utile ti consigliamo di guardarli.
 
-Qualunque sia il tuo sistema operativo, una soluzione più potente e multipiattaforma è [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497). Non solo questo ha l'ulteriore vantaggio di essere indipendente dalla piattaforma (portando Linux, Mac e Windows su un terreno comune) ma ti consente anche di gestire le sessioni.
-In effetti, Tmux è un [terminale multiplexer](https://linuxhint.com/tmux_vs_screen/) come `screen`, che può essere posizionato su qualsiasi altro terminale basico di tua preferenza. Sebbene `Tmux` non permetta la condivisione della sessione con altri utenti, è comunque più user-friendly di `screen` e, per questo motivo, tra i due consigliamo `Tmux`. TMux è altamente configurabile, consentendo anche di sviluppare progetti la cui modifica è semplificata da un [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
+Qualunque sia il tuo sistema operativo, una soluzione potente e multipiattaforma è [Tmux](https://dev.to/srbruning/making-your-terminal-more-productive-with-tmux-2497). Non solo questo ha l'ulteriore vantaggio di essere indipendente dalla piattaforma (portando Linux, Mac e Windows su un terreno comune) ma ti consente anche di gestire le sessioni.
+In effetti, Tmux è un [terminale multiplexer](https://linuxhint.com/tmux_vs_screen/) come `screen`, che può essere posizionato su qualsiasi altro terminale basico di tua preferenza. Sebbene `Tmux` non permetta la condivisione della sessione con altri utenti, è comunque più user-friendly di `screen` e, per questo motivo, tra i due consigliamo `Tmux`. TMux è altamente configurabile, e consente anche di sviluppare progetti la cui modifica è semplificata da un [tmux sessions manager](https://github.com/tmuxinator/tmuxinator).
 </details>
 
 
 ## Step 2: accesso ad una shell `bash`
 
-In tutte le nostre istruzioni step-by_step, sia per l'installazione che per l'uso di TALight, assumiamo di usare una shell `bash`. Se hai già questa shell e ti adegui alle nostre scelte per le poche impostazioni richieste (dove posizionare le cartelle e alcune variabili di ambiente), puoi semplicemente copiare ed incollare la maggior parte dei nostri comandi.
+In tutte le nostre istruzioni step-by_step, sia per l'installazione che per l'uso di TALight, assumiamo di usare una shell `bash`. Se hai già questa shell e ti adegui alle nostre scelte per le poche impostazioni richieste (dove dovrai posizionare alcune cartelle o variabili di ambiente), puoi semplicemente copiare ed incollare la maggior parte dei nostri comandi.
 
 <details>
-<summary>Ecco le migliori opzioni nel caso in cui la tua shell non sia la `bash`</summary>
+<summary>Ecco le migliori opzioni nel caso in cui la tua shell non sia `bash`</summary>
 
-Su Linux la shell predefinita è la `bash`, nel qual caso puoi semplicemente comprimere e ignorare questo punto.
+Su Linux la shell predefinita è la `bash`, in questo caso puoi semplicemente comprimere ed ignorare questo punto.
 
-Se hai una shell diversa come `zsh` o `tcsh`, puoi sempre adattare i nostri comandi (tutte le shell sono essenzialmente equivalenti e i nostri pochi comandi di base si traducono facilmente l'uno dall'altro) o, con la maggior parte dei sistemi e dei terminali, puoi semplicemente richiedere alla shell che hai a disposizione di avviare l'emulazione di una shell `bash`. Questo viene fatto inserendo il seguente comando:
+Se hai una shell diversa come `zsh` o `tcsh`, puoi sempre riadattare i nostri comandi (tutte le shell sono essenzialmente equivalenti e i nostri pochi comandi di base si traducono facilmente l'uno dall'altro) o, con la maggior parte dei sistemi e dei terminali, puoi semplicemente richiedere alla shell che hai a disposizione di avviare l'emulazione di una shell `bash`. Questo viene fatto inserendo il seguente comando:
 
 ```t
 bash
 ```
 
-Ora l'interprete `bash` è in esecuzione su quel terminale e puoi semplicemente copiare ed incollare lì i nostri comandi per eseguirli.
-Quando alla fine premi Ctrl-D su quel pannello, verrà chiuso l'interprete `bash` e tornerai alla shell standard (altrimenti basta chiudere quel pannello e tutto tornerà alla normalità).
+Ora che l'interprete `bash` è in esecuzione su quel terminale, puoi semplicemente copiare ed incollare i nostri comandi per eseguirli.
+Quando avrai finito di utilizzare la bash, premi Ctrl-D su quel pannello in modo tale da chiudere l'interprete `bash` e tornare alla shell standard (altrimenti basta chiudere quel pannello e tutto tornerà alla normalità).
 
-La configurazione di un interprete `bash` è impostata dal file `~/.bashrc`, mentre quella di un interprete `zsh` è impostata dal file `~/.zshrc`. Pertanto, quando si impostano le variabili d'ambiente per TALight, si potrebbe considerare di agire su entrambi i file se si è su Mac OS, dove la shell predefinita è solitamente `zsh`. Su Mac OS puoi lanciare l'emulazione di una shell `bash` come spiegato sopra, ma puoi anche avere la shell `bash` disponibile nel sistema, e hai la possibilità di impostarla come shell predefinita nei tuoi terminali. Per impostare la `bash` come shell predefinita per l'applicazione *Terminale* su **Mac OS** utilizzare i seguenti comandi:
+La configurazione di un interprete `bash` è impostata dal file `~/.bashrc`, mentre quella di un interprete `zsh` è impostata dal file `~/.zshrc`. Pertanto, quando si impostano le variabili d'ambiente per TALight, si potrebbe considerare di agire su entrambi i file se si è su Mac OS, dove la shell predefinita è solitamente `zsh`. Su Mac OS puoi lanciare l'emulazione di una shell `bash` come spiegato sopra, ma puoi anche avere la shell `bash` disponibile nel sistema, e hai la possibilità di impostarla come shell predefinita nei tuoi terminali. Per impostare la `bash` come shell predefinita per l'applicazione *Terminale* su **Mac OS** utilizza i seguenti comandi:
   * ```chsh -s /bin/bash``` cambia la shell predefinita in `bash`
   * ```chsh -s /bin/zsh``` cambia la shell predefinita ripristinando `zsh`
 
@@ -56,7 +56,7 @@ Si noti che è abbastanza utile passare da uno all'altro.
 
 ## Step 3: installare `git`
 
-Raccomandiamo vivamente l'uso di git, specialmente ai problem maker (creatori di problemi).
+Raccomandiamo vivamente l'uso di git, specialmente ai problem maker.
 Se stai già usando `git` allora puoi saltare questo passaggio.
 <details>
 <summary>altrimenti, ecco come puoi installare e/o configurare git, dove trovare le istruzioni per il suo utilizzo e perché git è altamente raccomandato</summary>
@@ -67,7 +67,7 @@ Anche se `git` è presente, ciò non significa che sia stato configurato. Puoi v
 
 Se `git` non è presente, allora il [Per Iniziare - Installing-Git](https://git-scm.com/book/it/v2/Per-Iniziare-Installing-Git) della [Community di Git](https://git-scm.com/community) ti fornirà le migliori istruzioni aggiornate su come installarlo sulla tua macchina, qualunque sia la tua piattaforma (Linux, Mac, Windows, ...).
 
-Dopo che `git` è stato installato e configurato, ti consigliamo anche di avere almeno un'idea approssimativa di ciò che git ha da offrirti. Ancora una volta, la [Pagina della documentazione della community di Git](https://git-scm.com/doc) è un posto ideale dove ottenere indicazioni.
+Dopo che `git` è stato installato e configurato, ti consigliamo anche di avere almeno un'idea approssimativa di ciò che questo strumento ha da offrirti. Ancora una volta, la [Pagina della documentazione della community di Git](https://git-scm.com/doc) è il posto ideale dove ottenere informazioni aggiuntive.
 Possiamo anche suggerirti questo [video introduttivo](https://www.youtube.com/watch?v=uR6G2v_WsRA).
 
 Le ragioni principali per cui entri in `git` sono: non solo `git` ti offre servizi importanti (gratuiti e robusti) come backup e directory che puoi condividere in semplicità tra i tuoi dispositivi per non perdere il tuo lavoro, ma ti offre anche i mezzi per condividere e collaborare ai tuoi progetti e, di fatto, è il portale per il mondo dei progetti open source (git è stato progettato da Linus Torvalds per ampliare i suoi progetti riguardanti lo sviluppo del sistema operativo Linux ad un'ampia dimensione collaborativa).
