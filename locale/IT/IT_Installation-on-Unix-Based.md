@@ -219,34 +219,34 @@ Per saperne di più sui parametri e sui sottocomandi di questi tre comandi princ
 
 Dover ricordare e digitare l'intero percorso `~/TALight/rtal/target/debug/` per poter usare i comandi `TALight` sembrerà in breve tempo troppo lungo e faticoso.
 
-Ci sono molti modi per risolvere questo fastidio, li elenchiamo dalle soluzioni più veloci alle migliori.
+Ci sono molti modi per risolvere questo problema, li elenchiamo di seguito, partendo dalle soluzioni più veloci alle soluzioni migliori.
 
-* **Aggiungi il percorso `$HOME/TALight/rtal/target/debug/` alla tua variabile d'ambiente `PATH` e definisci la variabile d'ambiente `TAL_HOME`**\
+* **Aggiungi il path `$HOME/TALight/rtal/target/debug/` alla tua variabile d'ambiente `PATH` e definisci la variabile d'ambiente `TAL_HOME`**\
   Per fare ciò, inserisci le seguenti due righe di comando nel terminale.
 
   ```bash
   PATH=$PATH:$HOME/TALight/rtal/target/debug/
   export TAL_HOME="$HOME/TALight"
   ```
-  Dovrai farlo su ogni terminale da cui vuoi eseguire comandi TALight.
+  Dovrai farlo su ogni terminale dal quale vuoi eseguire comandi TALight.
 
-  Se vuoi che questa modifica si applichi a tutti i terminali che accendi in futuro, aggiungi le seguenti due righe al tuo file `~/.bashrc` (e al tuo file `~/.zshrc` se sei su Mac, dove per impostazione predefinita utilizzerai la shell `zsh`):
+  Se vuoi che questa modifica si applichi a tutti i terminali a cui accederai in futuro, aggiungi le seguenti due righe al tuo file `~/.bashrc` (e al tuo file `~/.zshrc` se sei su Mac, dove per default utilizzerai la shell `zsh`):
 
   ```bash
   export PATH="$PATH:$HOME/TALight/rtal/target/debug"
   export TAL_HOME="$HOME/TALight"
   ```
 
-  Nota che questo non avrà effetto sui terminali già aperti nel momento in cui hai aggiunto la riga e salvato la nuova versione del tuo file `~/.bashrc`.
-Ad esempio, non avrà effetto sul terminale da cui hai modificato il file o avviato l'editor. Se vuoi che abbia effetto anche su uno di questi terminali basta fare:
+  Nota che questo procedimento non avrà effetto sui terminali già aperti nel momento in cui hai applicato la modifica e salvato la nuova versione del file `~/.bashrc`.
+Ad esempio, non avrà effetto sul terminale da cui hai modificato il file o avviato l'editor. Se vuoi che abbia effetto anche sui terminali correnti basta digitare:
 
   ```bash
   source ~/.bashrc
   ```
 
 * **Raccogli i collegamenti simbolici (symlinks), di tutti i tuoi file binari utili, in una cartella resa accessibile tramite la variabile d'ambiente `PATH`**\
-  Questa è una soluzione più comoda, ed una volta creata la cartella, puoi usarla anche in futuro e ti aiuterà a mantenere organizzati i tuoi file binari.\
-  Questo approccio può essere applicato su qualsiasi piattaforma che consente simlink (o hardlink), come Unix Based, e in particolare Linux e Mac OS:
+  Questa è una soluzione comoda, ed una volta creata la cartella, puoi usarla anche in futuro e ti aiuterà a mantenere organizzati i tuoi file binari.\
+  Questo approccio può essere applicato su qualsiasi piattaforma che concede i simlink (o hardlink), come Unix Based, e in particolare Linux e Mac OS:
   
   Dal terminale, lancia i seguenti comandi:
   ```bash
@@ -258,21 +258,21 @@ Ad esempio, non avrà effetto sul terminale da cui hai modificato il file o avvi
   ln -s ~/TALight/TAL_utils/problem_solver/TA_send_txt_file.py ~/.bin/ 
   ```
   
-  Quindi aggiungi le seguenti righe alla fine del tuo file `~/.bashrc` (e del tuo file `~/.zshrc` se sei su Mac dove per impostazione predefinita utilizzerai la shell `zsh`).
+  Quindi aggiungi le seguenti righe alla fine del file `~/.bashrc` (e del file `~/.zshrc` se sei su Mac, dove per default utilizzerai la shell `zsh`).
   ```bash
   export PATH="$PATH:$HOME/.bin"
   export TAL_HOME="$HOME/TALight"
   ```
 
-Quando si definisce la variabile d'ambiente `TAL_HOME` si suppone che questo repository sia stato clonato come figlio diretto della propria directory home, che è la scelta consigliata. In caso contrario, dovresti ovviamente adattare di conseguenza i nostri comandi espliciti alla tua situazione, sia qui che altrove.
+Quando si definisce la variabile d'ambiente `TAL_HOME`, si suppone che questo repository sia stato clonato come figlio diretto della propria directory home, che è la scelta che ti abbiamo consigliato. In caso contrario, dovresti adattare i nostri comandi alla tua situazione.
 
-  Inoltre, come prima, ricorda che questo aggiornamento sarà effettivo solo per i terminali che aprirai dopo aver modificato il file `~/.bashrc`.
-  Se vuoi che i terminali vecchi ottengano l'aggiornamento, puoi eseguire da loro il comando:
+  Inoltre, come accennato prima, ricorda che questo aggiornamento avrà effetto solo sui terminali che aprirai dopo aver modificato il file `~/.bashrc`.
+  Se vuoi che i terminali vecchi ottengano lo stesso aggiornamento, puoi eseguire su di loro il comando:
   ```bash
   source ~/.bashrc
   ```
 \
-In ogni caso, puoi verificare che i comandi `TALight` siano ora direttamente accessibili con
+In ogni caso, puoi verificare che i comandi `TALight` siano ora direttamente accessibili tramite:
 
 ```bash
 rtal --help
@@ -283,9 +283,9 @@ e
 rtald --help
 ```
 
-## Dove andare dopo
+## Quale guida seguire successivamente
 
-L'installazione è completata. Ora puoi passare alla guida utente di TALight contenuta nella Sezione [Come usare TALight](https://github.com/romeorizzi/TALight/wiki/IT_How-to-use-TALight) di questa Wiki, che comprende una sequenza di tre tutorial (vedi l'indice Wiki qui sotto). Anche se aspiri a diventare un Problem Maker, ti consigliamo di leggerli nel loro ordine. Seguire questi tutorial richiede pochissimo tempo ed è meno impegnativo poiché hai già installato tutto. Inoltre, con [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-with-internet-server) vedi già come accedere ai problemi TALlight serviti dal cloud come Problem Solver. Visto che sei arrivato fino a qui, ti consigliamo vivamente di fare questo primo passo, e poi vedrai.
+L'installazione è completata. Ora puoi passare alla guida utente di TALight presente nella Sezione [Come usare TALight](https://github.com/romeorizzi/TALight/wiki/IT_How-to-use-TALight) di questa Wiki, che comprende una sequenza di tre tutorial (vedi l'indice Wiki qui sotto). Anche se aspiri a diventare un Problem Maker, ti consigliamo di leggerli nel loro ordine. Seguire questi tutorial richiede pochissimo tempo ed è meno impegnativo poiché hai già installato tutto. Inoltre, con il [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-with-internet-server) puoi già vedere come interagire con i problemi TALight serviti dal cloud come Problem Solver. Visto che sei arrivato fino a qui, ti consigliamo vivamente di fare questo come prossimo passo, e poi vedrai come procedere.
 
 ***
 
