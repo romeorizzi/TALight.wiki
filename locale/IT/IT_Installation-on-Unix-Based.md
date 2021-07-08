@@ -59,9 +59,9 @@ Si noti che è abbastanza utile passare da uno all'altro.
 Raccomandiamo vivamente l'uso di git, specialmente ai problem maker.
 Se stai già usando `git` allora puoi saltare questo passaggio.
 <details>
-<summary>altrimenti, ecco come puoi installare e/o configurare git, dove trovare le istruzioni per il suo utilizzo e perché git è altamente raccomandato</summary>
+<summary>altrimenti, ecco come puoi installare e/o configurare git, dove trovare le istruzioni per utilizzarlo e perché git è fortemente raccomandato</summary>
 
-È molto probabile che git sia già installato di default sul tuo sistema. Potresti scoprirlo eseguendo i comandi `git --version` e/o `git --help` da un terminale.
+È molto probabile che git sia già installato di default sul tuo sistema. Potresti scoprirlo eseguendo i comandi `git --version` e/o `git --help` dal terminale.
 
 Anche se `git` è presente, ciò non significa che sia stato configurato. Puoi verificarlo con il comando `git config --list` e, in caso contrario, puoi configurarlo seguendo le istruzioni in [Per Iniziare - First-Time Git Setup](https://git-scm.com/book/it/v2/Per-Iniziare-First-Time-Git-Setup). 
 
@@ -70,16 +70,16 @@ Se `git` non è presente, allora il [Per Iniziare - Installing-Git](https://git-
 Dopo che `git` è stato installato e configurato, ti consigliamo anche di avere almeno un'idea approssimativa di ciò che questo strumento ha da offrirti. Ancora una volta, la [Pagina della documentazione della community di Git](https://git-scm.com/doc) è il posto ideale dove ottenere informazioni aggiuntive.
 Possiamo anche suggerirti questo [video introduttivo](https://www.youtube.com/watch?v=uR6G2v_WsRA).
 
-Le ragioni principali per cui entri in `git` sono: non solo `git` ti offre servizi importanti (gratuiti e robusti) come backup e directory che puoi condividere in semplicità tra i tuoi dispositivi per non perdere il tuo lavoro, ma ti offre anche i mezzi per condividere e collaborare ai tuoi progetti e, di fatto, è il portale per il mondo dei progetti open source (git è stato progettato da Linus Torvalds per ampliare i suoi progetti riguardanti lo sviluppo del sistema operativo Linux ad un'ampia dimensione collaborativa).
-Non solo TALight è un software open source, ma prevediamo e favoriamo che i problem makers di paesi/regioni differenti (ma magari della stessa disciplina) possano collaborare a progetti didattici più o meno aperti.
+Le ragioni principali per cui dovresti entrare a far parte della community di `git` sono molteplici: non solo `git` ti offre servizi importanti (gratuiti e solidi) come backup e directory che puoi condividere in semplicità tra i tuoi dispositivi per non perdere il lavoro svolto, ma ti offre anche gli strumenti per collaborare nei tuoi progetti e, di fatto, è il portale principale per i progetti open source (git è stato progettato da Linus Torvalds per ampliare i suoi progetti riguardanti lo sviluppo del sistema operativo Linux ad un'ampia dimensione collaborativa).
+Non solo TALight è un software open source, ma prevediamo e favoriamo l'interazione tra problem makers di paesi/regioni differenti (ma magari della stessa disciplina), in modo tale che possano collaborare a progetti didattici di stesso interesse.
 </details>
 
-Se vuoi fare a meno di git, procedi scaricando o ispezionando i repository necessari piuttosto che clonandoli. Questo non è ottimale ma è comunque fattibile (anche a seconda dei tuoi obiettivi).
+Se, nonostante gli infiniti vantaggi che ti offre, vuoi fare a meno di git, procedi scaricando o ispezionando i repository necessari; oppure clonali. Questa non è la via ottimale da seguire, ma è comunque una cosa fattibile (anche a seconda dei tuoi obiettivi).
 
 ## Step 4: clonare questo repository TALight
 
 1. apri una shell (cioè un terminale)
-2. vai alla tua home directory (`cd ~`) e scrivi:
+2. vai alla tua directory home (`cd ~`) e scrivi:
 ```bash
 git clone https://github.com/romeorizzi/TALight.git
 ```
@@ -88,12 +88,12 @@ per clonare il contenuto di questo repository.
 <details>
 <summary>Maggiori dettagli su questo...</summary>
 
-Puoi anche clonare e/o posizionare la cartella TALight in qualsiasi altra cartella di tua preferenza, purché tu interpreti le istruzioni che seguono di conseguenza. Di seguito assumiamo che `~/TALight` sia il percorso di questo repository TALight come clonato sul tuo sistema, ovvero, supponiamo che questo repository sia stato clonato come figlio diretto della tua directory home, che è la scelta consigliata. In caso contrario, dovresti ovviamente adattare di conseguenza i nostri comandi espliciti alla tua situazione, sia qui che in seguito.
-Anche in futuro, sei libero di rinominare o spostare la tua cartella altrove purché adatti tutte le nostre istruzioni di conseguenza (non temere: spostare/rinominare la cartella home di un repository sul tuo computer locale non la disconnetterà dall'originale repo nel cloud, puoi comunque aggiornarlo con `git pull` anche se cambi il suo nome in locale in seguito). Per esempio, se usi programmi come Github Desktop per gestire i tuoi repository git (tuttavia suggeriamo di utilizzare il terminale bash), ti viene data la possibilità di scegliere la posizione del repository sul tuo computer locale. Per favore, sentiti libero di posizionare la cartella repo secondo le tue preferenze o convenzioni. Lo chiameremo comunque `~/TALight` nelle seguenti istruzioni. Sostituisci semplicemente `~/TALight` con il tuo percorso. Ad esempio, `~/testo` diventa `~/iltuopercorso/testo`.
+Puoi anche clonare e/o posizionare la cartella TALight in qualsiasi altra cartella di tua preferenza, purché tu interpreti le istruzioni che seguono di conseguenza. Infatti, di seguito assumeremo che `~/TALight` sia il path di questo repository così come clonato sul tuo sistema, ovvero, supponiamo che questo repository sia stato clonato come figlio diretto della tua directory home, che è la scelta che consigliamo. In caso contrario, dovresti adattare i nostri comandi alla tua situazione, sia qui che in seguito.
+Anche in futuro, sei libero di rinominare o di spostare la tua cartella TALight altrove, purché adatti tutte le nostre istruzioni di conseguenza (non temere: spostare/rinominare la cartella home di un repository sul tuo computer locale non la disconnetterà dall'originale repo nel cloud, puoi comunque aggiornarlo facendo un `git pull` anche dopo aver cambiato il nome in locale). Per esempio, se usi programmi come Github Desktop per gestire i tuoi repository git (anche se ti suggeriamo di utilizzare il terminale bash), ti viene data la possibilità di scegliere la posizione sul tuo computer locale. Sentiti libero di posizionare la tua cartella repo in base alle tue preferenze. Lo chiameremo comunque `~/TALight` nelle nostre istruzioni. Sostituisci semplicemente `~/TALight` con il tuo path. Ad esempio, `~/testo` diventerà `~/iltuopercorso/testo`.
 
-**Nota:** clonare un repository è molto meglio che scaricarlo semplicemente poiché in questo modo ti connetti al repository. Anche se non hai intenzione di contribuire al progetto, questo ti torna utile poiché, per ottenere gli aggiornamenti, devi semplicemente eseguire il comando `git pull` da qualsiasi cartella del repository. Con questo otterrai istantaneamente le nuove versioni degli esercizi e/o funzionalità attualmente in fase di sviluppo. (Nel caso in cui hai modificato alcuni file del repository, si verifica un conflitto. Ciò impedisce il download del nuovo contenuto (altrimenti le tue modifiche andranno perse). Se sei bloccato in questa situazione e non vuoi eliminare i file modificati prima di fare il pull della versione ufficiale del repository, puoi semplicemente spostare i file modificati in un'altra cartella o rinominarli con nuovi nomi in modo che il conflitto, ovvero il rischio di perdere il lavoro che hai fatto, venga risolto.)
+**Nota:** clonare un repository è molto meglio che scaricarlo, perché clonandolo ti connetti direttamente al repository. Anche se non hai intenzione di contribuire attivamente al progetto, la clonazione ti torna utile poiché, per ottenere gli aggiornamenti di TALight, puoi semplicemente eseguire il comando `git pull` da qualsiasi cartella del repository. Con questa funzione otterrai istantaneamente le nuove versioni degli esercizi e/o funzionalità, magari anche quelle che attualmente sono in fase di sviluppo. (Nel caso in cui hai modificato alcuni file del repository, si verificherà un conflitto. Ciò impedirà l'aggiornamento del nuovo contenuto (altrimenti le tue modifiche andrebbero perse). Se ti trovi bloccato in questa situazione e non vuoi eliminare i file modificati prima di fare il pull della versione ufficiale del repository, puoi semplicemente spostare i file modificati in un'altra cartella o rinominarli con nomi diversi e nuovi in modo che il conflitto, ovvero il rischio di perdere il lavoro svolto, venga risolto.)
 
-**Nota:** Se preferisci gestire i repository da un'utilità grafica come [gitkraken](https://www.GitKraken.com/) sei libero di farlo, purché tu sappia cosa fai ed interpreti correttamente le cose sopra descritte.
+**Nota:** Se preferisci gestire i repository da uno strumento che ti fornisce un'interfaccia grafica come [gitkraken](https://www.GitKraken.com/) sei libero di farlo, purché tu sappia come opera questo tool ed interpreti correttamente le cose sopra descritte.
 
 </details>
 ---
@@ -102,71 +102,71 @@ Anche in futuro, sei libero di rinominare o spostare la tua cartella altrove pur
 ## Step 5: ottenere i binari TALight
 
 TALight è composto da alcuni programmi:
-un client, un server ed altre utilità destinate principalmente a chi crea problemi (problem maker). In linea di massima, di tutti questi programmi il risolutore (problem solver) necessita solo del client (installazione parziale) ma, per quello che costa a quel punto, gli suggeriamo di procurarsi anche il server (installazione completa). Infatti, il problem solver ha due modi diversi di interagire con un problema, che sono illustrati in [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-with-internet-server) e in [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-with-local-server), rispettivamente.
+un client, un server ed altre utilità destinate principalmente a chi crea problemi (problem maker). In linea di massima, di tutti questi programmi, il problem solver necessita solo del client (installazione parziale) ma, per quello che costa, gli suggeriamo di procurarsi anche il server (installazione completa). Infatti, il problem solver ha due modi differenti per interagire con un problema; e sono illustrati rispettivamente in [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-with-internet-server) e in [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-with-local-server).
 
-Nella cartella `rtal` di questo repository pubblico `TALight` trovi **Rust Turing Arena Light**. Questa è un'implementazione Rust della specifica Turing Arena Light. Attualmente offre tre programmi:
+Nella cartella `rtal` di questo repository `TALight` trovi **Rust Turing Arena Light**. Questa è un'implementazione Rust specifica per Turing Arena Light. Attualmente offre tre programmi:
 1. `rtal` (l'implementazione rust del client TALight)
 2. `rtald` (l'implementazione rust del demone del server TALight)
-3. `rtalc` (l'implementazione rust di un verificatore della consistenza del file `meta.yaml` che elenca i servizi di un problema)
+3. `rtalc` (l'implementazione rust di un verificatore di consistenza per il file `meta.yaml`, che elenca i servizi di un problema)
 
 Dopo aver scaricato questo repository, puoi compilare i file sorgenti Rust di questi programmi per fare il build dei file binari da eseguire sulla tua macchina. L'alternativa è scaricare i binari resi disponibili per la tua piattaforma.
 
 In questo Step&nbsp;5 dell'installazione ti mostriamo come:
 
-<details><summary><strong>Build dei binari per la tua piattaforma</strong></summary>
+<details><summary><strong>Fare il build dei binari per piattaforma che usi</strong></summary>
 
 **Compilare i binari per la tua piattaforma (è semplice)**
 
-Ecco come fare il build di tutti questi programmi TALight per la tua architettura. Non spaventarti perché il processo è semplice e non avrai bisogno di sapere nulla di Rust: sarai seguito passo dopo passo.
+Ecco come fare il build di tutti questi binari TALight per la tua architettura. Non spaventarti perché il processo è molto semplice e non avrai bisogno di sapere nulla di Rust: ti seguiremo passo dopo passo.
 
 * **Avrai prima bisogno di un'installazione funzionante del compilatore Rust e di Cargo.**\
-Se non li possiedi già, il servizio ufficiale [rustup.rs](https://rustup.rs) della community di rust ti guiderà con istruzioni aggiornate attraverso i pochi semplici passaggi necessari per configurarli. Il servizio presuppone che tu abbia un terminale a tua disposizione.
-* **Una volta che Rust è configurato, hai due opzioni per i tipi di build che intendi ottenere.**
-  * La **Relase build** è di gran lunga più efficiente in termini di prestazioni.
-  * La **Debug build** ti fornisce informazioni più dettagliate quando la usi.
+Se non li possiedi già, il servizio ufficiale [rustup.rs](https://rustup.rs) della community di rust ti guiderà con delle istruzioni aggiornate attraverso i pochi semplici passi necessari. Il servizio presuppone che tu abbia un terminale a tua disposizione.
+* **Una volta che Rust è configurato, hai due opzioni per il tipo di build che intendi ottenere:**
+  * La **Relase build**: è di gran lunga più efficiente in termini di prestazioni.
+  * La **Debug build**: ti fornisce informazioni più dettagliate quando la usi.
 
-  Per quello che costa, in realtà ti suggeriamo di ottenerli entrambi. Tuttavia, utilizzare la versione di debug (binari collocati nella cartella `~/TALight/rtal/target/debug`) piuttosto che la versione di release (binari collocati nella cartella `~/TALight/rtal/relase/release`) è una scelta pratica ed è la migliore, poiché può fornirti maggiori informazioni in caso di problemi. Puoi passare all'altra in quelle poche situazioni in cui hai bisogno di più prestazioni.
+  Per quello che costa, in realtà ti suggeriamo di farli entrambi. Tuttavia, utilizzare la versione di debug (i binari sono collocati nella cartella `~/TALight/rtal/target/debug`) al posto della versione di release (i binari sono collocati nella cartella `~/TALight/rtal/relase/release`) è una scelta pratica e migliore, perché può fornirti maggiori informazioni in caso di problemi. Puoi comunque passare dalla modalità debug alla versione release per quelle poche volte in cui potresti avere bisogno di più prestazioni.
 
 **Debug build**\
-Per la build di questo progetto in modalità debug, spostati prima nella directory `rtal` di questo repository come scaricato sul tuo computer locale, quindi esegui il comando:
+Per la build di questo progetto in modalità debug, spostati prima nella directory `rtal` di questo repository sul tuo computer locale, ed esegui il comando:
 ```bash
 cargo build
 ```
-Troverai quindi i binari compilati in `target/debug/`.
+Dopo questo comando troverai i binari compilati in `target/debug/`.
 
 **Release build**\
-Per la build di questo progetto in modalità release, spostati prima nella directory `rtal` di questo repository come scaricato sul tuo computer locale, quindi esegui il comando:
+Per la build di questo progetto in modalità release, spostati prima nella directory `rtal` di questo repository sul tuo computer locale, ed esegui il comando:
 ```bash
 cargo build --release
 ```
-Troverai quindi i binari compilati in `target/release/`.
+Dopo questo comando troverai i binari compilati in `target/release/`.
 
 </details>
 ---
 
-<details><summary><strong>Come scaricare i binari per la tua piattaforma</strong></summary>
+<details><summary><strong>Scaricare i binari per la piattaforma che usi</strong></summary>
 
 **Come scaricare i binari per la tua piattaforma**
 
-Qui ti mostriamo come scaricare l'archivio adatto alla tua architettura, decomprimerlo, posizionare correttamente i binari e assicurarci che ricevano i permessi di esecuzione necessari.
+Di seguito ti mostriamo come scaricare l'archivio adatto alla tua architettura, decomprimerlo, posizionare correttamente i binari e assicurarci che ricevano i permessi di esecuzione necessari.
 
-Vai alla [pagina di download dei binari](https://github.com/romeorizzi/TALight/releases/) e scegli il binario `rtal` corretto per la tua piattaforma e scarica il file compresso. Per Mac hai una sola opzione (64 bit), ed il binario dovrebbe funzionare ugualmente bene su un processore Intel o AMD. Nel caso di Linux assumiamo i 64 bit, ma devi scegliere tra l'architettura Intel-AMD o l'architettura ARM (di solito pensata per i server).
+Vai alla [pagina di download dei binari](https://github.com/romeorizzi/TALight/releases/), scegli il binario `rtal` corretto per la tua piattaforma e scarica il file. Per Mac hai una sola opzione (64 bit), ed il binario dovrebbe funzionare ugualmente bene su un processore Intel o AMD. Nel caso di Linux assumiamo i 64 bit, ma devi scegliere tra l'architettura Intel-AMD o l'architettura ARM (di solito pensata per i server).
 
-Supponiamo tu abbia già clonato o scaricato questo repository posizionandolo nella tua cartella home. Ti consigliamo di posizionare l'archivio compresso scaricato nella cartella denominata `~/TALight/rtal/target/debug`. Questo percorso rientra nella copia di questo repository sul tuo computer locale (per creare sottocartelle puoi usare il comando `mkdir`).
-Dopo aver posizionato il file corretto per la tua piattaforma del tuo computer locale, procedi come segue.
+Ora supponiamo tu abbia già clonato o scaricato questo repository posizionandolo nella tua cartella home. Ti consigliamo di posizionare il file compresso che hai appena scaricato nella cartella denominata: `~/TALight/rtal/target/debug`. Ci riferiamo a questo path del nostro repository precedentemente scaricato/clonato sul tuo computer locale (se hai bisogno di creare sottocartelle dal terminale puoi usare il comando `mkdir`).
+Dopo aver posizionato il file corretto nel tuo computer locale, procedi come segue.
 
-Hai scaricato un file .xz (l'estensione `.xz` sta per file compressi con l'algoritmo di compressione LZMA/LZMA2). Per decomprimere questo file eseguire il seguente comando da terminale:
+Hai scaricato un file .xz (l'estensione `.xz` identifica file compressi con l'algoritmo di compressione LZMA/LZMA2). Per decomprimere questo file eseguire il seguente comando da terminale:
 ```bash
 tar xvf filename.tar.xz
 ```
-Se nel tuo caso il comando `tar` non riconosce il file, sappi che tar supporta .xz dalla versione 1.22 in poi. Aggiorna la tua versione se più vecchia (controllalo con `tar --version`). Altrimenti, prova con un secondo download (dopo aver scaricato con un nome diverso o in una cartella diversa, puoi anche verificare con il comando `diff` se il contenuto dei due download è lo stesso; se lo sono, puoi quindi escludere un problema di trasmissione). Se arrivi a questo punto di stallo, contattaci e chiedici aiuto.
+Se il comando `tar` non riconosce il file, sappi che tar supporta .xz dalla versione 1.22 in poi. Se la tua versione è più vecchia (controllalo con `tar --version`) aggiornala. Altrimenti, prova con un secondo download (dopo aver scaricato con un nome diverso o in una cartella diversa, puoi anche verificare con il comando `diff` se il contenuto dei due download è lo stesso; se lo sono, puoi escludere un problema di trasmissione). Se arrivi a questo punto di stallo, contattaci e chiedici aiuto.
 
 </details> 
 ---
 
-<details><summary><strong>Controlla che i binari che hai funzionino</strong></summary>
+<details><summary><strong>Controllare che i binari che hai funzionano</strong></summary>
 
-**Qui controlliamo che i binari che hai funzionino**
+**Di seguito controlliamo che i binari che hai funzionano**
 Partiamo dal presupposto che tu abbia compilato i tuoi binari, o scaricato e decompresso il file archiviato come spiegato sopra.
 In entrambi i casi, se apri un terminale ed esegui:
 
@@ -180,7 +180,7 @@ dovresti vedere qualcosa del tipo:
 -rwxrwxr-x 2 romeo romeo 49678472 Mar 13 15:50 /home/romeo/TALight/rtal/target/debug/rtal
 ```
 
-ciò che conta qui sono i tre caratteri 'x' nella stringa dei permessi: `-rwxrwxr-x`. Ciò significa che il file ha tutti e tre i permessi di esecuzione. Nel caso in cui non disponi di questi tre caratteri 'x', dovresti assegnare i permessi di esecuzione a questo file binario.
+ciò che conta qui sono i tre caratteri 'x' nella stringa dei permessi: `-rwxrwxr-x`. Questo significa che il file ha tutti e tre i permessi di esecuzione. Nel caso in cui non disponi di questi tre caratteri 'x', dovresti assegnare i permessi di esecuzione a questo file binario.
 
 <details><summary>Come posso assegnare i permessi ad un file?</summary>
 
@@ -189,20 +189,20 @@ Per cambiare i permessi di un file usa il comando bash `chmod`. Ad esempio, eseg
 <code>
 chmod a+x rtal
 </code>
-Se hai bisogno di saperne di più su un comando `bash` come `chmod`, puoi leggere le pagine di manuale per il comando scrivendo:
+Se hai bisogno di saperne di più sul comando `chmod`, puoi leggere le pagine del manuale scrivendo:
 
 ```bash
 man chmod
 ```
 
-Al giorno d'oggi spesso è più conveniente cercare aiuto e istruzioni nel web, ma è anche bene che tu conosca questi sistemi di documentazione vecchio stile, ma ufficiali e specifici per la tua piattaforma ed installazione. Questi fanno parte di ciò che l'interazione con il terminale ha da offrirti.
+Al giorno d'oggi risulta spesso più conveniente cercare aiuto e istruzioni direttamente sul web, ma è anche buona cosa che tu conosca questi sistemi di documentazione in vecchio stile, ma comunque ufficiali e specifici per la tua piattaforma. Questi fanno parte di ciò che l'interazione con il terminale ha da offrirti.
 
 </details>
 ---
 
-Se hai compilato i tuoi binari, allora hai anche `rtald` e `rtalc` (che rende l'installazione completa), e dovresti fare lo stesso anche con loro.
+Se hai compilato i tuoi binari, allora hai anche `rtald` e `rtalc` (che rendono l'installazione completa), e dovresti seguire la stessa procedura anche per questi due.
 
-Ora puoi verificare che i binari che hai ottenuto funzionino correttamente chiedendo loro di visualizzare la pagina di aiuto principale. Lo fai assegnando loro il parametro `--help`, come:
+Ora puoi verificare che i binari ottenuti funzionano correttamente, chiedendo loro di visualizzare la pagina di help. Lo fai assegnando loro il parametro `--help`, come segue:
 
 ```bash
 ~/TALight/rtal/target/debug/rtal --help
@@ -210,7 +210,7 @@ Ora puoi verificare che i binari che hai ottenuto funzionino correttamente chied
 ~/TALight/rtal/target/debug/rtalc --help
 ```
 
-Per saperne di più sui parametri e sui sottocomandi di questi tre comandi `TALight`, fare riferimento ai Tutorial per il Problem Solver e al Tutorial per il Problem Maker. Nel passaggio successivo e finale di questa guida all'installazione spieghiamo come configurare il tuo ambiente in modo che tutto sia comodamente accessibile. Se imposti tutto secondo le nostre indicazioni, allora tutti i nostri comandi possono essere presi alla lettera anche nei tutorial successivi.
+Per saperne di più sui parametri e sui sottocomandi di questi tre comandi principali offerti da `TALight`, devi fare riferimento ai Tutorial per il Problem Solver e al Tutorial per il Problem Maker. Nello step successivo e finale di questa guida, spieghiamo come configurare il tuo ambiente in modo che tutto sia comodamente accessibile. Se hai impostato tutto secondo le nostre indicazioni, allora i comandi che seguono possono essere presi alla lettera anche nei tutorial successivi.
 
 </details>
 ---
