@@ -36,7 +36,7 @@ Tutto questo, oltre a spingerti a diventare un problem solver più abile, render
 
 ***
 
-### Directions:
+### Indice:
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Presentazione](https://github.com/romeorizzi/TALight/wiki/IT_Home)

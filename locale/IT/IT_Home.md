@@ -27,7 +27,7 @@ In futuro, potrebbero essere resi disponibili alcuni videotutorial, o ulteriori 
 
 ***
 
-### Indicazioni:
+### Indice:
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Presentazione](https://github.com/romeorizzi/TALight/wiki/IT_Home)

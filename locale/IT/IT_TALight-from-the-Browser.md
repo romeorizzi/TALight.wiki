@@ -51,7 +51,7 @@ In particolare, apri la shell e richiedi i servizi TALight dalla sua riga di com
 
 ***
 
-### Indicazioni:
+### Indice:
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Presentazione](https://github.com/romeorizzi/TALight/wiki/IT_Home)

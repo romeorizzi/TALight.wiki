@@ -289,7 +289,7 @@ L'installazione è completata. Ora puoi passare alla guida utente di TALight pre
 
 ***
 
-### Directions:
+### Indice:
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Presentazione](https://github.com/romeorizzi/TALight/wiki/IT_Home)

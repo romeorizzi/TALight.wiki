@@ -30,7 +30,7 @@ In alternativa, considera anche la possibilità di provare alcuni dei problemi d
 
 ***
 
-### Indicazioni:
+### Indice:
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
 * [TALight - Wiki Presentazione](https://github.com/romeorizzi/TALight/wiki/IT_Home)
