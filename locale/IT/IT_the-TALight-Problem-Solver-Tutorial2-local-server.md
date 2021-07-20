@@ -1,93 +1,92 @@
-#### User Guide Area - Problem Solver TUTORIAL 2:
-# HOW TO USE TALIGHT WITH BOTH THE CLIENT AND THE SERVER RUNNING IN LOCAL
+#### Guida Utente - Problem Solver TUTORIAL 2:
+# COME USARE TALIGHT CON IL CLIENT E CON IL SERVER IN ESECUZIONE IN LOCALE
 
-This second tutorial on how to use TALight assumes that you have a full installation of TALight on your machine. If you only have the partial installation then you can already access as a problem solver the services for those TALight problems that are openly deployed in the internet. This can be done as shown in [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server) or, if for any reason you do not want or cannot install anything on your machine, then you can adopt the solutions proposed in the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki.
+Questo secondo tutorial su come usare TALight presuppone che tu abbia un'installazione completa di TALight sulla tua macchina. Se disponi solo dell'installazione parziale, puoi accedere come problem solver ai servizi per quei problemi di TALight che vengono distribuiti in Internet. Questo può essere fatto come mostrato nel [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) oppure, se per qualche motivo non vuoi o non puoi installare nulla sulla tua macchina, allora puoi adottare le soluzioni proposte nella sezione [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser) presente in questa Wiki.
 
-This second tutorial gives you the possibility to play with a problem that is not deployed by a web server to which you have access, or to work on it even when you are disconnected, but it also allows you to get a more direct interaction with the problem services, which allows for more freedom and control. This more advanced modality is necessary and the standard one for the problem maker, but it can also be helpful to the problem solver and, depending on various factors, it can actually be the most advisable to him as well.
+Questo secondo tutorial ti dà la possibilità di giocare con un problema che non è distribuito da un server web in internet a cui hai accesso, ti permette di lavorarci anche quando sei disconnesso e ti consente anche di avere un'interazione più diretta con i servizi dei problemi, avendo maggiore libertà e controllo. Questa modalità più evoluta è necessaria per il problem maker, ma può essere utile anche al problem solver e, a seconda di vari fattori, può essere la più consigliata anche a quest'utlimo.
 
-<details><summary>from the problem solver perspective</summary>
+<details><summary>dal punto di vista del problem solver</summary>
 
-First thing to say, the choice between launching a local `rtal` server or resorting to one available in the internet might not always be with you, either way:
+Per prima cosa, potresti non avere la possibilità di scegliere tra l'avvio di un server `rtal` locale o il ricorso a uno disponibile in Internet, in entrambi i casi:
 
- - you can not serve yourself the problems from your local machine when you cannot get a full installation of TALight on your device or when you do not have access to the source codes of the services comprising one specific problem or problem collection. In fact, the problem maker can decide to make available his problems only through their services as deployed from an internet server. The reasons and general advice on these choices are discussed in [the Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial). Competitions, exams, didactic organization or style, intended audience, privacy, copyrights, ... all these considerations might factor in and offer good reasons not to openly publish (in full or in part) a set of problems.
+ - non puoi risolvere i problemi dalla tua macchina locale quando non puoi ottenere l'installazione completa di TALight sul tuo dispositivo, o quando non hai accesso ai codici sorgente dei servizi che contengono un problema specifico o una raccolta di problemi. Il problem maker, infatti, può decidere di rendere disponibili i propri problemi solo attraverso i propri servizi in quanto distribuiti da un server internet. Le ragioni e i consigli generali su queste scelte sono discussi nel [Tutorial per Problem Maker](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Maker-Tutorial). Concorsi, esami, organizzazione o stile didattico, destinatari, privacy, copyright, ... tutte queste considerazioni potrebbero incidere e offrire buone ragioni per non pubblicare apertamente (in tutto o in parte) una serie di problemi.
 
- - you can not access the services for a problem from the internet when you have no internet connection but also when no server has been set up for their deployment from the internet, or when its services are restricted and you do not have the credentials, or when this server is down or falls behind a firewall.
+ - non puoi accedere ai servizi per un problema da internet quando non hai una connessione internet, ma anche quando nessun server è stato configurato per la loro distribuzione da internet, o quando dei determinati servizi sono limitati e non hai le credenziali per accedervi, oppure quando questo server è inattivo o è protetto da un firewall.
 
-All problems in the tutorial collection are available in full in the `TALight/example_problems/tutorial/` directory of this repo. As such, you already have them in your local file system. Each problem is located in a different subdirectory which not only contains all the sources for the services but also tries to offer all the auxiliary material that might be convenient. Therefore, you will always have the possibility to experiment with these problems as served from your `rtald` daemond running in local, as explained in this second tutorial. This guarantees that you can follow this tutorial step by step meanwhile experimenting yourself with variations. We suggest you to embrace this free exploration appraoch.
+Tutti i problemi nella raccolta di tutorial sono disponibili integralmente nella directory `TALight/example_problems/tutorial/` di questo repository. In quanto tali, li hai già nel tuo file system locale. Ogni problema si trova in una sotto-directory diversa che non solo contiene tutte le fonti per i servizi, ma cerca anche di offrire tutto il materiale ausiliario che potrebbe essere utile. Pertanto, avrai sempre la possibilità di sperimentare questi problemi grazie al tuo demone `rtald` in esecuzione in locale, come spiegato in questo secondo tutorial. Ciò garantisce che puoi seguire questo tutorial passo dopo passo sperimentando te stesso con le tue variazioni. Ti suggeriamo di abbracciare questo approccio di esplorazione libera.
 
-We also offer access to the services of the problems in the tutorial collection from a public and unrestricted internet server exposed at the URL `wss://talight.tk/tutorial`. This will allow you to experiment and interact with TALight problems even when you cannot install anything on your device, as long as it offers you a browser and an internet connection. Unfortunately, we can not guarantee that our server will always be up and running.
+Offriamo anche l'accesso ai servizi dei problemi nella raccolta di tutorial da un server Internet pubblico, esposto all'URL `wss://talight.tk/tutorial`. Ciò ti consentirà di sperimentare e interagire con i problemi di TALight anche quando non puoi installare nulla sul tuo dispositivo, purché ti offra un browser e una connessione Internet. Sfortunatamente, però, non possiamo garantire che il nostro server sarà sempre attivo e funzionante.
 
-Assuming you have the choice, what is best for you is for you to find out. We suggest you to make use of the problems in the tutorial collection also to realize the differences. As a general rule, you should embrace the approach discussed in this second tutorial whenever it is an available option for you. This availability might also be tampered for the less experienced users of computers, which might feel intimidated by the CLI. Whether you are a problem solver or a problem maker, a general truth and assumption in `TALight` is that working first in local is the best way to experiment, learn and develop. For problem solvers, active learning is better organized as a multistage process. Moreover, working in local prompts you to action, makes for a more concrete understanding, and fosters your experimental attitudes and skills which is one of the goals of `TALight`.
-
-</details>
-
-<details><summary>from the problem maker perspective</summary>
-
-First, you are supposed to read also the expansible boxes specifically addressed to the problem solver, like the one above.
-
-A problem maker will try accessing services deployed from the internet only for final or occasional testing, and also to better get the perspective of the problem solvers.
-In fact, developing and experimenting is more convenient in local where any behaviour can be more directly observed and addressed.
-
-Still you should keep a double perspective in your mind.
-
-On one side there is no doubt that you will rest on your `rtald` server running in local to assist you in the development and testing phase. 
-You will activate `rtald` for a service to the cloud from a server of yours only at the time and for the sake of deployment in the wide AND only if you have the availability of such a server. Indeed, whether you opt for such a deployment of your problems from the internet or not, you will always have the main option to make the sources of your problems available (in full or in part) to a restricted audience or to anyone. The suggested way is to use a `git` repo. This will give more value to your problems and open possibilities for fruitful collaborations. Using both modalities could easily be the best option. 
-
-On the other side, while it might be good and didactically rewarding to allow and promote students for a more mature and independent use of TALight problems, still you should pay attention to design things in such a way that your problems might be used also by students that for some reason or another can only access them as deployed from an internet service. This can enlarge significantly the potential audience for your problems and allow for a far more appealing and inclusive access to them through graphical interfaces. Depending also on the intended audience, there is much space for you to move in this direction while anyhow remaining in charge not to exchange cool comfort for change. And while we advise you to look at your intended audience first, there is also a value in designing problems which might gather a wider interest.   
+Supponendo che tu abbia la possibilità di scegliere, ciò che è meglio, è che tu lo scopra provando le varie possibilità. Ti suggeriamo di sfruttare i problemi della collezione di tutorial anche per renderti conto delle differenze. Come regola generale, dovresti abbracciare l'approccio discusso in questo secondo tutorial ogni volta che questa opzione ti è disponibile. Questa disponibilità potrebbe anche essere manomessa per gli utenti meno esperti, che potrebbero sentirsi intimiditi dalla CLI. Che tu sia un problem solver o un problem maker, una regola in `TALight` è che lavorare prima in locale è il modo migliore per sperimentare, imparare e sviluppare. Per i problem solver, l'apprendimento attivo è meglio organizzato come processo a più fasi. Inoltre, lavorare in locale porta ad una comprensione più concreta e favorisce le tue attitudini e abilità sperimentali che è uno degli obiettivi principali di `TALight`.
 
 </details>
 
+<details><summary>dal punto di vista del problem maker</summary>
 
-In this second tutorial you learn how to activate the `rtald` server on your local machine so that it will serve your requests for TALight problems sitting on your local machine. How to send these requests from your local `rtal` client to get them served by the server will differ only in a small detail from what seen in the first tutorial, hence this will be covered quite shortly to avoid undue redundancies. Rather, we will later concentrate on exploring the new possibilities and provide you general advice.
+Innanzitutto, dovresti leggere anche le voci espandibili specificamente indirizzate al problem solver, come quella sopra.
 
-## Three prerequisites
+Un problem maker cercherà di accedere ai servizi distribuiti da Internet solo per test finali o occasionali e anche per ottenere una migliore prospettiva dei problem solver.
+Infatti, sviluppare e sperimentare è più conveniente in locale, dove qualsiasi comportamento può essere osservato e affrontato in modo più diretto.
 
-1. a `bash` CLI and both `rtal` and `rtald` installed on your machine
+Tuttavia, dovresti mantenere una doppia prospettiva nella tua mente.
 
-2. the problems you intend to experiment with should be present in your local file system. These problem folders should include the source codes of the service servers prepared by the problem maker that implemented these problems. All the problems of this tutorial are fully public and, actually, you already have them cloned in their entirety on your machine with this repo.
+Da un lato, non c'è dubbio che resterai sul tuo server `rtald` in locale per assisterti nella fase di sviluppo e test.
+Attiverai `rtald` per un servizio presente in cloud da un tuo server solo per motivi di distribuzione; e solo se hai la disponibilità di avere tale server. Infatti, che tu scelga o meno una tale distribuzione dei tuoi problemi da Internet, avrai sempre l'opzione principale per rendere disponibili le fonti dei tuoi problemi (in tutto o in parte) ad un gruppo di utenti ristretto oppure a chiunque. Il metodo suggerito è quello di usare un repository `git`. Questo darà maggior valore ai tuoi problemi e aprirà possibilità a collaborazioni. L'utilizzo di entrambe le modalità potrebbe facilmente essere l'opzione migliore.
 
-3. make sure your default `python` is `python3`
+Dall'altro lato, nonostante potrebbe essere utile e didatticamente gratificante consentire e promuovere gli studenti per un uso più maturo e indipendente dei problemi TALight, dovresti comunque prestare attenzione a progettare le cose in modo tale che i tuoi problemi possano essere utilizzati anche dagli studenti, che per un motivo o per l'altro possono accedervi solo tramite un servizio Internet. Ciò può ampliare in modo significativo il pubblico per i tuoi problemi, e consentire un accesso molto più accattivante e inclusivo ad essi attraverso interfacce grafiche. Anche a seconda del pubblico di destinazione, c'è molto spazio per muoverti in questa direzione pur rimanendo responsabile di non scambiare il classico metodo per il cambiamento. E mentre ti consigliamo di guardare prima al tuo pubblico previsto, c'è anche un valore nella progettazione di problemi che potrebbero raccogliere un interesse più ampio.
 
+</details>
 
-A fourth prerequiste would be to have your terminal with the bash CLI conveniently set up as explained in previous sections of this Wiki. In particular, it will soon prove helpful that you know how to split it up in resizable panels. Also, it will be handy if the prompt explicits relevant informations like the current time with fine precision.
+In questo secondo tutorial imparerai come attivare il server `rtald` sulla tua macchina locale, in modo che possa servire le tue richieste per problemi  TALight che si trovano sulla tua macchina locale. Il modo in cui inviare queste richieste dal client `rtal` locale per farle processare dal server differirà solo in un piccolo dettaglio rispetto a quello che abbiamo visto nel primo tutorial, quindi questo sarà trattato in maniera breve per evitare ridondanze. Piuttosto, ci concentreremo maggiormente all'esplorazione delle nuove possibilità e forniremo consigli generali.
 
-We now go through the why and how for these prerquisites. If you already have them in place then you can skip this preparatory part.
+## Tre prerequisiti
 
-#### prerequisite 1. if you got to this section of the Wiki then `rtal` and `rtald` are already both installed on your machine, and you have a `bash` CLI. However, further customizations of your CLI interface might be beneficial. Here we propose some of them.
+1. una CLI `bash`, e sia `rtal` che `rtald` installati sulla tua macchina
 
-<details><summary><b>How to customize your prompt</b></summary>
-The point is and should remain: we want to customize the prompt with the aim to make it more useful, not to make it fancier (and impress our girlfriends, right boys?).   
+2. i problemi che intendi sperimentare dovrebbero essere presenti nel tuo file system locale. Queste cartelle contenenti i problemi dovrebbero includere i codici sorgente dei servizi del server preparati dal problem maker. Tutti i problemi di questo tutorial sono completamente pubblici e, in realtà, li hai già clonati nella loro interezza sulla tua macchina grazie a questo repository.
 
-Currently, the best way to get a great prompt is to install the [starship prompt util](https://starship.rs/). It is highly robust and lightspeed (written in Rust) which is surprising considered the high amount of information it manages to convey to you.  
+3. assicurati che il tuo `python` predefinito sia `python3`
 
-The starship prompt is [highly costumizable](https://starship.rs/config/#prompt). When you do this, it is convenient to also install some Nerd fonts like the Fira Code Nerd Fonts. On Ubuntu this can be done with:
+Un quarto prerequisito sarebbe quello di avere il tuo terminale con la bash CLI opportunamente configurato come spiegato nelle sezioni precedenti di questa Wiki. In particolare, sarà presto utile sapere come suddividerlo in pannelli ridimensionabili. Inoltre, sarà utile se il prompt mostra informazioni rilevanti come l'ora corrente con precisione.
+
+Ora esaminiamo il perché e il come per questi prerequisiti. Se li hai già a posto, puoi saltare questa parte preparatoria.
+
+#### prerequisito 1: se sei arrivato a questa sezione della Wiki allora `rtal` e `rtald` sono già entrambi installati sulla tua macchina e hai una CLI `bash`. Tuttavia, potrebbero essere utili ulteriori personalizzazioni dell'interfaccia CLI. Qui ne proponiamo alcune.
+
+<details><summary><b>Come personalizzare il tuo prompt?</b></summary>
+Il punto è e dovrebbe rimanere: vogliamo personalizzare il prompt con l'obiettivo di renderlo più utile, non di renderlo più fantasioso (e impressionare le nostre amiche, vero ragazzi?).
+
+Attualmente, il modo migliore per ottenere un ottimo prompt è installare [starship prompt util](https://starship.rs/). È altamente robusto e veloce (scritto in Rust).
+
+Il prompt starship è [altamente personalizzabile](https://starship.rs/config/#prompt). Quando lo fai, è conveniente installare anche alcuni font Nerd come i font Fira Code Nerd. Su Ubuntu questo può essere fatto con:
 
 <code>
 sudo apt-get install -y fonts-firacode
 </code>
 
-The configuration of `starship` is writtn in a `.toml` file usually named `starship.toml`) and placed in the ~/.config folder. 
-In the `starship` folder of this repo we offer two possible versions for this file that could be convenient to assume when collaborating on TALight problems (uniform environments facilitate cross assistance).
-Use the file `starship-no-nerd-fonts.toml` if you have installed some Nerd Fonts, or `starship-no-nerd-fonts.toml` otherwise.
+La configurazione di `starship` è scritta in un file `.toml` solitamente chiamato `starship.toml`) e collocato nella cartella ~/.config.
+Nella cartella `starship` di questo repository offriamo due possibili versioni per questo file, che potrebbe essere utile assumere quando si collabora su problemi TALight.
+Usa il file `starship-no-nerd-fonts.toml` se hai installato alcuni font Nerd, o `starship-no-nerd-fonts.toml` altrimenti.
 
-The old way to customize the prompt appearence was to work on the `PROMPT` environment variable (some instructions are given below but we suggest using `starship` instead). 
+Il vecchio modo per personalizzare l'aspetto del prompt era di lavorare sulla variabile d'ambiente `PROMPT` (alcune istruzioni sono fornite di seguito, ma suggeriamo di usare `starship`).
 
-A minimal useful prompt should show the path and time (and do not forget the environment you are operating into when you activate environments). We suggest you to perform this customization now. Follow [these instructions](https://starship.rs/config/#prompt) on how to do it via starship.
+Un prompt utile dovrebbe mostrare il percorso e l'ora (e non dimenticare l'ambiente in cui stai operando). Ti consigliamo di eseguire questa personalizzazione ora. Segui [queste istruzioni](https://starship.rs/config/#prompt) su come farlo tramite starship.
 
-<details><summary><b>The old way (before starship)</b></summary>
 
- We need to open and modify the file `./bashrc` hence we use the command:   
+<details><summary><b>Alla vecchia maniera (prima di starship)</b></summary>
+
+Dobbiamo aprire e modificare il file `./bashrc`, quindi usiamo il comando:
  <code>
  vi ./baschrc
  </code>
  
- Will appear a file like this:  
+ Apparirà un file come questo:  
  
 ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/bashrc.png)  
  
- so we press i and add the line:   
+ quindi premiamo 'i' e aggiungiamo la riga:   
  ```export PS1=" your_customization $"``` 
- where your_customization is a combination, as you prefer, of :   
+ dove your_customization è una combinazione, a tuo piacimento, di:   
 
 *   `\ d` date
 *   `\ t` time
@@ -97,158 +96,157 @@ A minimal useful prompt should show the path and time (and do not forget the env
 *   `\ W `current directory
 *   `\ w` directory and complete path
  
-after your choice and the addition of the line press and digit:  
+dopo aver scelto e aggiunto la riga, premere e digitare:  
 
  1. `esc`  
- 2. `:w` and enter: this allows us to save what we wrote   
- 3. `:q` and enter: that allows us to exit  
- to show the new prompt we use source `~/.bashrc`
-   
+ 2. `:w` e invio: questo ci permette di salvare ciò che abbiamo scritto   
+ 3. `:q` e invio: questo ci permette di uscire  
+ per mostrare il nuovo prompt usiamo `source ~/.bashrc`
  
- Some examples:
  
- * <code>export PS1="\d \h \u@\W $"</code>the prompt dispalys date, host ,username and the current directory in this way:   
+ Qualche esempio:
+
+ 
+ * <code>export PS1="\d \h \u@\W $"</code> il prompt visualizza la data, l'host, il nome utente e la directory corrente in questo modo:   
 ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example1.png)
- *   <code>export PS1="\t\u@\w $"</code> the prompt dispalys time, username and complete path in this way:  
+ *   <code>export PS1="\t\u@\w $"</code> il prompt visualizza ora, nome utente e percorso completo in questo modo:  
    ![image](https://raw.githubusercontent.com/wiki/romeorizzi/TALight/figs/example2.png)
 
 </details>
 </details>
 
-#### prerequisite 2. the best way to have the problem sources in your local file system is to have cloned this repo. If you are here, we assume you have already done this.
+#### prerequisito 2: il modo migliore per avere i file del problema nel file system locale è aver clonato questo repository. Se sei qui, supponiamo che tu l'abbia già fatto.
 
-#### prerequisite 3. make sure your default `python` is `python3`
+#### prerequisite 3: assicurati che il tuo `python` predefinito sia `python3`
 
-To verify that `python3` is the default python on your local machine issue:
+Per verificare che `python3` sia il python predefinito sul tuo computer locale:
 ```bash
 python --version
 ```
-In case it is not, then it is time that you make `python3` the default. If you are on Ubuntu, this can be achieved with:
+In caso contrario, è il momento di impostare `python3` come python predefinito. Se sei su Ubuntu, questo può essere ottenuto con il seguente comando:
 
 ```bash
 sudo apt install python-is-python3 
 ```
 
-If you are on Mac, then follow [these instructions](https://dev.to/malwarebo/how-to-set-python3-as-a-default-python-version-on-mac-4jjf) in order to set python3 as the default python version on MacOS. In short, if you already have `python3` installed but the default version has remained `python2`, then create the symlink with `ln -s -f your_python3_path /usr/local/bin/python`.  
+Se sei su Mac, segui [queste istruzioni](https://dev.to/malwarebo/how-to-set-python3-as-a-default-python-version-on-mac-4jjf) per impostare python3 come versione predefinita di python su MacOS. In breve, se hai già installato `python3`, ma la versione predefinita è rimasta `python2`, crea il collegamento simbolico con `ln -s -f your_python3_path /usr/local/bin/python`.
 
-If you are on Windows, then follow [these instructions](https://wittysparks.com/ways-to-make-python3-default-in-windows-os/).
-
-
-#### Why the third requirement concerning `python`
-
-TALight is language agnostic. In particular, the problem solver can code his solutions and bots in the language he prefers.
-Also the problem maker can freely choose the language he prefers to work with and implement his problems into, but, whenever he will use `python`, that will actually be `python3` since this is the current standard for `python`, with `python2` that is gradually becoming obsolete and getting abandoned.  
+Se sei su Windows, segui [queste istruzioni](https://wittysparks.com/ways-to-make-python3-default-in-windows-os/).
 
 
-At present, python might be the most convenient language for coding the service servers. The reasons for this are the following:
+#### Perché il terzo requisito relativo a `python`
 
-1. python is an high level language very suitable for fast prototyping. As such, it gives high proficiency while its main drawbacks do not seem to have any serious impact at least as for now;
-
-2. all problems we have developed for this tutorial had their first implementation in python, and this is also true for the libraries we have developed and organized, which might be of use from other problems. When developing a new problem one tends to borrow code and structure from those already available. 
-
-When through the `rtal` client you ask the `rtal` server to run a problem service, all three sitting on your machine, and this service is a program that whas written in `python3`, then it is essential that `python3` is the current version of `python` also on your machine.
+TALight è indipendente dal linguaggio. In particolare, il problem solver può codificare le sue soluzioni e i suoi bot nel linguaggio che preferisce.
+Anche il problem maker può scegliere liberamente il linguaggio con cui preferisce lavorare e implementare i suoi problemi, ma, ogni volta che userà `python`, quello sarà effettivamente `python3`, poiché questo è lo standard attuale per `python`; con `python2` che sta gradualmente diventando obsoleto.
 
 
-## Starting the TALight daemon
+Al momento, python potrebbe essere il linguaggio più conveniente per scrivere i servizi dei server. Le ragioni di ciò sono le seguenti:
 
-To operate with problems you have on your local machine, you first activate the TALight daemon `rtald` on your machine so that it will later serve the `rtal` client requests coming from your machine. When starting the daemon, it is a good idea to first turn on logging, by setting the environment variable RUST_LOG=info.
+1. python è un linguaggio ad alto livello, molto adatto alla prototipazione veloce. In quanto tale, offre un'elevata competenza mentre i suoi principali inconvenienti non sembrano avere un impatto reale;
 
-#### How to correctly set the environment variable `RUST_LOG=info`
+2. tutti i problemi che abbiamo sviluppato per questo tutorial hanno avuto la loro prima implementazione in python, e questo vale anche per le librerie che abbiamo sviluppato e organizzato, che potrebbero essere utili per altri problemi. Quando si sviluppa un nuovo problema si tende a prendere in prestito codice e struttura da quelli già disponibili.
 
-Insert the following command in the terminal from where you intend to launch the daemon `rtald` and monitor its interactions and working: 
+Quando attraverso il client `rtal` chiedi al server `rtald` di eseguire un servizio di un problema, tutti e tre presenti sulla tua macchina, e questo servizio è un programma che è stato scritto in `python3`, allora è essenziale che `python3` sia la versione impostata di `python` anche sulla tua macchina.
+
+
+## Avvio del demone TALight
+
+Per lavorare con problemi che hai sulla tua macchina locale, devi prima attivare il demone TALight `rtald` in modo che, in seguito, processerà le richieste del client `rtal` provenienti dalla tua macchina. Quando si avvia il demone, è una buona regola attivare prima la registrazione, impostando la variabile d'ambiente RUST_LOG=info.
+
+#### Come impostare correttamente la variabile d'ambiente `RUST_LOG=info`
+
+Inserisci il seguente comando nel terminale dal quale intendi avviare il demone `rtald` e monitorarne le interazioni e il funzionamento:
 ```bash
 export RUST_LOG=info
 ```
 
-The sorted list of possible options here is: info, debug, trace. 
+L'elenco ordinato delle possibili opzioni qui è: info, debug, trace.
 
-You can check that the environment variable is set with:  
+Puoi verificare che la variabile d'ambiente sia impostata con:
 ```bash
 echo $RUST_LOG
 ```
-If it is correctly set then you get the string "info" in the following line, otherwise you get an empty line if the variable is not set. 
+Se è impostato correttamente, ottieni la stringa "info" nella riga successiva, altrimenti, se la variabile non è impostata ottieni una riga vuota.
 
-The simplest and most effective way to unset all environment variables set up for the current terminal after its instantiation? Just close the terminal and open another one. But usually there will be no need for a refresh.
+Il modo più semplice ed efficace per annullare il settaggio di tutte le variabili d'ambiente impostate per il terminale attuale dopo la sua istanziazione? Basta chiudere il terminale e aprirne un altro. Ma di solito non ci sarà bisogno di un aggiornamento.
 
-The above commands work on any standard shell like `bash`, `zsh`, `sh` or `tcsh`). They work also on Windows since we assume you operate from the Git Bash terminal you have installed together with `git` (see the installation section of this Wiki).
+I comandi precedenti funzionano su qualsiasi shell standard come `bash`, `zsh`, `sh` o `tcsh`). Funzionano anche su Windows poiché supponiamo che tu operi dal terminale Git Bash che hai installato insieme a `git` (vedi la sezione installazione di questa Wiki).
 
-#### The directory containing the TALight problems
+#### La directory contenente i problemi di TALight
 
-When you activate the `rtald` daemon you must specify the directory containing the `TALight` problems it should serve to the client's calls. It is assumed that this directory is located on your local file system and each problem is a direct subdirectory of it.
-In the case of the problems comprising this tutorial they are placed in the `~/TALight/example_problems/tutorial` directory. Therefore, if you want to experiment with these (which is the plan of this tutorial) you activate the `TALight` daemon with the following command from a terminal where the `RUST_LOG` environment variable has been set as above:
+Quando attivi il demone `rtald` devi specificare la directory contenente i problemi `TALight` che dovrebbe servire le chiamate del client. Si presume che questa directory si trovi nel file system locale e che ogni problema sia una sua sottodirectory diretta.
+Nel caso dei problemi che compongono questo tutorial, essi sono collocati nella directory `~/TALight/example_problems/tutorial`. Pertanto, se vuoi sperimentare con questi esempi (che è il piano di questo tutorial) attiva il demone `TALight` con il seguente comando da un terminale in cui la variabile d'ambiente `RUST_LOG` è stata impostata come sopra:
 
 ```bash
 rtald -d ~/TALight/example_problems/tutorial
 ```
 
-If the variable `RUST_LOG` was unset, you can still set it now, and specifically for this execution of `rtald`:
+Se la variabile `RUST_LOG` non è stata impostata, puoi impostarla ora, ed in particolare per questa esecuzione di `rtald`:
 
 ```bash
 RUST_LOG=info rtald -d ~/TALight/example_problems/tutorial
 ```
-This second variant works only for the `bash` but has the advantage that when you stop the daemon (to stop the running daemon you should press `Ctrl-d` in the terminal panel where you launched it. This is also the panel it sends its feedback messages when you require services with the `rtal` client, issuing commands from another panel) then the environment variables for that shell are precisely as before you launched the daemond. This variant will not work for the `zsh` you are given by default if you are on Mac. (You can however launch another shell, like the `bash`, from the `zsh`. Just enter the command `bash` and, after this, the `bash` is operating on that terminal. At this point the second option is available also for you, on that terminal.)
+Questa seconda variante funziona solo per `bash` ma ha il vantaggio che quando fermi il demone (per fermare il demone in esecuzione dovresti premere `Ctrl-d` nel pannello del terminale dove lo hai lanciato; questo è anche il pannello che invia i suoi messaggi di feedback quando si richiedono servizi con il client `rtal`, emettendo comandi da un altro pannello) allora le variabili d'ambiente per quella shell sono esattamente come prima del lancio del demone. Questa variante non funzionerà per il `zsh` che ti viene fornito di default se sei su Mac. (Puoi comunque lanciare un'altra shell, come la `bash`, dalla `zsh`. Basta inserire il comando `bash` e, dopo questo, la `bash` è operativa su quel terminale. A questo punto è disponibile la seconda opzione anche per te, su quel terminale.)
 
-The `rtald` daemon is now active and ready to serve requests concerning the problems present in the directory `~/TALight/example_problems/tutorial`.
-The terminal where you issued its activation will now be the place where the server `rtald` updates you about the requests of service it receives and what is going on with them. If `RUST_LOG` was not set, then you will only get the error messages of the problem service server (the one called when you issued a request through the `rtal` client), if it crashes or malfunctions, but if the environment variable was set you will receive further useful feedback that can help you out in debugging, expecially if you are a problem maker. 
+Il demone `rtald` è ora attivo e pronto a servire le richieste relative ai problemi presenti nella directory `~/TALight/example_problems/tutorial`.
+Il terminale in cui hai rilasciato la sua attivazione sarà ora il luogo in cui il server `rtald` ti aggiorna sulle richieste di servizio che riceve e su cosa sta succedendo con loro. Se `RUST_LOG` non è stato impostato, riceverai solo i messaggi di errore dal servizio del server (quello chiamato quando hai inviato una richiesta tramite il client `rtal`), se si blocca o non funziona correttamente, ma se la variabile è stata impostata riceverai ulteriori utili feedback che possono aiutarti nel debugging, specialmente se sei un problem maker.
 
-The help page of the `rtald` command lists its optional parameters that allow you to expose the service in the wide rather than just in local.
-Still, when creating and experimenting, you will launch `rtald` as above and operate with no need for an internet connection. Only at deploy time (and if the intended use asks for it) you will expose services for your problems to requests coming from the outside.
-One way to stop the daemon is to `Ctrl-C` when the focus is on this terminal.
+La pagina di help del comando `rtald` elenca i suoi parametri facoltativi che consentono di esporre il servizio.
+Tuttavia, durante la creazione e la sperimentazione, avvierai `rtald` come sopra e opererai senza bisogno di una connessione Internet. Solo al momento della distribuzione (e se l'uso previsto lo richiede) esporrai i servizi per i tuoi problemi a richieste provenienti dall'esterno.
+Un modo per fermare il demone è usare `Ctrl-C` quando il focus è su quel terminale.
 
-#### How to move within the terminal
+#### Come muoversi all'interno del terminal
 
-Anyhow, now that the `rtald` daemon is active and ready to serve our requests for a collection of problems, we are going to access the services available for these problems through the `rtal` client.  
+Ora che il demone `rtald` è attivo e pronto a soddisfare le nostre richieste per una raccolta di problemi, accederemo ai servizi disponibili per questi problemi tramite il client `rtal`.
  
-Since the previous terminal is now the downstream channel of the daemon you have activated, in order to enjoy and explore the services it gives you access to, you need to open another terminal. Better yet, rather than opening another terminal, I actually suggest you to vertically split the terminal into two, let the left panel to the visualization of this logging, and issue the `rtal` client commands in the right panel so that you will keep constantly aware of the interactions between the two (expecially useful for the problem maker).
+Poiché il terminale precedente è ora il canale a valle del demone che hai attivato, per usufruire ed esplorare i servizi a cui ti dà accesso, devi aprire un altro terminale. Meglio ancora, piuttosto che aprire un altro terminale, in realtà ti suggerisco di dividere verticalmente il terminale in due, lasciare che il pannello di sinistra alla visualizzazione ed inserire i comandi client `rtal` nel pannello di destra in modo da essere costantemente aggiornato sulle interazioni tra i due (particolarmente utile per il problem maker).
 
-If you do not know how to split a terminal in resizable panels then we redirect you back to the installation instructions where a whole step of that tutorial was dedicated to this issue (the last step with ConEmu in the case of Windows, and the very first step if you are on a Unix-based system).
+Se non sai come dividere un terminale in pannelli ridimensionabili, ti reindirizziamo alle istruzioni di installazione in cui un intero passaggio di quel tutorial è stato dedicato a questo problema (l'ultimo passaggio con ConEmu nel caso di Windows e il primissimo passo se sei su un sistema basato su Unix).
 
+## Richiedere i servizi con il client `rtal`
 
-## Requesting the services with the `rtal` client
-
-First, to list the problems available, and thus check that both the client and the server are working, try the following command that provides general help on the `rtal` command and its subcommands:
+Innanzitutto, per elencare i problemi disponibili, e quindi verificare che sia il client che il server stiano funzionando, prova il seguente comando che fornisce un help generale sul comando `rtal` e sui suoi sottocomandi:
 
 ```bash 
 rtal help
 ```
 
-From the visualized help page you might learn that the option `--server`, or just `-s` in short, allows you to specify the URL of the server to which the `rtal` client is sending the request. Notice that in Section [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server) we used the very same `help` subcommand as above, but in the longer form:
+Dalla pagina di aiuto visualizzata puoi intuire che l'opzione `--server`, o `-s` in breve, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Nota che nella sezione [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) abbiamo usato lo stesso sottocomando `help` di cui sopra, ma nella forma più lunga:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial help
 ```
-What is the difference? When you specified the URL of the server then your request travelled through the internet and the help page was sent back to you from `wss://talight.tk/tutorial`. When omitting the specification of the URL then the request was addressed to the `rtald` server launched in local as explained more above. If your terminal is conveniently split in two panels as suggested, and if the environment variable `RUST_LOG` has been set to `info` as previously explained, then you may have noticed that your `rtald` daemon in local has printed some logs on its panel in the terminal. This same panel will display every log from the `rtald` running in local but also every error message printed by the program written by the problem maker for implementing the requested problem service. In this way, you can monitor at your will what happens on both sides of the wall. This gives you full control on the ongoing process, which is the reason why working with a local `rtal` server is the default option for the problm maker but also quite advisable for a problem solver that wants to expand his understanding and get full control on what is going on. 
+Qual è la differenza? Quando hai specificato l'URL del server, la tua richiesta ha viaggiato attraverso Internet e la pagina di help ti è stata inviata da `wss://talight.tk/tutorial`. Quando si omette il parametro dell'URL, la richiesta viene indirizzata al server `rtald` lanciato in locale come spiegato più sopra. Se il tuo terminale è diviso in due pannelli come suggerito, e se la variabile d'ambiente `RUST_LOG` è stata impostata su `info` (come spiegato in precedenza), dovresti aver notato che il tuo demone `rtald` in locale ha stampato alcuni log sul suo pannello del terminale. Questo stesso pannello visualizzerà ogni log di `rtald` in esecuzione in locale ma anche ogni messaggio di errore stampato dal programma scritto dal problem solver per implementare il servizio del problema richiesto. In questo modo potrai monitorare a tuo piacimento cosa succede su entrambi i lati. Questo ti dà il pieno controllo sul processo in atto, motivo per cui lavorare con un server `rtal` locale è l'opzione predefinita per il problem maker, ma è anche abbastanza consigliabile per un problem solver che vuole espandere la sua comprensione ed ottenere il pieno controllo di cosa sta succedendo.
 
-From here, this central and main section of this tutorial would just replicate the same steps as in Section [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server), with the only difference to dro the `-s wss://talight.tk/tutorial` substring from every command that we propose you to issue and try out.
+Da qui in avanti, questa sezione centrale e principale di questo tutorial replicherà semplicemente gli stessi passaggi della sezione [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server), con l'unica differenza che consiste nell'eliminare la sottostringa `-s wss://talight.tk/tutorial` da ogni comando che ti proponiamo di digitare ed eseguire.
 
-We omit replicating that central part on the use of the `rtal` client here in this page, since it is better to avoid any dull redundance.
-We hope you agree with this choice and are happy to be redirected to Section [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server) for this central purpose of the tutorial.
-
-## New possibilities
-
-When the `rtald` server runs in local and serves problems on your local file system then you can play on both sides of the wall.
-Let's start with just getting some extra customization.
-
-You can change the default values of the parameters of a problem by editing the `meta.yaml` file in the directory of the problem. For example, try changing the default value for the `lang` parameter as specifyied in the `meta.yaml` file.
-Not all parameters that `rtal` sends to the daemon to adapt the behavior of the services are specified in the `meta.yaml`.
-For example, for all problems you can ask that the feedback is sent to you in black and white even when `rtal` detects that your `tty` supports the use of the colors. You can enforce the suppressing of the colors in any case with the `-no-color` flag (`-n` is its short form). You get to know about these service-agnostic flags and parameters by issuing `rtal connect --help`.
+Evitiamo di replicare la parte centrale sull'uso del client `rtal` qui in questa pagina, per evitare qualsiasi noiosa ridondanza.
+Ci auguriamo che tu sia d'accordo con questa scelta e tu sia felice di essere reindirizzato alla sezione [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) per questa parte centrale del tutorial.
 
 
+## Nuove possibilità
+
+Quando il server `rtald` viene eseguito in locale e risolve problemi sul tuo file system locale, puoi giocare su entrambi i lati del "muro".
+Iniziamo con l'ottenere solo qualche personalizzazione extra.
+
+È possibile modificare i valori di default dei parametri di un problema, modificando il file `meta.yaml` nella directory del problema. Ad esempio, prova a cambiare il valore predefinito per il parametro `lang` come specificato nel file `meta.yaml`.
+Non tutti i parametri che `rtal` invia al demone per adattare il comportamento dei servizi sono specificati nel `meta.yaml`.
+Ad esempio, per tutti i problemi puoi chiedere che il feedback ti venga inviato in bianco e nero anche quando `rtal` rileva che il tuo `tty` supporta l'uso dei colori. In ogni caso, puoi imporre la soppressione dei colori con il flag `-no-color` (`-n` è la sua forma abbreviata). Puoi conoscere questi flag e parametri indipendenti dal servizio digitando `rtal connect --help`.
 
 
 ***
 
-### Directions:
+### Indice:
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
-* [TALight - Wiki Home](https://github.com/romeorizzi/TALight/wiki/EN_Home)
-* [What is TALight - General Introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-General-Introduction)
-* [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser)
-* [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
-  * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
-  * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
-* [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
-  * [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server)
-  * [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server)
-  * [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)
+* [TALight - Wiki Presentazione](https://github.com/romeorizzi/TALight/wiki/IT_Home)
+* [Cos'è TALight - Introduzione Generale](https://github.com/romeorizzi/TALight/wiki/IT_TALight-General-Introduction)
+* [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser)
+* [Installazione TALight](https://github.com/romeorizzi/TALight/wiki/IT_TALight-Installation)
+  * [Installazione su Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Unix-Based)
+  * [Installazione su Windows](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Windows)
+* [Come usare TALight](https://github.com/romeorizzi/TALight/wiki/IT_How-to-use-TALight)
+  * [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
+  * [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
+  * [Tutorial per Problem Maker](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Maker-Tutorial)
   
