@@ -1,7 +1,7 @@
 #### Guida Utente - Problem Solver TUTORIAL 2:
 # COME USARE TALIGHT CON IL CLIENT E CON IL SERVER IN ESECUZIONE IN LOCALE
 
-Questo secondo tutorial su come usare TALight presuppone che tu abbia un'installazione completa di TALight sulla tua macchina. Se disponi solo dell'installazione parziale, puoi accedere come problem solver ai servizi per quei problemi di TALight che vengono distribuiti in Internet. Questo può essere fatto come mostrato nel [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) oppure, se per qualche motivo non vuoi o non puoi installare nulla sulla tua macchina, allora puoi adottare le soluzioni proposte nella sezione [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser) presente in questa Wiki.
+Questo secondo tutorial su come usare TALight presuppone che tu abbia un'installazione completa di TALight sulla tua macchina. Se disponi solo dell'installazione parziale, puoi accedere come problem solver ai servizi per quei problemi di TALight che vengono distribuiti in Internet. Questo può essere fatto come mostrato nel [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) oppure, se per qualche motivo non vuoi o non puoi installare nulla sulla tua macchina, allora puoi adottare le soluzioni proposte nella sezione [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser) presente in questa Wiki.
 
 Questo secondo tutorial ti dà la possibilità di giocare con un problema che non è distribuito da un server web in internet a cui hai accesso, ti permette di lavorarci anche quando sei disconnesso e ti consente anche di avere un'interazione più diretta con i servizi dei problemi, avendo maggiore libertà e controllo. Questa modalità più evoluta è necessaria per il problem maker, ma può essere utile anche al problem solver e, a seconda di vari fattori, può essere la più consigliata anche a quest'utlimo.
 
@@ -211,17 +211,17 @@ Innanzitutto, per elencare i problemi disponibili, e quindi verificare che sia i
 rtal help
 ```
 
-Dalla pagina di aiuto visualizzata puoi intuire che l'opzione `--server`, o `-s` in breve, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Nota che nella sezione [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) abbiamo usato lo stesso sottocomando `help` di cui sopra, ma nella forma più lunga:
+Dalla pagina di aiuto visualizzata puoi intuire che l'opzione `--server`, o `-s` in breve, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Nota che nella sezione [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) abbiamo usato lo stesso sottocomando `help` di cui sopra, ma nella forma più lunga:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial help
 ```
 Qual è la differenza? Quando hai specificato l'URL del server, la tua richiesta ha viaggiato attraverso Internet e la pagina di help ti è stata inviata da `wss://talight.tk/tutorial`. Quando si omette il parametro dell'URL, la richiesta viene indirizzata al server `rtald` lanciato in locale come spiegato più sopra. Se il tuo terminale è diviso in due pannelli come suggerito, e se la variabile d'ambiente `RUST_LOG` è stata impostata su `info` (come spiegato in precedenza), dovresti aver notato che il tuo demone `rtald` in locale ha stampato alcuni log sul suo pannello del terminale. Questo stesso pannello visualizzerà ogni log di `rtald` in esecuzione in locale ma anche ogni messaggio di errore stampato dal programma scritto dal problem solver per implementare il servizio del problema richiesto. In questo modo potrai monitorare a tuo piacimento cosa succede su entrambi i lati. Questo ti dà il pieno controllo sul processo in atto, motivo per cui lavorare con un server `rtal` locale è l'opzione predefinita per il problem maker, ma è anche abbastanza consigliabile per un problem solver che vuole espandere la sua comprensione ed ottenere il pieno controllo di cosa sta succedendo.
 
-Da qui in avanti, questa sezione centrale e principale di questo tutorial replicherà semplicemente gli stessi passaggi della sezione [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server), con l'unica differenza che consiste nell'eliminare la sottostringa `-s wss://talight.tk/tutorial` da ogni comando che ti proponiamo di digitare ed eseguire.
+Da qui in avanti, questa sezione centrale e principale di questo tutorial replicherà semplicemente gli stessi passaggi della sezione [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server), con l'unica differenza che consiste nell'eliminare la sottostringa `-s wss://talight.tk/tutorial` da ogni comando che ti proponiamo di digitare ed eseguire.
 
 Evitiamo di replicare la parte centrale sull'uso del client `rtal` qui in questa pagina, per evitare qualsiasi noiosa ridondanza.
-Ci auguriamo che tu sia d'accordo con questa scelta e tu sia felice di essere reindirizzato alla sezione [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) per questa parte centrale del tutorial.
+Ci auguriamo che tu sia d'accordo con questa scelta e tu sia felice di essere reindirizzato alla sezione [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) per questa parte centrale del tutorial.
 
 
 ## Nuove possibilità
@@ -246,7 +246,7 @@ Ad esempio, per tutti i problemi puoi chiedere che il feedback ti venga inviato 
   * [Installazione su Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Unix-Based)
   * [Installazione su Windows](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Windows)
 * [Come usare TALight](https://github.com/romeorizzi/TALight/wiki/IT_How-to-use-TALight)
-  * [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
-  * [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
+  * [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
+  * [Tutorial 2 per Problem Solver - con server locale da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
   * [Tutorial per Problem Maker](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Maker-Tutorial)
   

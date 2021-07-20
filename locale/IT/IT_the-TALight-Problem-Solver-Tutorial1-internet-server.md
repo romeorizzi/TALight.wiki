@@ -44,7 +44,7 @@ Pertanto, l'elenco restituito che contiene i problemi disponibili dipenderà dal
  ERROR rtal > Cannot connect to ws://127.0.0.1:8080/
 ```
 
-Supponiamo che tu abbia lanciato l'intero comando corretto come riportato sopra, o che tu abbia completamente omesso l'opzione `-s` dopo aver lanciato correttamente il demone `rtald` in locale usando l'opzione `-d` per chiedergli di risolvere i problemi del tutorial (come spiegato nella sezione [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server).
+Supponiamo che tu abbia lanciato l'intero comando corretto come riportato sopra, o che tu abbia completamente omesso l'opzione `-s` dopo aver lanciato correttamente il demone `rtald` in locale usando l'opzione `-d` per chiedergli di risolvere i problemi del tutorial (come spiegato nella sezione [Tutorial 2 per Problem Solver - con server locale da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server).
 
 In questo caso, l'elenco restituito dei problemi disponibili dovrebbe contenere, tra i vari, il problema `sum` che andremo ad esplorare in seguito come esempio.
 Con il comando:
@@ -353,6 +353,6 @@ OUTDATED 2: Per disattivare i colori nel feedback (nel caso in cui la tua situaz
   * [Installazione su Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Unix-Based)
   * [Installazione su Windows](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Windows)
 * [Come usare TALight](https://github.com/romeorizzi/TALight/wiki/IT_How-to-use-TALight)
-  * [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
-  * [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
+  * [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
+  * [Tutorial 2 per Problem Solver - con server locale da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
   * [Tutorial per Problem Maker](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Maker-Tutorial)

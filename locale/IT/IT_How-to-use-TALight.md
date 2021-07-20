@@ -24,7 +24,7 @@ La prima cosa fondamentale da capire è il modo in cui il server e il client int
 
 Il server `rtald` è un demone che devi innanzitutto attivare; dopodiché è possibile inviargli le richieste tramite il client `rtal`. Il server offre due principali modalità di attivazione:
 
-1. `rtald` attivato per servire richieste relative a problemi che si trovano sulla tua macchina locale e provenienti dal client locale. In poche parole la comunicazione avviene completamente in locale. Questa modalità è descritta nel [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server).
+1. `rtald` attivato per servire richieste relative a problemi che si trovano sulla tua macchina locale e provenienti dal client locale. In poche parole la comunicazione avviene completamente in locale. Questa modalità è descritta nel [Tutorial 2 per Problem Solver - con server locale da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server).
 
 2. `rtald` attivato da un problem maker o da provider/dispatcher per servire richieste relative a problemi che si trovano sulla tua macchina locale e provenienti da client presenti su altre macchine, ma che arrivano attraverso Internet. In questo caso il tuo demone `rtald` avrà bisogno del bind address e della porta da cui dovrà ascoltare all'esterno e su cui stabilire una connessione con altri demoni `rtald`. Questa modalità è descritta nel [Tutorial per Problem Maker](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Maker-Tutorial).
 
@@ -43,6 +43,6 @@ Nota: TALight suppone che il client `rtal` sia invocato da una POSIX-like shell,
   * [Installazione su Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Unix-Based)
   * [Installazione su Windows](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Windows)
 * [Come usare TALight](https://github.com/romeorizzi/TALight/wiki/IT_How-to-use-TALight)
-  * [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
-  * [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
+  * [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
+  * [Tutorial 2 per Problem Solver - con server locale da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
   * [Tutorial per Problem Maker](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Maker-Tutorial)
