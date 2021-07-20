@@ -1,134 +1,130 @@
-#### User Guide Area - Problem Solver TUTORIAL 1:
-# HOW TO ACCESS FROM A CLI A TALIGHT SERVER IN THE INTERNET
+#### Guida Utente - Problem Solver TUTORIAL 1:
+# COME ACCEDERE DA UNA CLI AL SERVER TALIGHT IN INTERNET
 
-This first tutorial on how to use TALight assumes that you can launch the `rtal` client from a `bash` like Command Line Interpreter (CLI). Here are two ways in which you can meet this requirement:
+Questo primo tutorial su come usare TALight presuppone che tu possa avviare il client `rtal` da una `bash` come Command Line Interpreter (CLI). Ecco due metodi con cui puoi eseguire quest'azione:
 
-1. if you have at least a partial installation of TALight on your machine. See Section [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation) for instructions on how to get such an installation.
-2. if for any reason you do not want or cannot install anything on your machine then the [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser) Section of this Wiki shows how you can get access from your browser to a functioning `bash` CLI environment where the `rtal` client is installed.
+1. se hai almeno l'installazione parziale di TALight sulla tua macchina: vedere la sezione [Installazione TALight](https://github.com/romeorizzi/TALight/wiki/IT_TALight-Installation) per le istruzioni su come ottenere tale installazione.
+2. se per qualche motivo non vuoi o non puoi installare nulla sulla tua macchina: vedere la sezione [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser) in cui viene mostrato come ottenere l'accesso da browser con un ambiente CLI `bash` funzionante in cui è installato il client `rtal`.
 
-
-Either way you can now make use of TALight problems and access their services as a problem solver, as long as they are deployed in the internet and made available to you.
-
-
-## Some commands to prove the available functionalities
-
-**We assume that, in one way or the other ([TALight on browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Browser-replit) or [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)), you now have the terminal and an `rtal` executable properly placed and working as explained above.**
-
-Free exploration is the intended approach within TALight, but, just to give you a first start with this, here are a few examples of commands one could issue to explore what services are offered by the tutorial problems collection hosted at `wss://talight.tk/tutorial`.
+In entrambi i casi, ora puoi utilizzare i problemi di TALight e accedere ai loro servizi come problem solver, purché questi siano distribuiti in Internet e resi disponibili.
 
 
-From here, try out the following actions.
+## Alcuni comandi per provare le funzionalità disponibili
 
-To get general help on the `rtal` command and its subcommands:
+**Assumiamo che, in un modo o nell'altro ([TALight da browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-Browser-replit) o [Installazione TALight](https://github.com/romeorizzi/TALight/wiki/IT_TALight-Installation)), ora hai il terminale e un eseguibile `rtal` posizionati correttamente e funzionanti come spiegato nelle guide precedenti.**
+
+L'approccio previsto all'interno di TALight è l'esplorazione libera, ma, solo per darti un aiuto iniziale, ecco alcuni esempi di comandi che è possibile eseguire per esplorare quali servizi sono offerti dalla raccolta di problemi ospitata su `wss://talight .tk/tutorial`.
+
+Da qui, prova i seguenti comandi.
+
+Per avere un aiuto generale sul comando `rtal` e sui suoi sottocomandi:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial help
 ```
 
-From the visualized help page you might learn that the option `--server`, or just `-s` in short, allows you to specify the URL of the server to which the `rtal` client is sending the request. Therefore, your request has travelled through the internet and the help page has been served to you from `wss://talight.tk/tutorial`. 
+Dalla pagina di aiuto visualizzata puoi imparare che l'opzione `--server`, o in breve `-s`, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Pertanto, la tua richiesta ha navigato attraverso Internet e la pagina di aiuto ti è stata fornita da `wss://talight.tk/tutorial`.
 
-To get more specific help on an `rtal` subcommand:
+Per avere un aiuto più specifico su un sottocomando `rtal`:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial help list
 ```
 
-Therefore, to see the whole list of problems currently available on our tutorial collection as deployed from `wss://talight.tk/tutorial`, use the `list` subcommand of the `rtal command` without imposing any filter:
+Pertanto, per vedere l'intero elenco di problemi attualmente disponibili nella nostra raccolta di tutorial come distribuito da `wss://talight.tk/tutorial`, è necessario utilizzare il sottocomando `list` del `comando rtal` senza imporre nessun filtro:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list
 ```
 
-Different problem collections may comprise and offer completely different sets of problems.
-Therefore, the returned list of the available problems will depend on the URL you have specified after the `-s` option. This option is explaind when you run `rtal --help`. If you entirely omit this option then the `rtal` client will try to send your request to an `rtald` daemon running in local. If no such daemon is running on your local machine then you get
+Diverse raccolte di problemi possono offrire insiemi di problemi completamente diversi.
+Pertanto, l'elenco restituito che contiene i problemi disponibili dipenderà dall'URL specificato dopo l'opzione `-s`. Questa opzione è spiegata quando si esegue `rtal --help`. Se ometti completamente questa opzione, il client `rtal` proverà a inviare la tua richiesta a un demone `rtald` in esecuzione sul tuo pc in locale. Se nessun demone di questo tipo è in esecuzione sul tuo computer locale, allora otterrai un errore di questo tipo:
 
 ```bash
  ERROR rtal > Cannot connect to ws://127.0.0.1:8080/
 ```
 
-We assume you launched the whole command above, or you entirely omitted the `-s` option but launched the command after properly launching the `rtald` daemon in local using the `-d` option to ask it to serve the problems of the tutorial (as explained in Section [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server).  
+Supponiamo che tu abbia lanciato l'intero comando corretto come riportato sopra, o che tu abbia completamente omesso l'opzione `-s` dopo aver lanciato correttamente il demone `rtald` in locale usando l'opzione `-d` per chiedergli di risolvere i problemi del tutorial (come spiegato nella sezione [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server).
 
-In this case, the returned list of the available problems should contain, among many others, the example problem `sum` that we are going to explore next.
-With:
+In questo caso, l'elenco restituito dei problemi disponibili dovrebbe contenere, tra i vari, il problema `sum` che andremo ad esplorare in seguito come esempio.
+Con il comando:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial get sum
 ```
 
-you invoke the `get` subcommand to download the `.tar` file `sum.tar`. This file is the archive of the public folder of problem `sum` on the `wss://talight.tk` server. Once you untar this folder, you find into it the statement of the problem `sum` and all other material relating to the problem (explanations, videos, links, ...) that the problem maker has collected and decided to make public (i.e., accessible to you through this simple mechanism). The folder `public` may be a rich tree of directories, and the whole tree, together with any material that is symlinked from within the tree (even if the material il placed outside) will then end up in the archive downoladed by the problem solver.
+invoca il sottocomando `get` per scaricare il file `.tar`: `sum.tar`. Questo file è l'archivio della cartella pubblica del problema `sum` presente sul server `wss://talight.tk`. Una volta scompattata questa cartella, al suo interno si può trovare l'enunciato del problema `sum` e tutto il materiale relativo ad esso (spiegazioni, video, link, ...) che il problem maker ha raccolto e ha deciso di rendere pubblico (ovvero accessibile a te grazie a questo semplice meccanismo). La cartella `public` può essere un ricco albero di directory, e l'intero albero, insieme a qualsiasi materiale che è collegato simbolicamente all'interno dell'albero (anche se il materiale è posizionato all'esterno) finirà poi nell'archivio scaricato dal problem solver.
 
-<details><summary><b>How to untar an archive</b></summary>  
+<details><summary><b>Come decomprimere un archivio</b></summary>  
 
-Untar with:
+Per decomprimere usare il comando:
 
 <code>
 tar -xvf sum.tar
 </code>
 
-If the archive is zipped (you can understand this since the extension will be either `.tgz` or `.tar.zip` insetad than `.tar`):
-
+Se l'archivio è zippato (puoi capirlo in quanto l'estensione sarà `.tgz` o `.tar.zip` invece di `.tar`):
 
 <code> 
 tar -xvzf sum.tgz
 </code>
 
-On Windows you can also use any utility like 7-Zip or WinZip.
+Su Windows puoi anche usare alcune utility come 7-Zip o WinZip.
 
 </details>
 
-The list subcommand also offers a rudimentary search facility.
-If you issue
+Il sottocomando list offre anche una funzione di ricerca.
+Digitano
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list sum
 ```
 
-or 
+oppure 
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list um
 ```
 
-you will be returned a list comprising only of the problem `sum` since it is currently the only problem whose name contains the `um` substring.
-This filtering capability actually supports any regular expression.
-For example, with
+ti verrà restituito un elenco contenente solo il problema `sum`, in quanto attualmente è l'unico problema il cui nome contiene la sottostringa `um`.
+Questa capacità di filtraggio supporta qualsiasi regular expression (espressione regolare).
+Ad esempio, con il comando
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list ^p[a-z]*$
 ```
 
-you get the list of all those problems in the collection whose name contains only lower-case letters and begins with `p`. In regular expressions the `^` and `$` characters are used to impose a match from the very beginning and up to the very end of the candidate string.
+ottieni l'elenco di tutti quei problemi presenti nella raccolta il cui nome contiene solo lettere minuscole e inizia con `p`. Nelle regular expression i caratteri `^` e `$` sono usati per imporre la corrispondenza di inizio e fine della stringa candidata.
 
+## Esplorare i servizi disponibili per un problema
 
-## Exploring the services available for a problem
-
-By using the `-v` flag of the `list` subcommand like in
+Usando il flag `-v` del sottocomando `list` come segue:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list -v
 ```
 
-or in
+oppure
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list -v ^p[a-z]*$
 ```
 
-you get a more verbose output where, for each problem in the collection (whose name contains only lower-case letters and begins with `p`, as for in the second case), all services currently available for that problem are also listed out in a sublist.
-Usually you are interested in exploring the services for the sole problem on which you are working. The best way to conduct this sort of exploration is by means of the `synopsis` service that will be presented more below. However, just for now, also the filtering mechanism can be used:
+si può ottenere un output più dettagliato dove, per ogni problema nella raccolta (il cui nome contiene solo lettere minuscole e inizia con `p`, come nel secondo caso), tutti i servizi disponibili per quel problema sono elencati in un sottoelenco.
+Solitamente sei interessato ad esplorare i servizi per il solo problema su cui stai lavorando. Il modo migliore per condurre questo tipo di esplorazione è tramite il servizio di `synopsis` che verrà presentato più avanti. Ad ogni modo, per ora, può essere utilizzato anche il meccanismo di filtraggio:
 
-Entering:
+Digitando:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list sum
 ```
 
-or, more specifically:
+oppure, nello specifico:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list ^sum$
 ```
-you will get the following output:
+otterrai il seguente output:
 
 ```
 - sum
@@ -153,19 +149,19 @@ you will get the following output:
     # service [synopsis]
 ```
 
-In this way you learn that 5 services are currently available for problem `sum`:
-`free_sum`, `sum_and_difference`, `sum_and_product`, `help` and `synopsis`.
-For each of these services you also get the sublist of its arguments. An argument may have a default value (reported within the brackets), in which case the argument is optional. Otherwise the argument is mandatory. When an argument is optional and you do not specify a value for it, then its default value is assumed.
+In questo modo puoi imparare che, al momento, sono disponibili 5 servizi per il problema `sum`:
+`free_sum`, `sum_and_difference`, `sum_and_product`, `help` e `synopsis`.
+Per ognuno di questi servizi si ottiene anche la sottolista dei relativi argomenti. Un argomento può avere un valore predefinito (riportato tra parentesi quadre), nel caso in cui l'argomento è facoltativo. In caso contrario, l'argomento è obbligatorio. Quando un argomento è facoltativo e non si specifica un valore per esso, viene usato il suo valore di default.
 
-But how do you know the set of possible values for a given parameter?
-To verbose out all possible options for the arguments use:
+Ma come si conosce l'insieme dei possibili valori per un dato parametro?
+Per ottenere in dettaglio tutte le possibili opzioni per gli argomenti, usa:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial list sum -v
 ```
 
-Here you should get a list with the very same length and items as the one displayed above, but the description of the items is now expanded.
-For example, looking only at the items relating to the `free_sum` service we now read:
+Con questo comando dovresti ottenere un elenco con la stessa lunghezza e con gli stessi elementi di quello visualizzato sopra, ma la descrizione degli elementi ora è estesa e ancora più dettagliata.
+Ad esempio, guardando solo alle voci relative al servizio `free_sum`:
 
 ```bash 
   * free_sum
@@ -174,192 +170,189 @@ For example, looking only at the items relating to the `free_sum` service we now
     # numbers [twodigits] ^(onedigit|twodigits|big)$
     # obj [any] ^(any|max_product)$
 ```
-Notice how the possible values of an argument are specifyied by means of a regular expression.
-Therefore, the 3 possible values for the argument `lang` are `hardcoded`, `en` and `it` whereas the 30 possible values for the argument `num_questions` are the integers in the closed interval [1,30].
-We refer to [regexp syntax](https://docs.rs/regex/1.4.3/regex/#syntax) to know more about the syntax of the regular expressions we have adopted (the standard ones for the Rust language).
+Da notare come vengono specificati i possibili valori di un argomento mediante un'espressione regolare.
+Pertanto, i 3 possibili valori per l'argomento `lang` sono `hardcoded`, `en` e `it`; mentre i 30 possibili valori per l'argomento `num_questions` sono gli interi nell'intervallo chiuso [1,30].
+Facciamo riferimento alla pagina [regex syntax](https://docs.rs/regex/1.4.3/regex/#syntax) per avere maggiori informazioni riguardanti la sintassi delle espressioni regolari che abbiamo adottato (quelle standard per il linguaggio Rust).
 
-From these output you might infer that the three services `sum`, `sum_and_difference`, and `sum_and_product` are meant to conduct a dialogue where you (or a bot you designed to act on your behalf) will be asked 10 questions (all instances of a problem defined by the service). Indeed, 10 is the default value for the parameter `num_questions`. You can specify a different value for this parameter which can take only integers in the interval $[1,30]$ as specified by the regexp `^([1-9]|[1-2][0-9]|30)$` reported above.
+Da questi output potresti dedurre che i tre servizi `sum`, `sum_and_difference` e `sum_and_product` hanno lo scopo di condurre un dialogo in cui a te (o ad un bot che agisce per tuo conto) verranno poste 10 domande (tutte le istanze di un problema definito dal servizio). Infatti, 10 è il valore predefinito per il parametro `num_questions`. Puoi specificare un valore diverso per questo parametro che può accettare solo numeri interi nell'intervallo $[1,30]$ come specificato dalla regexp `^([1-9]|[1-2][0-9]|30)$` come riportato sopra.
 
-Combining the problem specific information you got by issuing `rtal list sum -v` with the TALight core instructions got with `rtal connect --help` you could decide to try out the service `free_sum`:
+Combinando le informazioni specifiche del problema ottenute eseguendo `rtal list sum -v`, con le istruzioni di base di TALight ottenute con `rtal connect --help` potresti, per esempio, decidere di provare il servizio `free_sum`:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect sum free_sum
+rtal -s wss://talight.tk/tutorial connect sum free_sum
 ```
 
-And also try to call it with other non-standard combinations for its arguments: 
-
+E anche provare a richiamarlo con altre combinazioni non standard per i suoi argomenti:
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -a num_questions=13 -a numbers=onedigit sum sum_and_product
 ```
 
-Connecting to the services in this direct way you will enjoy a direct interaction with the server through the terminal. This can help you to find out about the service and the protocol of the interaction.
-Actively experiment also with the arguments of the service, they are thought to help you and sometimes they are also meant to offer an excalation on a problem that starts simple to better approach your curiosity and open mindness. Try for example:
+Collegandoti ai servizi in questo modo diretto puoi godere di un'interazione diretta con il server attraverso il terminale. Questo può aiutarti a conoscere il servizio e il protocollo d'interazione.
+Sperimenta attivamente i vari argomenti del servizio: sono pensati per aiutarti e talvolta hanno anche lo scopo di offrirti un'escalation su un problema che inizia in modo semplice, ma si avvicina alla tua curiosità e apertura mentale. Prova ad esempio:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -a numbers=big sum free_sum
 ```
 
-or
+oppure
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -a obj=max_product sum free_sum
 ```
 
-### the `synopsis` service 
+### il servizio `synopsis` 
 
-All problems offer a `synopsis` service. This is meant to provide help and convey time contextual information on the porpuse, usage, and syntax for a best possible use of any service problem. To specify the service use the `service` argument as follows:
+Tutti i problemi offrono un servizio `synopsis`. Questo servizio ha lo scopo di dare aiuto e trasmettere informazioni sull'uso e la sintassi per un miglior utilizzo possibile di qualsiasi servizio del problema. 
+Per specificare il servizio, utilizzare l'argomento `service` come segue:
 
 ```bash
 ./rtal -s wss://talight.tk/tutorial connect sum synopsis -a service=free_sum
 ```
 
-In this syntax `synopsis` is regarded as a service of the problem `sum` and has ben called with its `service` argument set to `free_sum`.
-In this way the user gets all the pertinent information on the `free_sum` service of the `sum` problem. In particular, the user gets a list of all the arguments of the `free_sum` service. The `synopsis` service is much more informative and supportive than the `list` subcommand since it also provides meaning, intended use, and examples.
+In questa sintassi `synopsis` è considerato un servizio del problema `sum` ed è stato chiamato con il suo argomento `service` impostato su `free_sum`.
+In questo modo l'utente ottiene tutte le informazioni pertinenti al servizio `free_sum` del problema `sum`. In particolare, l'utente ottiene un elenco di tutti gli argomenti del servizio `free_sum`. Il servizio `synopsis` è molto più informativo e di supporto rispetto al sottocomando `list` poiché fornisce anche il significato, uso previsto e vari esempi.
 
-To know more about the `synopsis` service just call it as follows.
+Per saperne di più sul servizio `synopsis` eseguilo in questo modo:
 
 ```bash
 ./rtal -s wss://talight.tk/tutorial connect sum synopsis
 ```
 
-Indeed, the default argument for the synopsis service is usually `synopsis` itself.
+Infatti, l'argomento predefinito per il servizio di synopsis è solitamente `synopsis` stesso.
 
 
-### the `help` service 
+### il servizio `help`
 
-Problem `sum` also offers an `help` service
+Il problema `sum` offre anche un servizio di `help` (aiuto)
 
 ```bash
 ./rtal -s wss://talight.tk/tutorial connect sum -a page=sum_and_difference help
 ```
 
-This is meant to expose a sort of man pages on a problem. What written in these pages is less constrained and follows a less rigid format than the information conveyed by the `synopsis` service.
-However, currently we have done this only for the `sum` problem and we still have to take decisions on whether and how to structure and/or organize this further information channel.
+Questo ha lo scopo di esporre delle pagine principali su un determinato problema. Quello che è presente in queste pagine è meno vincolato e segue un formato meno rigido rispetto alle informazioni trasmesse dal servizio `synopsis`.
+Tuttavia, attualmente lo abbiamo fatto solo per il problema della `somma` e dobbiamo ancora prendere decidere se e come strutturare e/o organizzare questo ulteriore canale d'informazione.
 
 
-## Interactive Services
+## Servizi interattivi
 
-Some services will interact with the problem solver only in order to get in all the input data they need. Other services demand higher levels of interaction. The protocol of the interaction has been designed in full freedom by the problem maker. Its details or general idea may have been described in the statement of the problem, or may get revealed through the synopsis service or get dispelled by experimenting with the service and its arguments. We have already seen above a few examples of interaction based services, like the service `free_sum` of the problem `sum` which you can invoke by issuing:  
+Alcuni servizi interagiranno con il problem solver solo per ottenere tutti i dati di input di cui hanno bisogno. Altri servizi richiederanno livelli di interazione più elevati. Il protocollo di interazione è stato progettato in piena libertà dal problem maker. I suoi dettagli o l'idea generale potrebbero essere stati descritti nella formulazione del problema, o potrebbero essere rivelati attraverso il servizio di synopsis o essere dissipati sperimentando il servizio e le sue argomentazioni. Abbiamo già visto sopra alcuni esempi di servizi basati sull'interazione, come il servizio `free_sum` del problema `sum` che puoi invocare eseguendo:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial connect sum free_sum
 ```
+È abbastanza naturale per gli umani comprendere la semplice struttura di questa interazione e il protocollo sottostante.
 
-It is quite natural for humans to grasp the simple structure of this interaction and its underling protocol.
+## Servizi interattivi e bot
 
-## Interactive services and bots
+Dopo aver capito la competenza che il problema sta cercando di affrontare e il protocollo per la tua interazione con esso, puoi creare un bot che mostri quella competenza per conto tuo.
 
-After you have got what competence the problem is trying to address, and the protocol for your interaction with it, you can then go for making a bot exhibiting that competence on your behalf.
-
-The plug in of the bot follows this simple template/mechanism:
+Il plug-in del bot segue questo semplice modello/meccanismo:
 
 ```bash
 rtal <problem_collection> connect <problem> <service> -- <my_executable_bot>
 ```
 
-where the bot containing your solution is assumed to ultimately be an executable command on your machine. It is also assumed that your bot exchanges with the outside world through the stdin and stdout (and stderr if you want to debug it) streams.
-(The standard but not required assumption is that it is also located on your machine and that you have forged it yourself.)
+dove si assume che il bot contenente la tua soluzione sia un comando eseguibile sul tuo computer. Inoltre, si presume che il tuo bot comunichi con il mondo esterno attraverso i flussi stdin e stdout (e stderr se vuoi eseguirne il debug).
+(L'assunzione standard, ma non obbligatoria, è che si trovi anche sulla tua macchina e che l'abbia forgiato tu stesso.)
 
-For example, if you have written your bot in python (or pick up one already done bot from this repo, under the `bots` folder for the problem of your interest), then a working plug in could be the following:
+Ad esempio, se hai scritto il tuo bot in python (o ne prendi uno già fatto da questo repository, nella cartella `bots` per il problema di tuo interesse), allora un plug-in funzionante potrebbe essere il seguente:
 
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
 ```
 
+Il flag `-e` ti consente di vedere l'interazione che si verifica tra il tuo bot e il server di servizio. Prova ad ometterlo per consentire alla chiamata di servizio di procedere senza mostrare particolari informazioni riguardanti la comunicazione.
 
-The `-e` flag at the beginning allows you to assist to the interaction occurring between your bot and the service server. Try omitting it for the service call to proceed silent.
-
-
-Actually, if you are on Linux/Mac and the python script `free_sum_mysimplebot.py` is given excution permission, as it is the case in the repo you have cloned (again, better cloning than downloading, but you can also assign these permissions with the `chmod` command of the shell), then you could more simply write:
+In realtà, se sei su Linux/Mac e allo script python `free_sum_mysimplebot.py` viene dato il permesso di esecuzione, come nel caso del repository che hai clonato (come già accennato, è meglio la clonazione rispetto al download, ma puoi anche assegnare questi permessi con il comando `chmod` della shell), allora potresti scrivere semplicemente:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
 ```
 
-<details><summary><b>Why the second writing is better and why you can not use it on Windows</b></summary>
+<details><summary><b>Perché la seconda scrittura è migliore e perché non puoi usarla su Windows</b></summary>
 
-This is because only `.exe` files can be executed on Windows, scripts can not (even if their first line is the correct she-bang).
+Questo perché solo i file `.exe` possono essere eseguiti su Windows, gli script no (anche se la prima riga è la shebang corretta).
 
-Of course, you can also use the first and longer form of the command also on Linux and Mac, but then it must be the case that the version of python set as default in your current environment is the correct one to run the bot. 
+Ovviamente puoi anche usare la prima e più lunga forma del comando su Linux e Mac, ma poi è il caso che la versione di python impostata come predefinita nel tuo ambiente attuale sia quella corretta per eseguire il bot.
+
 </details>
 
 
-Try out a few other interactions, like: 
+Prova alcune altre interazioni, come:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -e -a numbers=big sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
 ```
 
-or:
+oppure:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -a numbers=big -a obj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mymaxproductbot.py
 ```
 
-In all these examples the bot had been written in python, but it could be just any binary with permission to be executed on your local system. For example:
+In tutti questi esempi il bot era stato scritto in python, ma potrebbe essere un qualsiasi binario con i permessi di esecuzione sul tuo sistema locale. Per esempio:
 
 ```bash
 rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- free_sum_mysimplebot
 ```
 
-Where the executable binary `free_sum_mysimplebot`, which we assumed to sit in the current directory, could have been obtained by compilation of a source code written in any programming language of your choice like for example C, c++, Rust, or Java.
+Dove l'eseguibile binario `free_sum_mysimplebot`, che pensavamo si trovasse nella directory corrente, poteva essere ottenuto compilando un codice sorgente scritto in qualsiasi linguaggio di programmazione di tua scelta come ad esempio C, c++, Rust o Java.
 
-### To summarize
+### Per riassumere
 
- With interaction based services the problem solver can make a bot that will conduct that interaction on his behalf. Some interaction based services are meant just for bots.
+Con i servizi basati sull'interazione, il problem solver può creare un bot che condurrà quell'interazione per suo conto. Alcuni servizi basati sull'interazione sono pensati solo per i bot.
 
-We suggest you to try out first a simple example service as:
+Ti consigliamo di provare prima un semplice servizio di esempio come:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial connect sum free_sum
 ```
 
-After having experimented with the interaction offered by a service like `free_sum`, connect to it a bot you have in local.   
+Dopo aver sperimentato l'interazione offerta da un servizio come `free_sum`, connetti ad esso un bot che hai in locale.
 
 ```bash 
 ./rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
 ```
 
+In questo modo il bot condurrà quella stessa interazione per conto tuo ed esprimerà la tua competenza sul problema. Grazie al flag `-e` puoi osservare il dialogo tra il tuo bot in locale e il server del servizio presente in cloud. Qui, per questo tutorial, potresti trovare il bot `free_sum_mysimplebot.py` tra i file di questo repository, ma l'idea è che il problem solver organizzi e rifletta sulle competenze coinvolte mentre prepara i propri bot. Tale servizio ha lo scopo di offrire un modo semplice per testare il bot e ottenere un feedback completo e informativo sul suo comportamento. Questo aiuterà a sistemare i bug di programmazione in un primo momento, ma ha come scopo principale quello di valutare le competenze stesse e di fornire ulteriore consapevolezza e altre sfide. Infatti, il comportamento della maggior parte dei servizi destinati ai bot può essere regolato attraverso argomenti che consentono al problem solver di stabilire sia i propri obiettivi che il livello di feedback che desidera dal server. L'idea è di lasciare che sia il problem solver a decidere autonomamente quando ha bisogno di maggiore aiuto o quando non vuole spoilerare il problema.
 
-In this way the bot will conduct that same interaction on your behalf and express your competence on the problem. Thanks to the `-e` flag you can observe the dialogue between your bot sitting in local and the service server in the cloud. Here, for this tutorial, you could find the bot `free_sum_mysimplebot.py` among the files of this repo, but the idea is that the problem solver will organize and meta reflect on the involved competences while preparing his own bots. Such a service is meant to offer a convenient way to test the bot and get rich and informative feedback on its behaviuor. This will help to cleanse out the programming bugs at first, but it is meant to assess the competences themselves, and to provide further awareness and challenges. Indeed, the behaviour of most of the services meant for bots can be regulated through arguments which allow the problem solver to set both its own goals and the feedback level he desires from the server. The idea is to let the problem solver authonomously decide when he needs more help or when he does not want to get any spoilering on the problem.  
+Tuttavia, non tutti i servizi TALight sono pensati per i bot. Infatti, TALight è pensato per essere utilizzato anche dai problem solver che sanno già come programmare; TALight può offrire un ambiente di supporto e divertente anche per loro. Anche i problemi che affrontano esplicitamente le competenze di codifica possono avere una ricca serie di servizi pensati solo per l'esplorazione umana.
 
-However, not all TALight services are meant for bots. Indeed, TALight is meant to be used also by problem solvers that do now know how to code and can offer a supportive and entertaining environment also for them. And even problems explicitly addressing coding comptences can comprise a rich set of services meant just for human exploration.
+Un bot è un qualsiasi sistema automatico impostato dal problem solver. Può essere scritto in qualsiasi lingua e quindi attivare qualsiasi altro componente software o qualsiasi libreria. Il problem solver ha il pieno controllo su di questi purché venga eseguito sulla sua macchina locale.
 
-A bot is any automatic system set up by the problem solver. It can be written in any language and then trigger any other software component or library. The problem solver has full control over it since it runs on its local machine.
-
-We assume the bot `sum_mysimplebot.py` run with success, getting positive feedback from the service.
-Now, if you run it as follows:
+Supponiamo che il bot `sum_mysimplebot.py` venga eseguito con successo, ottenendo un feedback positivo.
+Ora, se lo esegui come segue:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial connect -e -aobj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
 ```
 
-then the feedback you get should dramatically change since what is required from the bot is different. But you can try out the `sum_mymaxproductbot.py` in the same directory (of this repo that you have cloned in local). 
+allora il feedback che ottieni dovrebbe cambiare drasticamente poiché ciò che è richiesto dal bot è diverso. Ma puoi provare `sum_mymaxproductbot.py` nella stessa directory (di questo repository che hai clonato in locale).
 
-When you succeed teaching a competence (like when you succeed instructing a bot to do something) then you get confirmed to have acquired that competence in the deep. Therefore, the submission of a bot offers a means to assess the competence. When the service offers you an evaluation on your submissions it confirms you about your advancements and can suggest you further goals and challenges.
+Quando riesci a insegnare una competenza (come quando riesci a istruire un bot a fare qualcosa) allora ti viene confermato di aver acquisito quella competenza nel profondo. Pertanto, la presentazione di un bot offre un mezzo per valutare la competenza. Quando il servizio ti offre una valutazione alle tue soluzioni, convalida i tuoi progressi e può suggerirti nuovi obiettivi e sfide.
 
 
 # OUTDATED STUFF (lo tengo solo a promemoria di alcuni controlli da fare)
 
-OUTDATED 1: Apart for checking what is going on, you might then prefer to turn off the full report on the interaction between your bot and the program written by the problem maker who designed the service. In this case, just drop the `-e` flag.
+OUTDATED 1: Oltre a controllare cosa sta succedendo, potresti anche preferire disattivare il report completo sull'interazione tra il tuo bot e il programma scritto dal problem maker che ha progettato il servizio. In questo caso, rilascia semplicemente il flag `-e`.
 
-OUTDATED 2: To turn off the colors in the feedback (in case your situation does not support for it and our automatic detection mechanism for this limit has failed, then strange strings (called escape sequences in jargon) will clutter the feedback) 
+OUTDATED 2: Per disattivare i colori nel feedback (nel caso in cui la tua situazione non lo supporti e il nostro meccanismo di rilevamento automatico non abbia lavorato bene, strane stringhe (chiamate sequenze di escape in gergo) ingombreranno il feedback)
 
 
 
 ***
 
-### Directions:
+### Indice:
 
 * [TALight - GitHub repo](https://github.com/romeorizzi/TALight)
-* [TALight - Wiki Home](https://github.com/romeorizzi/TALight/wiki/EN_Home)
-* [What is TALight - General Introduction](https://github.com/romeorizzi/TALight/wiki/EN_TALight-General-Introduction)
-* [TALight from the Browser](https://github.com/romeorizzi/TALight/wiki/EN_TALight-from-the-Browser)
-* [TALight Installation](https://github.com/romeorizzi/TALight/wiki/EN_TALight-Installation)
-  * [Installation on Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Unix-Based)
-  * [Installation on Windows](https://github.com/romeorizzi/TALight/wiki/EN_Installation-on-Windows)
-* [How to use TALight](https://github.com/romeorizzi/TALight/wiki/EN_How-to-use-TALight)
-  * [The Problem Solver Tutorial 1 - internet server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial1-internet-server)
-  * [The Problem Solver Tutorial 2 - local server access from the CLI](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Solver-Tutorial2-local-server)
-  * [The Problem Maker Tutorial](https://github.com/romeorizzi/TALight/wiki/EN_the-TALight-Problem-Maker-Tutorial)
+* [TALight - Wiki Presentazione](https://github.com/romeorizzi/TALight/wiki/IT_Home)
+* [Cos'è TALight - Introduzione Generale](https://github.com/romeorizzi/TALight/wiki/IT_TALight-General-Introduction)
+* [TALight da Browser](https://github.com/romeorizzi/TALight/wiki/IT_TALight-from-the-Browser)
+* [Installazione TALight](https://github.com/romeorizzi/TALight/wiki/IT_TALight-Installation)
+  * [Installazione su Unix Based (Linux, Mac OS, ..)](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Unix-Based)
+  * [Installazione su Windows](https://github.com/romeorizzi/TALight/wiki/IT_Installation-on-Windows)
+* [Come usare TALight](https://github.com/romeorizzi/TALight/wiki/IT_How-to-use-TALight)
+  * [Tutorial 1 per Problem Solver - con server internet](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server)
+  * [Tutorial 2 per Problem Solver - con server locale](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial2-local-server)
+  * [Tutorial per Problem Maker](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Maker-Tutorial)
