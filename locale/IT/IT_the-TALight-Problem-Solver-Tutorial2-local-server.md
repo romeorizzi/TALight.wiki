@@ -188,39 +188,39 @@ RUST_LOG=info rtald -d ~/TALight/example_problems/tutorial
 ```
 Questa seconda variante funziona solo per la `bash`, ma ha il vantaggio che quando viene stoppato il demone (per farlo dovresti premere `Ctrl-d` nel pannello del terminale da dove lo hai lanciato; questo è anche il pannello che invia i suoi messaggi di feedback quando si richiedono servizi con il client `rtal`, emettendo comandi da un altro pannello) allora le variabili d'ambiente per quella shell sono esattamente come prima del lancio del demone. Questa variante non funzionerà per il `zsh` che ti viene fornita di default se sei su Mac. (Puoi comunque lanciare un'altra shell, come la `bash`, dalla `zsh`. Basta inserire il comando `bash` per farla diventare operativa su quel terminale. A questo punto è disponibile la seconda opzione anche per te, su quel terminale.)
 
-Il demone `rtald` è ora attivo e pronto a servire le richieste relative ai problemi presenti nella directory `~/TALight/example_problems/tutorial`.
-Il terminale in cui hai rilasciato la sua attivazione sarà ora il luogo in cui il server `rtald` ti aggiorna sulle richieste di servizio che riceve e su cosa sta succedendo con loro. Se `RUST_LOG` non è stato impostato, riceverai solo i messaggi di errore dal servizio del server (quello chiamato quando hai inviato una richiesta tramite il client `rtal`), se si blocca o non funziona correttamente, ma se la variabile è stata impostata riceverai ulteriori utili feedback che possono aiutarti nel debugging, specialmente se sei un problem maker.
+Il demone `rtald` è ora attivo e pronto a processare le richieste relative ai problemi presenti nella directory `~/TALight/example_problems/tutorial`.
+Il terminale in cui hai lanciato la sua attivazione sarà ora la finestra in cui il server `rtald` ti aggiornerà sulle richieste di servizio che riceverà dai client. Se `RUST_LOG` non è stato settato, riceverai solo i messaggi di errore, gli eventuali blocchi o malfunzionamenti dal servizio del server (quello chiamato quando hai inviato una richiesta tramite il client `rtal`). Altrimenti, se la variabile è stata impostata correttamente, riceverai ulteriori feedback utili che possono aiutarti nel debugging, specialmente se sei un problem maker.
 
-La pagina di help del comando `rtald` elenca i suoi parametri facoltativi che consentono di esporre il servizio.
-Tuttavia, durante la creazione e la sperimentazione, avvierai `rtald` come sopra e opererai senza bisogno di una connessione Internet. Solo al momento della distribuzione (e se l'uso previsto lo richiede) esporrai i servizi per i tuoi problemi a richieste provenienti dall'esterno.
+La pagina di help del comando `rtald` mostra un elenco dei parametri facoltativi che consentono di esporre il servizio.
+Tuttavia, durante la creazione e la sperimentazione, avvierai `rtald` come sopra e opererai senza bisogno di una connessione Internet. Solo al momento della distribuzione (se lo ritieni opportuno) esporrai i servizi dei tuoi problemi a richieste provenienti dall'esterno.
 Un modo per fermare il demone è usare `Ctrl-C` quando il focus è su quel terminale.
 
 #### Come muoversi all'interno del terminale
 
 Ora che il demone `rtald` è attivo e pronto a soddisfare le nostre richieste per una raccolta di problemi, accederemo ai servizi disponibili per questi problemi tramite il client `rtal`.
  
-Poiché il terminale precedente è ora il canale a valle del demone che hai attivato, per usufruire ed esplorare i servizi a cui ti dà accesso, devi aprire un altro terminale. Meglio ancora, piuttosto che aprire un altro terminale, in realtà ti suggerisco di dividere verticalmente il terminale in due, lasciare che il pannello di sinistra alla visualizzazione ed inserire i comandi client `rtal` nel pannello di destra in modo da essere costantemente aggiornato sulle interazioni tra i due (particolarmente utile per il problem maker).
+Poiché il terminale precedente è diventato il canale del demone che hai attivato, per usufruire ed esplorare i servizi a cui ti dà accesso, devi aprire un altro terminale. Meglio ancora, piuttosto che aprire un altro terminale, in realtà ti suggeriamo di dividere verticalmente il terminale in due, lasciare che il pannello di sinistra alla visualizzazione ed inserire i comandi client `rtal` nel pannello di destra in modo da essere costantemente aggiornato sulle interazioni tra i due (particolarmente utile per il problem maker).
 
-Se non sai come dividere un terminale in pannelli ridimensionabili, ti reindirizziamo alle istruzioni di installazione in cui un intero passaggio di quel tutorial è stato dedicato a questo problema (l'ultimo passaggio con ConEmu nel caso di Windows e il primissimo passo se sei su un sistema basato su Unix).
+Se non sai come dividere un terminale in pannelli ridimensionabili, ti reindirizziamo alle istruzioni di installazione in cui è stato dedicato un intero step della guida in questione a questo problema (l'ultimo passaggio con ConEmu nel caso di Windows e il primissimo passo se sei su un sistema basato su Unix).
 
 ## Richiedere i servizi con il client `rtal`
 
-Innanzitutto, per elencare i problemi disponibili, e quindi verificare che sia il client che il server stiano funzionando, prova il seguente comando che fornisce un help generale sul comando `rtal` e sui suoi sottocomandi:
+Innanzitutto, per richiedere la lista dei problemi disponibili, e quindi verificare che sia il client che il server stiano funzionando, prova il seguente comando che fornisce un help generale sul comando `rtal` e sui suoi sottocomandi:
 
 ```bash 
 rtal help
 ```
 
-Dalla pagina di aiuto visualizzata puoi intuire che l'opzione `--server`, o `-s` in breve, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Nota che nella sezione [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) abbiamo usato lo stesso sottocomando `help` di cui sopra, ma nella forma più lunga:
+Dalla pagina di aiuto visualizzata puoi intuire che l'opzione `--server`, o `-s` in breve, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Nota che nella sezione [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) abbiamo usato lo stesso sottocomando `help` riportato sopra, ma nella forma più lunga:
 
 ```bash 
 rtal -s wss://talight.tk/tutorial help
 ```
-Qual è la differenza? Quando hai specificato l'URL del server, la tua richiesta ha viaggiato attraverso Internet e la pagina di help ti è stata inviata da `wss://talight.tk/tutorial`. Quando si omette il parametro dell'URL, la richiesta viene indirizzata al server `rtald` lanciato in locale come spiegato più sopra. Se il tuo terminale è diviso in due pannelli come suggerito, e se la variabile d'ambiente `RUST_LOG` è stata impostata su `info` (come spiegato in precedenza), dovresti aver notato che il tuo demone `rtald` in locale ha stampato alcuni log sul suo pannello del terminale. Questo stesso pannello visualizzerà ogni log di `rtald` in esecuzione in locale ma anche ogni messaggio di errore stampato dal programma scritto dal problem solver per implementare il servizio del problema richiesto. In questo modo potrai monitorare a tuo piacimento cosa succede su entrambi i lati. Questo ti dà il pieno controllo sul processo in atto, motivo per cui lavorare con un server `rtal` locale è l'opzione predefinita per il problem maker, ma è anche abbastanza consigliabile per un problem solver che vuole espandere la sua comprensione ed ottenere il pieno controllo di cosa sta succedendo.
+Qual è la differenza? Quando hai specificato l'URL del server, la tua richiesta ha viaggiato attraverso Internet e la pagina di help ti è stata inviata da `wss://talight.tk/tutorial`. Quando si omette il parametro dell'URL, la richiesta viene indirizzata al server `rtald` lanciato in locale come spiegato più sopra. Se il tuo terminale è diviso in due pannelli come suggerito, e se la variabile d'ambiente `RUST_LOG` è stata impostata su `info` (come spiegato in precedenza), dovresti aver notato che il tuo demone `rtald` in locale ha stampato alcuni log sul suo pannello del terminale. Questo stesso pannello visualizzerà ogni log di `rtald` in esecuzione in locale e ogni messaggio di errore stampato dal programma scritto dal problem solver per implementare la soluzione al problema richiesto. In questo modo potrai monitorare a tuo piacimento cosa succede su entrambi i lati. Questo ti dà il pieno controllo sul processo in atto, motivo per cui lavorare con un server `rtal` locale è l'opzione predefinita per il problem maker, ma è anche abbastanza consigliabile per un problem solver che vuole espandere la sua comprensione ed ottenere il pieno controllo.
 
 Da qui in avanti, questa sezione centrale e principale di questo tutorial replicherà semplicemente gli stessi passaggi della sezione [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server), con l'unica differenza che consiste nell'eliminare la sottostringa `-s wss://talight.tk/tutorial` da ogni comando che ti proponiamo di digitare ed eseguire.
 
-Evitiamo di replicare la parte centrale sull'uso del client `rtal` qui in questa pagina, per evitare qualsiasi noiosa ridondanza.
+Evitiamo di replicare la parte centrale sull'uso del client `rtal` in questa pagina, per evitare qualsiasi noiosa ridondanza.
 Ci auguriamo che tu sia d'accordo con questa scelta e tu sia felice di essere reindirizzato alla sezione [Tutorial 1 per Problem Solver - con server internet da CLI](https://github.com/romeorizzi/TALight/wiki/IT_the-TALight-Problem-Solver-Tutorial1-internet-server) per questa parte centrale del tutorial.
 
 
@@ -231,7 +231,7 @@ Iniziamo con l'ottenere solo qualche personalizzazione extra.
 
 È possibile modificare i valori di default dei parametri di un problema, modificando il file `meta.yaml` nella directory del problema. Ad esempio, prova a cambiare il valore predefinito per il parametro `lang` come specificato nel file `meta.yaml`.
 Non tutti i parametri che `rtal` invia al demone per adattare il comportamento dei servizi sono specificati nel `meta.yaml`.
-Ad esempio, per tutti i problemi puoi chiedere che il feedback ti venga inviato in bianco e nero anche quando `rtal` rileva che il tuo `tty` supporta l'uso dei colori. In ogni caso, puoi imporre la soppressione dei colori con il flag `-no-color` (`-n` è la sua forma abbreviata). Puoi conoscere questi flag e parametri indipendenti dal servizio digitando `rtal connect --help`.
+Ad esempio, per tutti i problemi puoi chiedere che il feedback ti venga inviato in bianco e nero anche quando `rtal` rileva che il tuo `tty` supporta l'uso dei colori. In ogni caso, puoi imporre la soppressione dei colori con il flag `-no-color` (`-n` è la sua forma abbreviata). Per saperne di più su questi flag/parametri indipendenti dal servizio digita `rtal connect --help`.
 
 
 ***
