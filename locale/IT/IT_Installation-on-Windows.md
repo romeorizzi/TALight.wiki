@@ -115,12 +115,18 @@ In questo Step&nbsp;5 dell'installazione ti mostriamo come:
 Ecco come fare il build di tutti questi binari TALight per la tua architettura. Non spaventarti perché il processo è molto semplice e non avrai bisogno di sapere nulla di Rust: ti seguiremo passo dopo passo.
 
 * **Avrai prima bisogno di un'installazione funzionante del compilatore Rust e di Cargo.**\
-Se non li possiedi già, il servizio ufficiale [rustup.rs](https://rustup.rs) della community di rust ti guiderà con istruzioni aggiornate attraverso i pochi semplici passaggi necessari. Il servizio presuppone che tu abbia un terminale a tua disposizione.
+Se non li possiedi già, il servizio ufficiale [rustup.rs](https://rustup.rs) della community di rust ti guiderà con istruzioni aggiornate attraverso i pochi semplici passaggi necessari. Il servizio presuppone che tu abbia un terminale a tua disposizione. Se invece Rust è già installato sulla tua macchina, ma non all'ultima versione, ti consigliamo di aggiornarlo (anche ove non dovessero emergere problemi nella compilazione dei sorgenti TALight, è buona pratica mantenere Rust aggiornato per includere ogni suo miglioramento e sicuri della sua garanzia di retrocompatibilità funzionale). Se hai installato Rust via `rustup`, conviene  semplicemente lanciare da terminale:
+```bash
+rustup update
+```
+prima di utilizzare Rust per ottenere nuovi binari. 
+
+
 * ** Una volta che Rust è configurato, hai due opzioni per il tipo di build che intendi ottenere:**
-  * La **Relase build**: è di gran lunga più efficiente in termini di prestazioni.
+  * La **Release build**: è di gran lunga più efficiente in termini di prestazioni.
   * La **Debug build**: ti fornisce informazioni più dettagliate quando la usi.
 
-Per quello che costa, in realtà ti suggeriamo di farli entrambi. Tuttavia, utilizzare la versione di debug (i binari sono collocati nella cartella `~/TALight/rtal/target/debug` al posto della versione di release (i binari sono collocati nella cartella `~/TALight/rtal/relase/release`) è una scelta pratica e migliore, perché può fornirti maggiori informazioni in caso di problemi. Puoi comunque passare dalla modalità debug alla versione release per quelle poche volte in cui potresti avere bisogno di più prestazioni.
+Per quello che costa, in realtà ti suggeriamo di farli entrambi. Tuttavia, utilizzare la versione di debug (i binari sono collocati nella cartella `~/TALight/rtal/target/debug` al posto della versione di release (i binari sono collocati nella cartella `~/TALight/rtal/target/release`) è una scelta pratica e migliore, perché può fornirti maggiori informazioni in caso di problemi. Puoi comunque passare dalla modalità debug alla versione release per quelle poche volte in cui potresti avere bisogno di più prestazioni.
 
 **Debug build**\
 Per la build di questo progetto in modalità debug, spostati prima nella directory `rtal` di questo repository sul tuo computer locale, ed esegui il comando:

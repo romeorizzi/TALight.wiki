@@ -121,12 +121,17 @@ In this Step&nbsp;5 of the Installation we show you how to:
 Here is how to build all these TALight programs for your architecture. Do not scare because the process is simple and you will not need to know anything about Rust: you will be followed step by step.
 
 * **You will first need a working installation of the Rust compiler and Cargo.**\
-If you don't already have these, the official service [rustup.rs](https://rustup.rs) from the rust community will guide you with updated instructions through the few simple steps needed to set these up. The service assumes you have a terminal at your disposal.
+If you don't already have these, the official service [rustup.rs](https://rustup.rs) from the rust community will guide you with updated instructions through the few simple steps needed to set these up. The service assumes you have a terminal at your disposal. If, on the other hand, Rust is already installed on your machine, but not in its latest version, we advise you to update it (even if no problems arise in compiling the TALight sources, it is good practice to keep Rust updated to include any improvements, given also that functional backward compatibility is guaranteed). If you have installed Rust via `rustup`, it is better to simply run it from the terminal:
+```bash
+rustup update
+```
+before using Rust to get new binaries.
+
 * **Once Rust is set up, you have two options for the kinds of builds you intend to obtain.**
-  * The **Relase build** is by far more efficient in term of performances.
+  * The **Release build** is by far more efficient in term of performances.
   * The **Debug build** provides you with more detailed information when you use it.
 
-  For what it costs, we actually suggest you to make them both. However, using the debug version (binaries placed in the `~/TALight/rtal/target/debug` folder) rather than the release version (binaries placed in the `~/TALight/rtal/relase/debug` folder) is the best choice and practice, since it can provide you more information in case of problems. you can switch to the other in those few situations when in need for more performances.
+  For what it costs, we actually suggest you to make them both. However, using the debug version (binaries placed in the `~/TALight/rtal/target/debug` folder) rather than the release version (binaries placed in the `~/TALight/rtal/target/release` folder) is the best choice and practice, since it can provide you more information in case of problems. you can switch to the other in those few situations when in need for more performances.
 
 **Debug build**\
 To build this project in debug mode, first move to the directory `rtal` of this repo as downloaded on your local machine, and then issue the command:
