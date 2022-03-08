@@ -1,6 +1,6 @@
 ## USING TALIGHT ON BROWSER: replit
 
-The whole problem collection of this multistage tutorial is hosted in the cloud at the web service server `wss://talight.tk/tutorial` that publicly exposes all services of its problems. To have a natural start with TALight, you can first explore the problems of this collection as deployed by this server.
+The whole problem collection of this multistage tutorial is hosted in the cloud at the web service server `wss://ta.di.univr.it/tal` that publicly exposes all services of its problems. To have a natural start with TALight, you can first explore the problems of this collection as deployed by this server.
 
 In this section we see how to do use a browser to operate a TALight client exported by a cloud hosted service. 
 This allows you to explore what TALight might offer if you have no permission to install anything on your PC, or even from a tablet or a smartphone (in which case the impediments will however get more serious).

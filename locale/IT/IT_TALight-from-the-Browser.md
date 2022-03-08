@@ -1,6 +1,6 @@
 ## USARE TALIGHT DA BROWSER: replit
 
-L'intera raccolta di problemi di questo tutorial è ospitata nel cloud del web service server `wss://talight.tk/tutorial` che espone pubblicamente tutti i servizi dei problemi. Per iniziare in modo naturale con TALight, puoi prima esplorare i problemi di questa raccolta distribuita da questo server.
+L'intera raccolta di problemi di questo tutorial è ospitata nel cloud del web service server `wss://ta.di.univr.it/tal` che espone pubblicamente tutti i servizi dei problemi. Per iniziare in modo naturale con TALight, puoi prima esplorare i problemi di questa raccolta distribuita da questo server.
 
 In questa sezione vediamo come utilizzare un browser per far funzionare un client TALight esportato da un servizio ospitato sul cloud.
 Se non hai il permesso di installare nulla sul tuo PC, questo ti permette di esplorare cosa potrebbe offrirti TALight. È possibile utilizzarlo anche da un tablet o da uno smartphone (in quel caso gli ostacoli diventeranno comunque più gravi).
@@ -38,15 +38,15 @@ Fare clic sul tab Codice (Code) per visualizzare il README.txt, in cui è possib
 In particolare, apri la shell e richiedi i servizi TALight dalla sua riga di comando. Per fare ciò, digita l'eseguibile rtal che abbiamo inserito lì. Il comando rtal accetta una serie di argomenti che possono essere ampliati dal problem maker. Devi scoprire tu stesso le possibilità arbitrariamente ricche messe a disposizione per ogni singolo problema. Per darti un primo inizio, ecco alcuni comandi che potresti eseguire per esplorare i servizi offerti:
 
 ```bash
-./rtal -s wss://talight.tk/tutorial help
-./rtal -s wss://talight.tk/tutorial list
-./rtal -s wss://talight.tk/tutorial list sum -v
-./rtal -s wss://talight.tk/tutorial connect --help
-./rtal -s wss://talight.tk/tutorial connect sum synopsis
-./rtal -s wss://talight.tk/tutorial connect sum synopsis -a service=free_sum
-./rtal -s wss://talight.tk/tutorial connect sum synopsis -a service=help
-./rtal -s wss://talight.tk/tutorial connect sum -a page=sum_and_difference help
-./rtal -s wss://talight.tk/tutorial connect sum free_sum
+./rtal -s wss://ta.di.univr.it/tal help
+./rtal -s wss://ta.di.univr.it/tal list
+./rtal -s wss://ta.di.univr.it/tal list sum -v
+./rtal -s wss://ta.di.univr.it/tal connect --help
+./rtal -s wss://ta.di.univr.it/tal connect sum synopsis
+./rtal -s wss://ta.di.univr.it/tal connect sum synopsis -a service=free_sum
+./rtal -s wss://ta.di.univr.it/tal connect sum synopsis -a service=help
+./rtal -s wss://ta.di.univr.it/tal connect sum -a page=sum_and_difference help
+./rtal -s wss://ta.di.univr.it/tal connect sum free_sum
 ```
 
 ***

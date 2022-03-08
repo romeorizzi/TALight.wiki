@@ -20,21 +20,21 @@ Da qui, prova i seguenti comandi.
 Per avere un aiuto generale sul comando `rtal` e i sui suoi sottocomandi:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial help
+rtal -s wss://ta.di.univr.it/tal help
 ```
 
-Dalla pagina di help visualizzata puoi imparare che l'opzione `--server`, o in breve `-s`, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Pertanto, la tua richiesta ha navigato attraverso Internet e la pagina di aiuto ti è stata fornita da `wss://talight.tk/tutorial`.
+Dalla pagina di help visualizzata puoi imparare che l'opzione `--server`, o in breve `-s`, ti permette di specificare l'URL del server a cui il client `rtal` sta inviando la richiesta. Pertanto, la tua richiesta ha navigato attraverso Internet e la pagina di aiuto ti è stata fornita da `wss://ta.di.univr.it/tal`.
 
 Per avere un aiuto più specifico su un sottocomando `rtal` esegui il comando:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial help list
+rtal -s wss://ta.di.univr.it/tal help list
 ```
 
-Pertanto, per vedere l'intero elenco di problemi attualmente disponibili nella nostra raccolta di tutorial come distribuito da `wss://talight.tk/tutorial`, è necessario utilizzare il sottocomando `list` del comando `rtal` senza imporre nessun filtro o parametro:
+Pertanto, per vedere l'intero elenco di problemi attualmente disponibili nella nostra raccolta di tutorial come distribuito da `wss://ta.di.univr.it/tal`, è necessario utilizzare il sottocomando `list` del comando `rtal` senza imporre nessun filtro o parametro:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list
+rtal -s wss://ta.di.univr.it/tal list
 ```
 
 Diverse raccolte di problemi possono offrire insiemi di problemi completamente diversi.
@@ -50,10 +50,10 @@ In questo caso, l'elenco restituito dei problemi dovrebbe contenere, tra i vari,
 Con il comando:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial get sum
+rtal -s wss://ta.di.univr.it/tal get sum
 ```
 
-invoca il sottocomando `get` per scaricare il file `.tar`: `sum.tar`. Questo file è l'archivio della cartella pubblica del problema `sum` presente sul server `wss://talight.tk`. Una volta scompattata questa cartella, al suo interno si può trovare la descrizione del problema `sum` e tutto il materiale relativo ad esso (spiegazioni, video, link, ...) che il problem maker ha raccolto e ha deciso di rendere pubblico (ovvero accessibile a te grazie a questo semplice meccanismo). La cartella `public` può essere un ricco albero di directory, e l'intero albero, insieme a qualsiasi materiale che è collegato simbolicamente all'interno dell'albero (anche se il materiale è posizionato all'esterno) finirà poi nell'archivio scaricato dal problem solver.
+invoca il sottocomando `get` per scaricare il file `.tar`: `sum.tar`. Questo file è l'archivio della cartella pubblica del problema `sum` presente sul server `wss://ta.di.univr.it`. Una volta scompattata questa cartella, al suo interno si può trovare la descrizione del problema `sum` e tutto il materiale relativo ad esso (spiegazioni, video, link, ...) che il problem maker ha raccolto e ha deciso di rendere pubblico (ovvero accessibile a te grazie a questo semplice meccanismo). La cartella `public` può essere un ricco albero di directory, e l'intero albero, insieme a qualsiasi materiale che è collegato simbolicamente all'interno dell'albero (anche se il materiale è posizionato all'esterno) finirà poi nell'archivio scaricato dal problem solver.
 
 <details><summary><b>Come decomprimere un archivio</b></summary>  
 
@@ -77,13 +77,13 @@ Il sottocomando list offre anche una funzione di ricerca.
 Digitando
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list sum
+rtal -s wss://ta.di.univr.it/tal list sum
 ```
 
 oppure 
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list um
+rtal -s wss://ta.di.univr.it/tal list um
 ```
 
 ti verrà restituito un elenco contenente solo il problema `sum`, in quanto attualmente è l'unico problema il cui nome contiene la sottostringa `um`.
@@ -91,7 +91,7 @@ Questa capacità di filtraggio supporta qualsiasi regular expression.
 Ad esempio, con il comando
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list ^p[a-z]*$
+rtal -s wss://ta.di.univr.it/tal list ^p[a-z]*$
 ```
 
 ottieni l'elenco di tutti quei problemi presenti nella raccolta il cui nome contiene solo lettere minuscole e inizia con `p`. Nelle regular expression i caratteri `^` e `$` sono usati per imporre la corrispondenza di inizio e fine della stringa candidata.
@@ -101,13 +101,13 @@ ottieni l'elenco di tutti quei problemi presenti nella raccolta il cui nome cont
 Usando il flag `-v` del sottocomando `list` come segue:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list -v
+rtal -s wss://ta.di.univr.it/tal list -v
 ```
 
 oppure
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list -v ^p[a-z]*$
+rtal -s wss://ta.di.univr.it/tal list -v ^p[a-z]*$
 ```
 
 si può ottenere un output più dettagliato dove, per ogni problema nella raccolta (il cui nome contiene solo lettere minuscole e inizia con `p`, come nel secondo caso), tutti i servizi disponibili per quel problema sono elencati in un sottoelenco.
@@ -116,13 +116,13 @@ Solitamente sei interessato ad esplorare i servizi per il solo problema su cui s
 Digitando:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list sum
+rtal -s wss://ta.di.univr.it/tal list sum
 ```
 
 oppure, nello specifico:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list ^sum$
+rtal -s wss://ta.di.univr.it/tal list ^sum$
 ```
 otterrai il seguente output:
 
@@ -157,7 +157,7 @@ Ma come si conosce l'insieme dei possibili valori per un dato parametro?
 Per ottenere in dettaglio tutte le possibili opzioni per gli argomenti, usa:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial list sum -v
+rtal -s wss://ta.di.univr.it/tal list sum -v
 ```
 
 Con questo comando dovresti ottenere un elenco con la stessa lunghezza e con gli stessi elementi di quello visualizzato sopra, ma la descrizione degli elementi risulta maggiormente estesa e dettagliata.
@@ -179,25 +179,25 @@ Da questi output potresti dedurre che i tre servizi `sum`, `sum_and_difference` 
 Combinando le informazioni specifiche del problema ottenute eseguendo `rtal list sum -v`, con le istruzioni di base di TALight ottenute con `rtal connect --help` potresti, per esempio, decidere di provare il servizio `free_sum` nel seguente modo:
 
 ```bash
-rtal -s wss://talight.tk/tutorial connect sum free_sum
+rtal -s wss://ta.di.univr.it/tal connect sum free_sum
 ```
 
 E anche provare a richiamarlo con altre combinazioni non standard per i suoi argomenti:
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -a num_questions=13 -a numbers=onedigit sum sum_and_product
+rtal -s wss://ta.di.univr.it/tal  connect -a num_questions=13 -a numbers=onedigit sum sum_and_product
 ```
 
 Collegandoti ai servizi in questo modo diretto puoi godere di un'interazione diretta con il server attraverso il terminale. Questo può aiutarti a comprendere il servizio e il protocollo d'interazione.
 Sperimenta attivamente i vari argomenti del servizio: sono pensati per aiutarti e talvolta hanno anche lo scopo di offrirti un'escalation su un problema che inizia in modo semplice, ma si avvicina alla tua curiosità e apertura mentale. Prova ad esempio:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -a numbers=big sum free_sum
+rtal -s wss://ta.di.univr.it/tal  connect -a numbers=big sum free_sum
 ```
 
 oppure
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -a obj=max_product sum free_sum
+rtal -s wss://ta.di.univr.it/tal  connect -a obj=max_product sum free_sum
 ```
 
 ### il servizio `synopsis` 
@@ -206,7 +206,7 @@ Tutti i problemi offrono un servizio `synopsis`. Questo servizio ha lo scopo di 
 Per specificare il servizio, utilizzare l'argomento `service` come segue:
 
 ```bash
-./rtal -s wss://talight.tk/tutorial connect sum synopsis -a service=free_sum
+./rtal -s wss://ta.di.univr.it/tal connect sum synopsis -a service=free_sum
 ```
 
 In questa sintassi `synopsis` è considerato un servizio del problema `sum` ed è stato chiamato con il suo argomento `service` impostato su `free_sum`.
@@ -215,7 +215,7 @@ In questo modo l'utente ottiene tutte le informazioni pertinenti al servizio `fr
 Per saperne di più sul servizio `synopsis` eseguilo in questo modo:
 
 ```bash
-./rtal -s wss://talight.tk/tutorial connect sum synopsis
+./rtal -s wss://ta.di.univr.it/tal connect sum synopsis
 ```
 
 Infatti, l'argomento predefinito per il servizio di synopsis è solitamente `synopsis` stesso.
@@ -226,7 +226,7 @@ Infatti, l'argomento predefinito per il servizio di synopsis è solitamente `syn
 Il problema `sum` offre anche un servizio di `help` (aiuto)
 
 ```bash
-./rtal -s wss://talight.tk/tutorial connect sum -a page=sum_and_difference help
+./rtal -s wss://ta.di.univr.it/tal connect sum -a page=sum_and_difference help
 ```
 
 Questo ha lo scopo di esporre delle pagine principali su un determinato problema. Quello che è presente in queste pagine è meno vincolato e segue un formato meno rigido rispetto alle informazioni trasmesse dal servizio `synopsis`.
@@ -238,7 +238,7 @@ Tuttavia, attualmente lo abbiamo fatto solo per il problema della `somma` e dobb
 Alcuni servizi interagiranno con il problem solver solo per ottenere tutti i dati di input di cui hanno bisogno. Altri servizi richiederanno livelli di interazione più elevati. Il protocollo di interazione viene progettato in piena libertà dal problem maker. I suoi dettagli o l'idea generale potrebbero essere stati descritti nella formulazione del problema, o potrebbero essere rivelati attraverso il servizio di synopsis o man mano che viene sperimentato il servizio stesso. Abbiamo già visto sopra alcuni esempi di servizi basati sull'interazione, come il servizio `free_sum` del problema `sum` che puoi invocare eseguendo:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial connect sum free_sum
+rtal -s wss://ta.di.univr.it/tal connect sum free_sum
 ```
 È abbastanza intuitivo per gli umani comprendere la semplice struttura di questa interazione e il protocollo sottostante.
 
@@ -259,7 +259,7 @@ Ad esempio, se hai scritto il tuo bot in python (o ne prendi uno già fatto da q
 
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
+rtal -s wss://ta.di.univr.it/tal  connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
 ```
 
 Il flag `-e` ti consente di vedere l'interazione che si verifica tra il tuo bot e il server di servizio. Prova ad ometterlo per consentire alla chiamata di servizio di procedere senza mostrare particolari informazioni riguardanti la comunicazione.
@@ -267,7 +267,7 @@ Il flag `-e` ti consente di vedere l'interazione che si verifica tra il tuo bot 
 In realtà, se sei su Linux/Mac e allo script python `free_sum_mysimplebot.py` viene dato il permesso di esecuzione, come nel caso del repository che hai clonato (come già accennato, è meglio la clonazione rispetto al download, ma puoi anche assegnare questi permessi con il comando `chmod` della shell), allora potresti scrivere semplicemente:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
+rtal -s wss://ta.di.univr.it/tal  connect -e sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py
 ```
 
 <details><summary><b>Perché la seconda scrittura è migliore e perché non puoi usarla su Windows</b></summary>
@@ -282,19 +282,19 @@ Ovviamente puoi anche usare la prima e più lunga forma del comando su Linux e M
 Prova alcune altre interazioni, come:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -e -a numbers=big sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
+rtal -s wss://ta.di.univr.it/tal  connect -e -a numbers=big sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
 ```
 
 oppure:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -a numbers=big -a obj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mymaxproductbot.py
+rtal -s wss://ta.di.univr.it/tal  connect -a numbers=big -a obj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mymaxproductbot.py
 ```
 
 In tutti questi esempi il bot era stato scritto in python, ma potrebbe essere un qualsiasi binario con i permessi di esecuzione sul tuo sistema locale. Per esempio:
 
 ```bash
-rtal -s wss://talight.tk/tutorial  connect -e sum free_sum -- free_sum_mysimplebot
+rtal -s wss://ta.di.univr.it/tal  connect -e sum free_sum -- free_sum_mysimplebot
 ```
 
 Dove l'eseguibile binario `free_sum_mysimplebot`, che pensavamo si trovasse nella directory corrente, poteva essere ottenuto compilando un codice sorgente scritto in qualsiasi linguaggio di programmazione di tua scelta come ad esempio C, c++, Rust o Java.
@@ -306,13 +306,13 @@ Con i servizi basati sull'interazione, il problem solver può creare un bot che 
 Ti consigliamo di provare prima un semplice servizio di esempio come:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial connect sum free_sum
+rtal -s wss://ta.di.univr.it/tal connect sum free_sum
 ```
 
 Dopo aver sperimentato l'interazione offerta da un servizio come `free_sum`, connetti ad esso un bot che hai in locale.
 
 ```bash 
-./rtal -s wss://talight.tk/tutorial connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
+./rtal -s wss://ta.di.univr.it/tal connect -e sum free_sum -- python ~/TALight/example_problems/tutorial/sum/bots/python/free_sum_mysimplebot.py
 ```
 
 In questo modo il bot condurrà quella stessa interazione per conto tuo ed esprimerà la tua competenza sul problema. Grazie al flag `-e` puoi osservare il dialogo tra il tuo bot in locale e il server del servizio presente in cloud. Qui, per questo tutorial, potresti trovare il bot `free_sum_mysimplebot.py` tra i file di questo repository, ma l'idea è che il problem solver organizzi e rifletta sulle competenze coinvolte mentre prepara i propri bot. Tale servizio ha lo scopo di offrire un modo semplice per testare il bot e ottenere un feedback completo e informativo sul suo comportamento. Questo aiuterà a sistemare i bug di programmazione in un primo momento, ma ha come scopo principale quello di valutare le competenze stesse e di fornire ulteriore consapevolezza e altre sfide. Infatti, il comportamento della maggior parte dei servizi destinati ai bot può essere regolato attraverso argomenti che consentono al problem solver di stabilire sia i propri obiettivi che il livello di feedback che desidera dal server. L'idea è di lasciare che sia il problem solver a decidere autonomamente quando ha bisogno di maggiore aiuto o quando non vuole spoilerare il problema.
@@ -325,7 +325,7 @@ Supponiamo che il bot `sum_mysimplebot.py` venga eseguito con successo, ottenend
 Se lo esegui come segue:
 
 ```bash 
-rtal -s wss://talight.tk/tutorial connect -e -aobj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
+rtal -s wss://ta.di.univr.it/tal connect -e -aobj=max_product sum free_sum -- ~/TALight/example_problems/tutorial/sum/bots/python/sum_mysimplebot.py 
 ```
 
 allora il feedback che ottieni dovrebbe cambiare drasticamente poiché ciò che è richiesto dal bot è diverso. Ma puoi provare `sum_mymaxproductbot.py` nella stessa directory (di questo repository che hai clonato in locale).
