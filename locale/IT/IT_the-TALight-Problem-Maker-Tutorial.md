@@ -105,8 +105,232 @@ Dovresti considerare di offrire i servizi di un problema tramite un server Inter
 Quando si crea un problema e si progetta, implementa e sperimenta i suoi servizi in `TALight` non è necessario offrire questi servizi online tramite un server Internet. Puoi sperimentarli in locale e condividerli tramite altri mezzi con altri problem solver o problem maker che sono collaboratori di quel progetto. Ciascuno di questi destinatari avrà la possibilità di testarli in ​​locale con la stessa piattaforma open source `TALight`.
 In conclusione, è necessario distribuire su Internet solo per offrire un servizio sul web per problemi in cui alcuni servizi al problem solver richiedono pezzi che per qualche motivo non si desidera rendere pubblici. Sebbene i problemi di esempio siano completamente pubblici (li scarichi interi con questo repository), la loro struttura di directory è comunque organizzata diversamente. Nella directory pubblica di un problema è consuetudine inserire link a tutti i materiali del problema che possono essere resi pubblici.
 
+# Python packages needed when developing problems in python
 
-***
+When installing TAlight for using it as a problem-maker or problem-deployer you need to install the packages that are needed by the programs that you write, and also by the libraries that have been already developed for supporting you in this task.
+Currently, we have implemented such libraries only for python, since python is very good for fast prototyping. This also means that it is most likely you will end up implementing your problems in python.
+The set of python packages that you will need to install vary with the problems you want to deploy or make, and the TALight libraries they involve. This set will include:
+
+    1. termcolor
+    2. ruamel
+
+come installarli:
+
+Se sei su WIndows, la via principale per installare pacchetti python è usare pip.
+
+Se sei su Unix (Linux o Mac), puoi sempre usare pip come su Windows, ma quando possibile dovresti attenerti ad utilizzare il gestore di pacchetti del tuto sistema operativo, per meglio preservare l'integrità.
+Il gestore di pacchetti dipenderà dal tuo sistema operativo e distribuzione, ma resta valido l'approccio del seguente esempio:
+
+ricerca pacchetto (su Linux con distribuzione che ha apt come gestore di pacchetti):
+```
+   apt search python termcolor
+```
+
+installazione:
+```
+   sudo apt install python3-termcolor
+```
+
+Per ruamel faccio:
+```
+   sudo apt install python3-ruamel.yaml
+```
+ruamel altrimenti c'è anche su conda
+
+# Support to easy the translation of the feedback messages of a problem into other languages (multilanguage)
+
+I feedbackBooks sono dei file .yaml che servono per la traduzione delle frasi di feedback nelle varie lingue. QUando stai realizzando il tuo problema e i suoi servizi, non curartene: concentrati sul produrre un bel feedback, ricco e stimolante embedded nel servizio che andate implementando. La traduzione rimarrà agevole (e sarà anche più opportuna solo) in una seconda fase. Presta solo questa attenzione:
+
+    Ogni volta che scrivi (printi) un messaggio rivolto al problem solver, usa la funzione:
+```
+      LANG.render_feedback(chiave, stringa_messaggio)
+```
+dove:
+   chiave è una stringa breve che cerca però di coinvogliare l'idea del ruolo di quel messaggio.
+   Nota: puoi usare la stessa chiave in due chiamate diverse di uno stesso servizio solo se anche le stringhe_messaggio sono identiche.
+
+   stringa_messaggio: è la stringa di feedback nella lingua da tè scelta per quelli che saranno i messaggi hardcoded (embeddati dentro il codice che scrivi). IL sistema attorno è fatto per poi poter cambiare facilmente queste stringhe_messaggio con altre di altre lingue semplicmente realizzando unfeedbackBook per ogni lingua che si intende supportare per quel servizio. La realizzazione di un feedbackBook (un file yaml che raccoglie la lista di coppie (chiave,valore) )  non richiederà alcuna competenza di programmazione.
+Nota: la stringa_messaggio può essere costruita in loco (dentro la chiamata a LANG.render_feedback), e spesso è di fatto una f-string per facilitare questo processo di costruzione (vedere esempi). 
+
+
+Esempi:
+
+1.    LANG.render_feedback("not-well-formed-treatment", "We have a problem. The following treatment is not consistent:")
+       stampata tale frase poi si procede a stampare l'oggetto trattamento (la sua rappresentazione standard) senza bisogno di coinvolgere LANG.render_feedback   dato che a questo punto non serve diversificare a seconda della lingua.
+
+2.   TAc.print(LANG.render_feedback("not-efficient", f'# No. You solution is NOT efficient. When run on your machine, it took more than one second to unrank a treatments with {n_pills} pills.'), "red", ["bold"])
+
+Notare che tipicamente LANG.render_feedback diventa a sua volta argomento di una chiamata o a print dy python oppure a  TAc.print  che aggiunge la dimensione del colore.
+Ad esempio, tornando all'esempio 2:
+
+     TAc.print(LANG.render_feedback("not-efficient", f'# No. You solution is NOT efficient. When run on your machine, it took more than one second to unrank a treatments with {n_pills} pills.'), "red", ["bold"])
+
+## la classe ENV
+
+La classe Env serve per lettura degli argomenti passati da rtal ad rtald al momento della chiamata dle servizio.
+
+TALight è un'architettura client/serve. Il client è rtal ed il server è rtald. Quando sviluppate problemi vi conviene averli entrambi sulla stessa macchina, ma quando depolyate il problema dal cloud, allora il server rtald erogherà i suoi servizi dal cloud. In ogni caso queste due componenti dialogano tramite streams (ossia scambiandosi stringhe). Ad ogni chiamata di servizio, per ogni agomento del servizio, rtal invia a rtald il valore per quell'argomento in una stringa. La libreria Env si occupa di leggere quelle stringhe e di arricchirle semanticamente interpretandole alla luce del loro tipo.
+Come fà Env a sapere di che tipo ciascuna di queste stringhe vuole essere? Queste informazioni gliele passi  attraverso  la "args_list".
+Pertanto, il file *_driver.py  che implementa ciascun servizio è strutturato con una parte iniziale che in pratica è più un form dove vengono raccolti dati a attivati certi oggetti di libreria intesi a creare un ambiene di sviluppo omogeneo per il problem maker. Poi hai la parte dove occorre  scivere il codice.
+Queste due sezioni sono separate in modo netto dalla riga:
+```
+## START CODING YOUR SERVICE:
+```
+in modo che al problem maker sia chiaro su quale parte deve concentrare i suoi sforzi più impegnativi.
+
+## TALinputs
+   TALight vuole supportare al massimo il problem solver, che può perdersi in una miriade di modi. Ogni colta che l'utene sbaglia qualcosa, TALight vuole fornire un messaggio chiaro che offra tutta l'informazione di contesto in modo trasparente così che alla prossima chiamata del servizio l'utente sappia cosa fare, senza mai rimanere bloccato.
+   Fare questo è molto faticoso perchè significa prevedere una pletora di possibilità e gestirle separatamente nel codice, assegnando a ciascuna di esse un messaggio di feedback di estrema prossimità, scritto mettendosi nei panni del problem solver, supportandolo ma evitandolo di spoilerare il problema.
+   Per rendere sostenibile questo sforzo vi sono due accorgimenti:
+   1. non sforzarsi in alcun modo di tenere in piedi un dialogo, uscendo al primo errore. La politica è: si offre un messaggio di feedback chiaro ed efficace, e si esce con exit(0) perchè per oggi abbiamo fatto abbastanza, ossia il servizio ha funzionato correttamente!
+   2. siccome non vogliamo che il problem-maker debba occuparsi di dettagli quali il parsing dell'input (che lo allontanerebbero dall'iperuranio che offre il giusto contesto concettuale del problema) e vogliamo che i vari feedback dei vari servizi e problemi abbiano una certa consistenza che viene rapidamente respirata dal problem solver, la soluzione è avvalersi di librerie per embeddare i livelli più bassi della gestione dell'input.
+   Attualmente spingiamo per l'adozione della libreria TALinput, almeno finchè qualcuno non progetterà una librerie che la batta (magari quando il progetto TALight sarà più maturo). 
+
+
+
+
+# i bots
+
+Alcuni servizi TALight offrono dialoghi. IL problem solver può esplorare il servizio affrontando il dialogo in prima persona e cercando di sostenerlo.
+In questo modo acquisisce anche il protocollo entro il quale il dialogo deve avvenire.
+In un secondo momento, per dimostrare di possedere fino in fondo la competnza esibita tentativamente, o per fornire dimostrazione algoritmica di un certo fatto, può scrivere un bot che gestisca il dialogo in sua vece. Una ricetta che esibisca infallibilmente la competenza costituisce infatti una dimostrazione costruttiva che una certa cosa possa essere sempre fatta, che una soluzione esista sempre, che una proprietà sia universalmente vera.
+
+
+# Troubleshooting
+
+Question: le volevo chiedere poi se è normale che in alcuni file, ad esempio multilanguage, ci sia scritto semplicemente "../../../../TAL_lib/python/multilanguage.py"
+
+Answer: questi file sono symlinks, e probabilmente se li leggi così, ossia per quello che è il loro contenuto testuale, allora sei su Windows, e prima di fare danni dovresti abilitare il developer mode (disponibile da un certo Windows in poi, si cerchi nel web) e quindi richiedere il supporto dei symlink: dopo aver fatto questo rinstallati git da capo (con la git bash) e questa volta verso la fine dell'installazione ti verrà chiesto se vuoi supportare i symlink. Certo che sì!
+I symlink sono utilissimi perchè puntano ad altri file che in questo modo possono essere messi a fattore comune evitando la dublicazione di codice e contenuti con tutti i problemi che essa comporta.
+
+Question: ho problemi a far funzionare i bot
+
+Answer: Romeo Rizzi, [7/16/22 4:42 AM]
+riguardo ai bot ci sono più cose da dire.
+
+1. La prima è che, se siete su Windows, allora non basta che abbiate assegnato permessi di esecuzione al vostro file  my_bot.py  perchè windows lo possa considerare un programma eseguibile. Windows guarda infatti che l'estensione sia .exe, è questo il suo criterio per stabilire se il file è eseguibile. 
+Pertanto, se per eseguire lo script my_bot.py dovete necessariamente richiamare l'interprete, ossi immettere:
+   python my_bot.py
+allora allo stesso modo dovete fare quando inserite il bot in una chiamata a servizio dialogante.
+Esempio:
+```
+rtal connect -e parentheses -agoal=efficient  eval_num_sol -- python ../bots/parentheses_all_DP_bot.py num_sol
+```
+2. Va poi detto che, cosa probablmente ancora più importante, quando si programma un servizio per bot ed un bot che ci dialoga, bisogna avere una certa attenzione e pazienza e metodo nel debugging del processo che scaturisce dal combinare i due agenti.
+Si applica infatti questo adagio:
+
+      se per scrive un codice ti serve n allora per debuggarlo ti può servire 2^2
+      ma se stai scrivendo codici che interagiscono tra di loro è ancora peggio di così
+
+Pertanto, quando si và a testare un servizio con bot, è cosa importante che si spezzi in due la fase del testing. Fortunatamente il sistema TALight lo consente bene perchè:
+   1. potete testare il servizio lanciando lui da solo e svolgendo voi la parte del bot.
+   2. potete testare il bot lanciando lui da solo e svolgendo voi la parte del servizio.
+Solo quando vi è chiaro come questei due agenti operano (e intenderebbero dialogare) quando presi separatamente, andrete a lanciarli insieme per avere conferma sul fatto che parlino uno stesso protocollo.
+Ti sorprenderà scoprire quanto, per scovare la fonte dei problemi, sia più semplice testare i due programmi separatamente: non solo si applica il principio divide et impera ma evitate anche di venire estromessi dal flusso informativo pieno.
+Per esemplificare, ecco come si era fatto questo nel caso del problema triangle, dove c'erano dei problemi da correggere.
+  Lanciando:
+       ./triangle/bots/always_right_bot.py 1
+2
+76
+54 83
+R
+2
+76
+54 66
+R
+   vi si chiarisce il linguaggio che parla il bot.
+   E quando lanciate:
+       rtal connect triangle eval_feasible_sol
+```
+...
+# We have a triangle whose number of rows is:
+2
+# Triangle instance of reference:
+2
+76 
+54 83 
+# Given this triangle, can you provide a feasible solution?
+L
+# SUMMARY OF RESULTS:
+...
+```
+(dove ho messo ... (ossia tre punti) per righe (tutte commentante, ossia che iniziano con #) che non erano di grande pertinenza, e dove il server ha chiuso subito a valle della prima richiesta perchè sono stato volutamente lento per rispondere a mano)
+
+Già potete accorgervi che il bot ed il server non parlano lo stesso linguaggio.
+Vedete il problema?
+Il server scrive per 2 volte il numero 2 che intende rappresentare il numero di righe!
+E' ragionevole concludere che in questo caso quello che è più ragionevole rivedere è il server, e forse il problema è stato introdotto quando si è istruito il problema a gestire un doppio formato per l'input.
+Se nel meta.yaml riguardate il contratto per il servizio  eval_feasible_sol  scoprite che il servizio, giustamente, non richiede di specificare un formato come argomento. Pertanto basterà rivedere il servizio (triangle/services/eval_feasible_sol_driver.py) perchè impieghi il formato giusto (quello cui manca la riga iniziale che specifica il numero di righe del triangolo).
+Vi chiederei di apportare voi questa correzzione al servizio e testare che funzioni, con la necessaria pazienza che è la prassi nel contribuire ad un progetto condiviso. Ad esempio, per condurre in senso pienamente utile questa modifica in un progetto open come TALight, dopo aver sistemato questo aspetto del problema triamgle, controllate anche che lo stesso problema non sia da correggere anche in problemi fratelli come lcs.
+Data la natura del problema, saranno da considerare grossomodo fratelli quei problemi che gestiscono un archivio di istanze, ossia potete individuarli lanciando il comando:
+```
+   ls -d */Makefile
+```
+che produrrà:
+```
+lcs/Makefile
+model_pirellone/Makefile
+model_ANN_verifier/Makefile  slalom/Makefile
+model_asteroid/Makefile      triangle/Makefile
+model_lcs/Makefile
+```
+
+    quindi andranno come minimo controllati lcs e model_lcs ma butterei anche l'occhio su model_pirellone e model_asteroid
+
+3. quando debuggate un servizio con bot è fondamentale avere un doppio terminale apero in modo che dal terminale dove gira il server rtald possiate vedere gli errori (od altro print debugging) generati nell'esecuzione del servizio *_driver.py
+    Ad esempio, lanciando:
+    ```
+        rtal connect -e parentheses -agoal=efficient  eval_num_sol -- python parentheses/bots/parentheses_all_DP_bot.py num_sol
+    ```
+    come detto sopra, avrete visto che in sostanza il servizio funziona, però vi è un antipatico problema verso la fine. Vorremmo capire questo errore, che evidentemente è una mancata sincronizzazione nella chiusura del canale. Se guardate al terminale dove rtald è in esecuzione vedete che lì non compare alcun problema, ossia nessun errore è stato riscontrato nell'esecuzione di *_driver.py da parte del server rtald, e a questo punto potete meglio interpretare l'errore letto sul terminale dove avete lanciato il servizio:
+```
+Traceback (most recent call last):
+  File "parentheses/bots/parentheses_all_DP_bot.py", line 130, in <module>
+    num_sol_bot()
+  File "parentheses/bots/parentheses_all_DP_bot.py", line 86, in num_sol_bot
+    tmp = input()
+EOFError: EOF when reading a line
+<  WARN Program exited with non-zero code: exit status: 1
+```
+In teoria i servizio, quando ha finito, dovrebbe inviare la stringa "# WE HAVE FINISHED" ed il boto dovrebbe riceverla e uscire dal cliclo repl altrimenti infinito di lettura di una consegna e suo ottemperamento terminando la propria esecuzione.
+
+Per meglio gestire queste cose e per facilitare più in genrale la realizzazione di un servizio per bot avevo introdotto la libreria:
+```
+   ~/TALight/TAL_lib/python/bot_lib.py
+```
+che introduce la classe Bot
+Non solo gestisce questo aspetto sul lato del bot, infatti:
+```
+fgrep "WE HAVE FINISHED" ~/TALight/TAL_lib/python/bot_lib.py
+                if line == '# WE HAVE FINISHED':
+```
+ma è intesa a facilitare il debugging quando il bot è connesso al servizio e (se il servizio viene chiamato omettendo -e) a prendere in mano il dialogo tra il bot ed il servizio prendendosi cura lei di riproporre come si stà svolgendo il dialogo, in tempo reale (invece che tutto alla fine) sul terminale dell'utente.
+Purtroppo questa libreria, da impiegare sul lato dei bot, non è entrata in grande uso nello sviluppo di problemi principalmente perchè non ho saputo come comunicare che c'è.
+Per reperire esempi dove viene impiegata:
+```
+find . -name bot_lib.py
+./slalom/bots/bot_lib.py
+./game_parenthesis/bots/bot_lib.py
+./model_lcs/bots/bot_lib.py
+./chococroc/bots/bot_lib.py
+./lcs/bots/bot_lib.py
+./insertion_sort/services/bot_lib.py
+./insertion_sort/bots/bot_lib.py
+./triangle/bots/bot_lib.py
+./bubble_sort/bots/bot_lib.py
+./sum/bots/python/bot_lib.py
+```
+in particolare chococroc e insert_sort potrebbero essere buoni esempi d'uso.
+
+
+
+## List of Useful Tools
+- [Online YAML Editor+Parser](https://codebeautify.org/yaml-editor-online)
+- [onlineyamltools (visualizza i numeri di riga e le parentesi a coppie)](https://onlineyamltools.com/edit-yaml)
+- [Online YAML Parser](https://yaml-online-parser.appspot.com/)
+- [CyrilEx Regex Tester](https://extendsclass.com/regex-tester.html#python)
+- [Crate regex](https://docs.rs/regex/1.4.3/regex/index.html)
+
 
 ### Indice:
 
