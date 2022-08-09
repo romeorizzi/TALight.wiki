@@ -28,7 +28,7 @@ Dalla pagina di help visualizzata puoi imparare che l'opzione `--server`, o in b
 Per avere un aiuto più specifico su un sottocomando `rtal` esegui il comando:
 
 ```bash 
-rtal -s wss://ta.di.univr.it/tal help list
+rtal -s wss://ta.di.univr.it/tal list
 ```
 
 Pertanto, per vedere l'intero elenco di problemi attualmente disponibili nella nostra raccolta di tutorial come distribuito da `wss://ta.di.univr.it/tal`, è necessario utilizzare il sottocomando `list` del comando `rtal` senza imporre nessun filtro o parametro:

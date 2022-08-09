@@ -30,7 +30,7 @@ From the visualized help page you might learn that the option `--server`, or jus
 To get more specific help on an `rtal` subcommand:
 
 ```bash 
-rtal -s wss://ta.di.univr.it/tal help list
+rtal -s wss://ta.di.univr.it/tal list
 ```
 
 Therefore, to see the whole list of problems currently available on our tutorial collection as deployed from `wss://ta.di.univr.it/tal`, use the `list` subcommand of the `rtal command` without imposing any filter:
